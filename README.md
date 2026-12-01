@@ -1,6 +1,7 @@
 # AI Video Generation Pricing Index & Cost-Per-Clip Benchmark (2026)
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24715193.svg)](https://doi.org/10.5281/zenodo.24715193)
 [![Daily Live Pricing Sync](https://github.com/watchingyourback1/ai-video-pricing-index/actions/workflows/daily-sync.yml/badge.svg)](https://github.com/watchingyourback1/ai-video-pricing-index/actions/workflows/daily-sync.yml)
 [![Live Index](https://img.shields.io/badge/Live_Index-AIVideoWatch.com-111827.svg)](https://aivideowatch.com/price-index)
 [![Open API](https://img.shields.io/badge/Open_API-Free_JSON_%26_CSV-10b981.svg)](https://aivideowatch.com/api-docs)
