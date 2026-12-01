@@ -1,0 +1,374 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "AIVideoWatch Live AI Video Pricing & Cost-Per-Clip API",
+    "version": "1.1.0",
+    "description": "Free, unauthenticated CC BY 4.0 REST API providing live verified AI video generator pricing, usable cost-per-clip math (1x single-try vs 2.5x and 3x retry tax), direct pay-per-second API rates, and cross-platform model arbitrage across 53 platforms and 31 canonical models (Seedance 2.5, Kling 4.0, Wan 3.0, Google Veo 3.1, Magi-2, Runway Gen-4.5).",
+    "license": {
+      "name": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "servers": [
+    {
+      "url": "https://aivideowatch.com",
+      "description": "AIVideoWatch Production Open Data API"
+    }
+  ],
+  "paths": {
+    "/api/v1/cost-per-clip.json": {
+      "get": {
+        "operationId": "getCostPerClipBenchmark",
+        "summary": "Get live usable cost-per-clip benchmarks and cheapest 1080p hosts for all 31 models",
+        "description": "Primary endpoint for answering 'cheapest host for <model>' and 'how much does a 10s/30s/60s clip cost'. Returns cheapest verified 1080p subscription host, cheapest 1080p direct API provider, arbitrage spread multiple, and pre-computed 5s, 10s, 30s, and 60s single-try (1x), 2.5x, and 3x usable clip costs for all 31 canonical models.",
+        "responses": {
+          "200": {
+            "description": "Live cost-per-clip dataset in JSON.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CostPerClipResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/models.json": {
+      "get": {
+        "operationId": "getModelArbitrageOffers",
+        "summary": "Get full cross-platform retail subscription and direct API offers for all 31 models",
+        "description": "Returns every audited per-resolution retail subscription offer and direct pay-per-second API offer across all 31 canonical models (including Seedance 2.5, Kling 4.0, Wan 3.0, Google Veo 3.1, Magi-2, and Runway Gen-4.5). Use this to compare multiple hosts for a specific resolution (480p, 720p, 1080p, 4k) or rank direct API providers.",
+        "responses": {
+          "200": {
+            "description": "Canonical model arbitrage dataset with full offer arrays.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ModelsResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/pricing.json": {
+      "get": {
+        "operationId": "getPlatformPricingCatalog",
+        "summary": "Get all 53 AI video platforms, 232 subscription tiers, Value Scores, and fine-print policies",
+        "description": "Returns the complete audited platform directory covering 53 platforms (52 active, 1 archived discontinued), subscription tiers, credit math, Value Scores, credit rollover policies, entry-tier model locks, watermark flags, and free vs paid commercial rights.",
+        "responses": {
+          "200": {
+            "description": "Complete platform-level pricing and policy catalog.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PricingResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/changelog.json": {
+      "get": {
+        "operationId": "getPricingChangelog",
+        "summary": "Get recent verified AI video pricing drops, hikes, and model launches",
+        "description": "Returns a reverse-chronological log of verified pricing changes, credit burn updates, and API rate adjustments. Optionally filter by lowercase platform slug, metric type, or row limit.",
+        "parameters": [
+          {
+            "name": "tool",
+            "in": "query",
+            "required": false,
+            "description": "Optional lowercase platform slug filter (e.g. elyum, kling, runway, higgsfield, openart).",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "type",
+            "in": "query",
+            "required": false,
+            "description": "Optional metric type filter (e.g. monthly_price, credits_per_sec, api_rate).",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "description": "Maximum number of changelog entries to return (1 to 500).",
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 500,
+              "default": 50
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Dated pricing changelog entries.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ChangelogResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/index-history.json": {
+      "get": {
+        "operationId": "getPriceIndexHistory",
+        "summary": "Get historical AI Video Price Index snapshots and widest arbitrage spreads",
+        "description": "Returns dated historical benchmark snapshots and top cross-platform model arbitrage spreads tracked on the AIVideoWatch Price Index.",
+        "responses": {
+          "200": {
+            "description": "Historical price index time-series JSON.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/IndexHistoryResponse"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "CostPerClipResponse": {
+        "type": "object",
+        "properties": {
+          "meta": {
+            "type": "object",
+            "properties": {
+              "site": { "type": "string" },
+              "calculatorUrl": { "type": "string" },
+              "license": { "type": "string" },
+              "verifiedAt": { "type": "string" },
+              "counts": {
+                "type": "object",
+                "properties": {
+                  "models": { "type": "integer" },
+                  "activePlatforms": { "type": "integer" },
+                  "totalPublishedPlatforms": { "type": "integer" },
+                  "verifiedRates": { "type": "integer" }
+                }
+              }
+            }
+          },
+          "models": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "slug": { "type": "string" },
+                "name": { "type": "string" },
+                "creatorCompany": { "type": "string" },
+                "url": { "type": "string" },
+                "calculatorUrl": { "type": "string" },
+                "platformCount": { "type": "integer" },
+                "maxResolution": { "type": "string" },
+                "arbitrageSpreadMultiple": { "type": ["number", "null"] },
+                "cheapestRetail": {
+                  "type": ["object", "null"],
+                  "properties": {
+                    "toolSlug": { "type": "string" },
+                    "toolName": { "type": "string" },
+                    "usdPerSec": { "type": "number" },
+                    "clip10sRawUsd": { "type": "number" },
+                    "clip10sUsable3TriesUsd": { "type": "number" }
+                  }
+                },
+                "cheapestApi": {
+                  "type": ["object", "null"],
+                  "properties": {
+                    "toolSlug": { "type": "string" },
+                    "toolName": { "type": "string" },
+                    "usdPerSec": { "type": "number" },
+                    "clip10sRawUsd": { "type": "number" },
+                    "clip10sUsable3TriesUsd": { "type": "number" }
+                  }
+                },
+                "clipExamples": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "durationSec": { "type": "number" },
+                      "resolution": { "type": "string" },
+                      "singleTryUsd": { "type": "number" },
+                      "usable2_5xUsd": { "type": "number" },
+                      "usable3TriesUsd": { "type": "number" },
+                      "basisHostName": { "type": "string" }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "ModelsResponse": {
+        "type": "object",
+        "properties": {
+          "meta": {
+            "type": "object",
+            "properties": {
+              "name": { "type": "string" },
+              "license": { "type": "string" },
+              "lastVerifiedAt": { "type": "string" },
+              "modelCount": { "type": "integer" }
+            }
+          },
+          "models": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "slug": { "type": "string" },
+                "name": { "type": "string" },
+                "creatorCompany": { "type": "string" },
+                "maxResolution": { "type": "string" },
+                "maxDurationSec": { "type": "integer" },
+                "canonicalUrl": { "type": "string" },
+                "platformCount": { "type": "integer" },
+                "arbitrageSpreadMultiple": { "type": ["number", "null"] },
+                "retailOffers": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "toolSlug": { "type": "string" },
+                      "toolName": { "type": "string" },
+                      "resolution": { "type": "string" },
+                      "headlineTier": { "type": "string" },
+                      "pricePerSecondUsd": { "type": "number" },
+                      "pricePer10sUsd": { "type": "number" },
+                      "isEntryTierLocked": { "type": "boolean" },
+                      "lastVerifiedAt": { "type": "string" }
+                    }
+                  }
+                },
+                "apiOffers": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "toolSlug": { "type": "string" },
+                      "toolName": { "type": "string" },
+                      "resolution": { "type": "string" },
+                      "costPerSecondUsd": { "type": "number" },
+                      "costPer10sUsd": { "type": "number" },
+                      "billingUnit": { "type": "string" },
+                      "lastVerifiedAt": { "type": "string" }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "PricingResponse": {
+        "type": "object",
+        "properties": {
+          "meta": {
+            "type": "object",
+            "properties": {
+              "name": { "type": "string" },
+              "license": { "type": "string" },
+              "lastVerifiedAt": { "type": "string" },
+              "toolCount": { "type": "integer" },
+              "activeToolCount": { "type": "integer" },
+              "modelCount": { "type": "integer" },
+              "planCount": { "type": "integer" }
+            }
+          },
+          "tools": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "slug": { "type": "string" },
+                "name": { "type": "string" },
+                "categorySlug": { "type": "string" },
+                "status": { "type": "string" },
+                "canonicalUrl": { "type": "string" },
+                "entryPaidMonthlyUsd": { "type": ["number", "null"] },
+                "hasFreeTier": { "type": "boolean" },
+                "commercialRightsFree": { "type": "boolean" },
+                "commercialRightsPaid": { "type": "boolean" },
+                "creditRolloverPolicy": { "type": "string" },
+                "hasEntryTierLock": { "type": "boolean" },
+                "valueScore": { "type": ["number", "null"] },
+                "modelsHostedCount": { "type": "integer" },
+                "apiAvailable": { "type": "boolean" },
+                "verdictBluf": { "type": "string" }
+              }
+            }
+          }
+        }
+      },
+      "ChangelogResponse": {
+        "type": "object",
+        "properties": {
+          "meta": {
+            "type": "object",
+            "properties": {
+              "lastVerifiedAt": { "type": "string" },
+              "count": { "type": "integer" }
+            }
+          },
+          "changes": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": true
+            }
+          }
+        }
+      },
+      "IndexHistoryResponse": {
+        "type": "object",
+        "properties": {
+          "meta": {
+            "type": "object",
+            "properties": {
+              "lastVerifiedAt": { "type": "string" },
+              "pageUrl": { "type": "string" }
+            }
+          },
+          "benchmarks": {
+            "type": "object",
+            "additionalProperties": true
+          },
+          "series": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": true
+            }
+          },
+          "widestSpreads": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": true
+            }
+          }
+        }
+      }
+    }
+  }
+}
