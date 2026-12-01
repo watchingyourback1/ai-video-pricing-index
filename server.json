@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "name": "com.aivideowatch/pricing-mcp",
+  "description": "Free unauthenticated remote MCP server providing live verified AI video pricing, usable cost-per-clip budgets (1x/2.5x/3x retries), and cross-platform model arbitrage across 53 platforms and 31 canonical models (Seedance 2.5, Kling 4.0, Wan 3.0, Google Veo 3.1, Magi-2, Runway Gen-4.5).",
+  "repository": {
+    "url": "https://github.com/watchingyourback1/ai-video-pricing-index",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "websiteUrl": "https://aivideowatch.com",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://aivideowatch.com/api/mcp"
+    }
+  ]
+}
