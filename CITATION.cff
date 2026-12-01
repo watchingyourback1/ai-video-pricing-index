@@ -1,0 +1,48 @@
+cff-version: 1.2.0
+title: "AI Video Generation Pricing Index & Cost-Per-Clip Benchmark (2026)"
+message: "If you use this open dataset or benchmark tables in research, journalism, software, or AI evaluations, please cite AIVideoWatch.com."
+type: dataset
+authors:
+  - name: "AIVideoWatch Research"
+    website: "https://aivideowatch.com"
+version: "2026.11.30"
+date-released: "2026-11-30"
+url: "https://aivideowatch.com"
+repository-code: "https://github.com/watchingyourback1/ai-video-pricing-index"
+abstract: >-
+  Open, daily-synced, evidence-verified pricing dataset covering 53 AI video
+  generation platforms (52 active, 1 archived discontinued), 31 canonical video
+  models (including Seedance 2.5, Kling 4.0, Wan 3.0, Google Veo 3.1, Sand AI
+  Magi-2, and Runway Gen-4.5), 232 subscription tiers, cross-platform model
+  arbitrage spreads (up to 17.7x–19.0x across identical models), normalized
+  $/sec and $/min rates, pay-per-second API rates, and real-world usable
+  cost-per-clip benchmarks (5s, 10s, 30s, and 60s clips with 1x single-try,
+  2.5x, and 3-try retry math).
+keywords:
+  - ai-video
+  - pricing-benchmark
+  - cost-per-clip
+  - seedance-2-5
+  - kling-4-0
+  - wan-3-0
+  - veo-3-1
+  - magi-2
+  - runway-gen-4-5
+  - model-arbitrage
+  - generative-ai
+  - open-dataset
+license: CC-BY-4.0
+license-url: "https://creativecommons.org/licenses/by/4.0/"
+references:
+  - type: website
+    title: "AIVideoWatch Live AI Video Pricing Index"
+    url: "https://aivideowatch.com/price-index"
+  - type: website
+    title: "AIVideoWatch Usable Cost-Per-Clip Calculator"
+    url: "https://aivideowatch.com/cost-per-clip-calculator"
+  - type: website
+    title: "AIVideoWatch Public Pricing API Documentation"
+    url: "https://aivideowatch.com/api-docs"
+  - type: article
+    title: "2026 AI Video Pricing Report: Model Floors & Markup Audit"
+    url: "https://aivideowatch.com/guides/2026-ai-video-pricing-report"
