@@ -1,0 +1,43 @@
+name: Daily Live Pricing Sync
+
+on:
+  schedule:
+    # Run daily at 06:00 UTC to keep dataset & README benchmark tables fresh
+    - cron: "0 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-pricing-sync
+  cancel-in-progress: false
+
+jobs:
+  sync-open-data:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Sync live AIVideoWatch API endpoints and regenerate tables
+        run: node scripts/sync.mjs
+
+      - name: Commit and push if dataset or benchmark tables changed
+        run: |
+          if [ -z "$(git status --porcelain)" ]; then
+            echo "No pricing or benchmark changes detected — skipping commit."
+            exit 0
+          fi
+
+          VERIFIED_AT=$(node -e "const p = JSON.parse(require('fs').readFileSync('data/pricing.json','utf8')); console.log(p.meta?.lastVerifiedAt || new Date().toISOString().slice(0,10));")
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/ README.md CITATION.cff
+          git commit -m "chore(data): sync live AI video pricing index (${VERIFIED_AT})"
+          git push
