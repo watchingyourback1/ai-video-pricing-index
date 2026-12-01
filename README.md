@@ -2,6 +2,7 @@
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24715193.svg)](https://doi.org/10.5281/zenodo.24715193)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/watchingyourback1/ai-video-pricing-index/blob/main/notebooks/ai_video_pricing_arbitrage_2026.ipynb) [![Figshare DOI](https://img.shields.io/badge/Figshare_DOI-10.6084%2Fm9.figshare.35171947-blue)](https://doi.org/10.6084/m9.figshare.35171947) [![Hugging Face Dataset](https://img.shields.io/badge/%F0%9F%A4%97-Dataset-yellow)](https://huggingface.co/datasets/aivideowatch/ai-video-pricing-index-2026) [![Hugging Face Space](https://img.shields.io/badge/%F0%9F%A4%97-Live_Calculator_Space-orange)](https://huggingface.co/spaces/aivideowatch/ai-video-cost-per-clip-calculator)
 [![Daily Live Pricing Sync](https://github.com/watchingyourback1/ai-video-pricing-index/actions/workflows/daily-sync.yml/badge.svg)](https://github.com/watchingyourback1/ai-video-pricing-index/actions/workflows/daily-sync.yml)
 [![Live Index](https://img.shields.io/badge/Live_Index-AIVideoWatch.com-111827.svg)](https://aivideowatch.com/price-index)
 [![Open API](https://img.shields.io/badge/Open_API-Free_JSON_%26_CSV-10b981.svg)](https://aivideowatch.com/api-docs)
