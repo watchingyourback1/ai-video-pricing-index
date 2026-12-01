@@ -1,10 +1,12 @@
 # AI Video Generation Pricing Index & Cost-Per-Clip Benchmark (2026)
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24715193.svg)](https://doi.org/10.5281/zenodo.24715193)
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/watchingyourback1/ai-video-pricing-index/blob/main/notebooks/ai_video_pricing_arbitrage_2026.ipynb) [![Figshare DOI](https://img.shields.io/badge/Figshare_DOI-10.6084%2Fm9.figshare.35171947-blue)](https://doi.org/10.6084/m9.figshare.35171947) [![Hugging Face Dataset](https://img.shields.io/badge/%F0%9F%A4%97-Dataset-yellow)](https://huggingface.co/datasets/aivideowatch/ai-video-pricing-index-2026) [![Hugging Face Space](https://img.shields.io/badge/%F0%9F%A4%97-Live_Calculator_Space-orange)](https://huggingface.co/spaces/aivideowatch/ai-video-cost-per-clip-calculator)
 [![Daily Live Pricing Sync](https://github.com/watchingyourback1/ai-video-pricing-index/actions/workflows/daily-sync.yml/badge.svg)](https://github.com/watchingyourback1/ai-video-pricing-index/actions/workflows/daily-sync.yml)
-[![Live Index](https://img.shields.io/badge/Live_Index-AIVideoWatch.com-111827.svg)](https://aivideowatch.com/price-index)
+[![Zenodo Technical Note DOI](https://img.shields.io/badge/Paper_DOI-10.5281%2Fzenodo.24724427-1d4ed8.svg)](https://doi.org/10.5281/zenodo.24724427)
+[![Zenodo Dataset DOI](https://img.shields.io/badge/Dataset_DOI-10.5281%2Fzenodo.24715193-0284c7.svg)](https://doi.org/10.5281/zenodo.24715193)
+[![Official MCP Registry](https://img.shields.io/badge/MCP_Registry-com.aivideowatch%2Fpricing--mcp-0d9488.svg)](https://registry.modelcontextprotocol.io/v0.1/servers/com.aivideowatch%2Fpricing-mcp/versions/latest)
+[![npm](https://img.shields.io/badge/npm-aivideowatch-cb3837.svg)](https://www.npmjs.com/package/aivideowatch)
+[![PyPI](https://img.shields.io/badge/PyPI-aivideowatch-3776ab.svg)](https://pypi.org/project/aivideowatch/)
 [![Open API](https://img.shields.io/badge/Open_API-Free_JSON_%26_CSV-10b981.svg)](https://aivideowatch.com/api-docs)
 [![llms.txt](https://img.shields.io/badge/AI_Ready-llms.txt-6366f1.svg)](https://aivideowatch.com/llms.txt)
 
@@ -196,6 +198,21 @@ for m in data["models"][:6]:
 
 ---
 
+## Developer Ecosystem, Agent Skill, Live SVG Charts & Academic Mirrors
+
+| Channel | Identifier / Command | Access |
+| :--- | :--- | :--- |
+| **6-Page Technical Report PDF (Zenodo)** | [`10.5281/zenodo.24724427`](https://doi.org/10.5281/zenodo.24724427) ([Record `24724428`](https://zenodo.org/records/24724428)) | [Local PDF](paper/AIVideoWatch-2026-AI-Video-Cost-Per-Usable-Clip-Benchmark.pdf) · [Markdown](paper/paper.md) · [BibTeX](paper/citation.bib) |
+| **Official MCP Registry (Remote Server)** | [`com.aivideowatch/pricing-mcp`](https://registry.modelcontextprotocol.io/v0.1/servers/com.aivideowatch%2Fpricing-mcp/versions/latest) | Streamable HTTP `https://aivideowatch.com/api/mcp` (`4` live tools, zero auth) |
+| **Installable Agent Skill** | `npx skills add watchingyourback1/ai-video-pricing-index` | [`skills/ai-video-pricing/SKILL.md`](skills/ai-video-pricing/SKILL.md) (Claude Code / Cursor / Codex / Antigravity) |
+| **npm CLI & Node.js SDK** | `npx aivideowatch cheapest seedance-2-5` | [`npmjs.com/package/aivideowatch`](https://www.npmjs.com/package/aivideowatch) |
+| **PyPI CLI & Python SDK** | `pip install aivideowatch` | [`pypi.org/project/aivideowatch`](https://pypi.org/project/aivideowatch/) |
+| **OpenAI Custom GPT Action Kit** | [`integrations/chatgpt-custom-gpt/`](integrations/chatgpt-custom-gpt/) | Ready-to-import OpenAPI 3.1 schema + instructions |
+| **Live Shareable SVG Charts** | [`flagships.svg`](https://aivideowatch.com/api/v1/chart/flagships.svg) · [`seedance-arbitrage.svg`](https://aivideowatch.com/api/v1/chart/seedance-arbitrage.svg) · [`api-floors.svg`](https://aivideowatch.com/api/v1/chart/api-floors.svg) | Auto-updated live SVGs (`CORS *`, CC BY 4.0) + `model-<slug>.svg` for all 31 models |
+| **Open Dataset Archives** | Zenodo [`10.5281/zenodo.24715193`](https://doi.org/10.5281/zenodo.24715193) · Figshare [`10.6084/m9.figshare.35171947`](https://doi.org/10.6084/m9.figshare.35171947) | [Harvard Dataverse](https://doi.org/10.7910/DVN/3C7VMD) · [Hugging Face Parquet](https://huggingface.co/datasets/aivideowatch/ai-video-pricing-index-2026) |
+
+---
+
 ## Local Refresh & Automation
 
 Regenerate `data/*` and all Markdown tables in this `README.md` at any time with Node 20+:
@@ -210,37 +227,42 @@ A GitHub Actions workflow ([`.github/workflows/daily-sync.yml`](.github/workflow
 
 ## Citation & Attribution (CC BY 4.0)
 
-This dataset is open under **[Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE)**. You are free to share, republish, train/ground AI agents on, or build commercial tools with this data with clear attribution.
+This dataset and technical report are open under **[Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE)**. You are free to share, republish, train/ground AI agents on, or build commercial tools with this data with clear attribution.
 
 ### Markdown Attribution Snippet
 
 ```markdown
-Source: [AIVideoWatch.com](https://aivideowatch.com) — AI Video Generation Pricing Index (CC BY 4.0)
+Source: [AIVideoWatch.com](https://aivideowatch.com) — AI Video Generation Pricing Index (CC BY 4.0, Technical Note DOI: 10.5281/zenodo.24724427)
 ```
 
 ### BibTeX
 
 ```bibtex
-@dataset{aivideowatch_2026_pricing_index,
-  author       = {{AIVideoWatch Research}},
-  title        = {{AI Video Generation Pricing Index \& Cost-Per-Clip Benchmark (2026)}},
-  year         = {2026},
-  publisher    = {AIVideoWatch.com},
-  url          = {https://aivideowatch.com/price-index},
-  note         = {Open CC BY 4.0 dataset covering 53 AI video platforms, 31 canonical models, cross-platform model arbitrage, and usable cost-per-clip benchmarks. GitHub: https://github.com/watchingyourback1/ai-video-pricing-index | Live API: https://aivideowatch.com/api/v1/pricing.json}
+@techreport{aivideowatch_2026_cost_per_usable_clip,
+  author      = {{AIVideoWatch Research}},
+  title       = {{The 2026 AI Video Cost-Per-Usable-Clip Benchmark: Cross-Platform Arbitrage, Credit Math, and Retry Tax Across 53 Platforms and 31 Models}},
+  institution = {{AIVideoWatch.com}},
+  year        = {2026},
+  month       = {dec},
+  doi         = {10.5281/zenodo.24724427},
+  url         = {https://zenodo.org/records/24724428},
+  note        = {Open CC BY 4.0 technical note & dataset. Dataset DOI: 10.5281/zenodo.24715193; Figshare DOI: 10.6084/m9.figshare.35171947; GitHub: https://github.com/watchingyourback1/ai-video-pricing-index; Official MCP Registry: com.aivideowatch/pricing-mcp}
 }
 ```
 
-Machine-readable citation metadata is also included in [`CITATION.cff`](CITATION.cff) and [`.zenodo.json`](.zenodo.json).
+Machine-readable citation metadata is also included in [`CITATION.cff`](CITATION.cff), [`.zenodo.json`](.zenodo.json), and [`paper/citation.bib`](paper/citation.bib).
 
 ---
 
 ## Useful Canonical Links
 
 - **Open Dataset Repository (GitHub):** [github.com/watchingyourback1/ai-video-pricing-index](https://github.com/watchingyourback1/ai-video-pricing-index)
+- **CERN Zenodo Technical Note Paper (6-page PDF):** [doi.org/10.5281/zenodo.24724427](https://doi.org/10.5281/zenodo.24724427) ([Record `24724428`](https://zenodo.org/records/24724428))
+- **Official MCP Registry:** [`com.aivideowatch/pricing-mcp`](https://registry.modelcontextprotocol.io/v0.1/servers/com.aivideowatch%2Fpricing-mcp/versions/latest) · Remote MCP: `https://aivideowatch.com/api/mcp`
+- **Google Dataset Search Hub:** [aivideowatch.com/datasets](https://aivideowatch.com/datasets) · **Direct API Hub:** [aivideowatch.com/api-pricing](https://aivideowatch.com/api-pricing)
 - **Live Pricing Index:** [aivideowatch.com/price-index](https://aivideowatch.com/price-index)
 - **Usable Cost-Per-Clip Calculator:** [aivideowatch.com/cost-per-clip-calculator](https://aivideowatch.com/cost-per-clip-calculator)
 - **2026 AI Video Pricing Report:** [aivideowatch.com/guides/2026-ai-video-pricing-report](https://aivideowatch.com/guides/2026-ai-video-pricing-report)
 - **Kling 4.0 vs. Seedance 2.5 Comparison:** [aivideowatch.com/compare/kling-4-0-vs-seedance-2-5](https://aivideowatch.com/compare/kling-4-0-vs-seedance-2-5)
 - **Flagship Model Arbitrage Pages:** [Seedance 2.5](https://aivideowatch.com/models/seedance-2-5) · [Kling 4.0](https://aivideowatch.com/models/kling-4-0) · [Wan 3.0](https://aivideowatch.com/models/wan-3-0) · [Google Veo 3.1](https://aivideowatch.com/models/veo-3-1) · [Magi-2](https://aivideowatch.com/models/magi-2) · [Runway Gen-4.5](https://aivideowatch.com/models/runway-gen-4-5)
-- **Open API & Embeds Docs:** [aivideowatch.com/api-docs](https://aivideowatch.com/api-docs) · **[`llms.txt`](https://aivideowatch.com/llms.txt)** · **[Live `pricing.json`](https://aivideowatch.com/api/v1/pricing.json)**
+- **Open API, OpenAPI 3.1 & Live Charts:** [aivideowatch.com/api-docs](https://aivideowatch.com/api-docs) · **[`openapi.json`](https://aivideowatch.com/api/v1/openapi.json)** · **[`llms.txt`](https://aivideowatch.com/llms.txt)** · **[Live `pricing.json`](https://aivideowatch.com/api/v1/pricing.json)** · **[Flagships SVG Chart](https://aivideowatch.com/api/v1/chart/flagships.svg)**
