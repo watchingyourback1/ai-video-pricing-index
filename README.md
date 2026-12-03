@@ -1,4 +1,4 @@
-# AI Video Generation Pricing Index & Cost-Per-Clip Benchmark (2026)
+# AIVideoWatch MCP Server & AI Video Pricing Index (2026)
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![Daily Live Pricing Sync](https://github.com/watchingyourback1/ai-video-pricing-index/actions/workflows/daily-sync.yml/badge.svg)](https://github.com/watchingyourback1/ai-video-pricing-index/actions/workflows/daily-sync.yml)
@@ -10,7 +10,7 @@
 [![Open API](https://img.shields.io/badge/Open_API-Free_JSON_%26_CSV-10b981.svg)](https://aivideowatch.com/api-docs)
 [![llms.txt](https://img.shields.io/badge/AI_Ready-llms.txt-6366f1.svg)](https://aivideowatch.com/llms.txt)
 
-Open, daily-synced, evidence-verified pricing dataset and usable **cost-per-clip benchmark** for generative AI video models and platforms — maintained by **[AIVideoWatch.com](https://aivideowatch.com)**.
+A standalone, zero-dependency **Model Context Protocol (MCP) stdio server** ([`mcp/stdio-server.mjs`](mcp/stdio-server.mjs)) and **Docker container** ([`Dockerfile`](Dockerfile)) paired with the daily-synced CC BY 4.0 **AI Video Pricing & Cost-Per-Clip Index** maintained by **[AIVideoWatch.com](https://aivideowatch.com)**.
 
 Every rate is normalized from platform credit packs, subscription tiers, and pay-per-second APIs into comparable **`$/second`**, **`$/10s clip`**, **`$/30s clip`**, and **real-world usable clip costs** (accounting for the industry-standard **2.5× to 3× retry tax** required to land one production-ready take).
 
@@ -19,6 +19,67 @@ Every rate is normalized from platform credit packs, subscription tiers, and pay
 >
 > **Market Medians (1080p):** `$13.65/min` subscription · `$8.46/min` direct API · **Peak Same-Model Arbitrage Spread:** `19.0× (Google Veo 3.1 720p)` · **License:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 <!-- SYNC:STATS_END -->
+
+---
+
+## Local Stdio MCP Server (`mcp/stdio-server.mjs` + `Dockerfile`)
+
+This repository contains the complete local stdio **MCP server implementation** ([`mcp/stdio-server.mjs`](mcp/stdio-server.mjs)), package manifest ([`package.json`](package.json)), and container build ([`Dockerfile`](Dockerfile), `node:22-alpine`) so you can run the MCP server directly from source or inside Docker with zero external dependencies and zero API keys.
+
+- **Air-Gapped & Offline-Capable:** Calls live verified rates when internet access is available and automatically falls back to the bundled CC BY 4.0 pricing snapshots (`data/cost-per-clip.json` and `data/pricing.json`) inside sandboxed or offline containers.
+- **Zero Auth / Read-Only:** All four MCP tools are strictly read-only (`readOnlyHint: true`, `destructiveHint: false`).
+
+### Implemented MCP Tools (`mcp/stdio-server.mjs`)
+
+| Tool Name | Arguments | Description |
+| :--- | :--- | :--- |
+| `cheapest_video_model` | `model` *(required)*, `resolution` *(optional)* | Finds the cheapest verified subscription and direct pay-per-second API hosts, arbitrage spread, and top offers for any canonical model (`seedance-2-5`, `kling-4-0`, `wan-3-0`, `veo-3-1`, `magi-2`, `runway-gen-4-5`, etc.). |
+| `calculate_cost_per_clip` | `model` *(required)*, `duration_sec` *(default 10)*, `tries` *(default 3)* | Computes raw single-try (`1×`) and retry-adjusted usable clip budgets (`2.5×` realistic T2V, `3×` conservative, or custom tries). |
+| `compare_video_models` | `model_a` *(required)*, `model_b` *(required)*, `duration_sec` *(default 10)* | Side-by-side pricing, clip cost, max duration, resolution, and host-coverage comparison of two canonical AI video models. |
+| `list_top_video_platforms` | `limit` *(default 10)*, `sort_by` (`value_score` \| `entry_price`) | Lists audited AI video platforms ranked by Value Score or lowest paid monthly entry tier. |
+
+### Run Locally From Source (Node.js 22+)
+
+```bash
+git clone https://github.com/watchingyourback1/ai-video-pricing-index.git
+cd ai-video-pricing-index
+node mcp/stdio-server.mjs
+```
+
+### Run via Docker (`Dockerfile`)
+
+```bash
+docker build -t aivideowatch-mcp .
+docker run -i --rm aivideowatch-mcp
+```
+
+### Run via `npx` (Claude Desktop / Cursor / Windsurf / Cline)
+
+```json
+{
+  "mcpServers": {
+    "aivideowatch": {
+      "command": "npx",
+      "args": ["-y", "aivideowatch", "mcp"]
+    }
+  }
+}
+```
+
+Or point your MCP client directly at the cloned repository:
+
+```json
+{
+  "mcpServers": {
+    "aivideowatch": {
+      "command": "node",
+      "args": ["/path/to/ai-video-pricing-index/mcp/stdio-server.mjs"]
+    }
+  }
+}
+```
+
+*(Need a hosted remote endpoint with zero local runtime? A hosted Streamable HTTP mirror is also available at `https://aivideowatch.com/api/mcp`.)*
 
 ---
 
@@ -203,10 +264,10 @@ for m in data["models"][:6]:
 | Channel | Identifier / Command | Access |
 | :--- | :--- | :--- |
 | **6-Page Technical Report PDF (Zenodo)** | [`10.5281/zenodo.24724427`](https://doi.org/10.5281/zenodo.24724427) ([Record `24724428`](https://zenodo.org/records/24724428)) | [Local PDF](paper/AIVideoWatch-2026-AI-Video-Cost-Per-Usable-Clip-Benchmark.pdf) · [Markdown](paper/paper.md) · [BibTeX](paper/citation.bib) |
-| **Official MCP Registry (Remote Server)** | [`com.aivideowatch/pricing-mcp`](https://registry.modelcontextprotocol.io/v0.1/servers/com.aivideowatch%2Fpricing-mcp/versions/latest) | Streamable HTTP `https://aivideowatch.com/api/mcp` (`4` live tools, zero auth) |
+| **Local Stdio & Official MCP Registry** | [`com.aivideowatch/pricing-mcp`](https://registry.modelcontextprotocol.io/v0.1/servers/com.aivideowatch%2Fpricing-mcp/versions/latest) | Local stdio [`mcp/stdio-server.mjs`](mcp/stdio-server.mjs) + [`Dockerfile`](Dockerfile) (`npx -y aivideowatch mcp`) & hosted mirror `https://aivideowatch.com/api/mcp` (`4` tools, zero auth) |
 | **Installable Agent Skill** | `npx skills add watchingyourback1/ai-video-pricing-index` | [`skills/ai-video-pricing/SKILL.md`](skills/ai-video-pricing/SKILL.md) (Claude Code / Cursor / Codex / Antigravity) |
 | **npm CLI & Node.js SDK** | `npx aivideowatch cheapest seedance-2-5` | [`npmjs.com/package/aivideowatch`](https://www.npmjs.com/package/aivideowatch) |
-| **PyPI CLI & Python SDK** | `pip install aivideowatch` | [`pypi.org/project/aivideowatch`](https://pypi.org/project/aivideowatch/) |
+| **PyPI CLI & Python SDK** | `pip install aivideowatch` | [`pypi.org/project/aivideowatch/`](https://pypi.org/project/aivideowatch/) |
 | **OpenAI Custom GPT Action Kit** | [`integrations/chatgpt-custom-gpt/`](integrations/chatgpt-custom-gpt/) | Ready-to-import OpenAPI 3.1 schema + instructions |
 | **Live Shareable SVG Charts** | [`flagships.svg`](https://aivideowatch.com/api/v1/chart/flagships.svg) · [`seedance-arbitrage.svg`](https://aivideowatch.com/api/v1/chart/seedance-arbitrage.svg) · [`api-floors.svg`](https://aivideowatch.com/api/v1/chart/api-floors.svg) | Auto-updated live SVGs (`CORS *`, CC BY 4.0) + `model-<slug>.svg` for all 31 models |
 | **Open Dataset Archives** | Zenodo [`10.5281/zenodo.24715193`](https://doi.org/10.5281/zenodo.24715193) · Figshare [`10.6084/m9.figshare.35171947`](https://doi.org/10.6084/m9.figshare.35171947) | [Harvard Dataverse](https://doi.org/10.7910/DVN/3C7VMD) · [Hugging Face Parquet](https://huggingface.co/datasets/aivideowatch/ai-video-pricing-index-2026) |
