@@ -1,0 +1,29 @@
+{
+  "name": "aivideowatch-pricing-mcp",
+  "version": "1.0.1",
+  "type": "module",
+  "description": "Live AI video generation pricing index, 299 direct pay-per-second API rates, and retry-adjusted cost-per-clip arbitrage across 53 platforms and 31 canonical models.",
+  "homepage": "https://aivideowatch.com/api-docs",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/watchingyourback1/ai-video-pricing-index.git"
+  },
+  "license": "CC-BY-4.0",
+  "author": "AIVideoWatch Research <data@aivideowatch.com>",
+  "bin": {
+    "aivideowatch-pricing-mcp": "./mcp/stdio-server.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "ai-video",
+    "video-generation",
+    "pricing",
+    "cost-per-clip",
+    "kling",
+    "seedance",
+    "veo",
+    "runway",
+    "sora"
+  ]
+}
