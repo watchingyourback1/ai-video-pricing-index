@@ -11,6 +11,8 @@ const REMOTE_MCP_URL = "https://aivideowatch.com/api/mcp";
 const SERVER_INFO = {
   name: "aivideowatch-pricing-mcp",
   title: "AIVideoWatch AI Video Pricing & Cost-Per-Clip MCP",
+  description:
+    "Live AI video generation pricing index, 299 direct pay-per-second API rates, and retry-adjusted cost-per-clip arbitrage across 53 platforms and 31 canonical models.",
   version: "1.0.1",
 };
 
@@ -221,6 +223,9 @@ async function handleRpc(msg) {
   }
   if (method === "resources/list") {
     return { jsonrpc: "2.0", id, result: { resources: [] } };
+  }
+  if (method === "resources/templates/list") {
+    return { jsonrpc: "2.0", id, result: { resourceTemplates: [] } };
   }
   if (method === "prompts/list") {
     return { jsonrpc: "2.0", id, result: { prompts: [] } };
