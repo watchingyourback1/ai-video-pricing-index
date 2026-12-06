@@ -1,0 +1,10 @@
+{
+  "name": "aivideowatch",
+  "version": "1.1.0",
+  "description": "Real-time AI video API pricing index across 90 platforms, 32 canonical models (Seedance 2.5, HappyWan / Wan 4.0), and 875+ verified APIs with anti-deception Input + output billing trap audits and normalized $/sec T2V rates.",
+  "mcpServers": {
+    "aivideowatch": {
+      "httpUrl": "https://aivideowatch.com/api/mcp"
+    }
+  }
+}
