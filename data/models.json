@@ -5,9 +5,9 @@
     "license": "CC BY 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
     "attribution": "https://aivideowatch.com",
-    "lastVerifiedAt": "2026-12-05",
-    "modelCount": 31,
-    "generatedAt": "2026-12-05T06:56:51.132Z"
+    "lastVerifiedAt": "2026-12-06",
+    "modelCount": 32,
+    "generatedAt": "2026-12-06T06:56:34.146Z"
   },
   "models": [
     {
@@ -59,7 +59,7 @@
           "pricePerMinUsd": 5.8,
           "markupVsCheapestPct": 0,
           "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-12-05"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "luma",
@@ -107,7 +107,7 @@
           "pricePerMinUsd": 7.98,
           "markupVsCheapestPct": 38,
           "isEntryTierLocked": true,
-          "lastVerifiedAt": "2026-12-05"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "seaart",
@@ -203,7 +203,7 @@
           "pricePerMinUsd": 10.5,
           "markupVsCheapestPct": 81,
           "isEntryTierLocked": true,
-          "lastVerifiedAt": "2026-12-05"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "pika",
@@ -219,7 +219,7 @@
           "pricePerMinUsd": 10.8,
           "markupVsCheapestPct": 86,
           "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-12-04"
+          "lastVerifiedAt": "2026-12-05"
         },
         {
           "toolSlug": "creatify",
@@ -267,7 +267,7 @@
           "pricePerMinUsd": 12.83,
           "markupVsCheapestPct": 121,
           "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-11-30"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "hedra",
@@ -315,7 +315,7 @@
           "pricePerMinUsd": 13.5,
           "markupVsCheapestPct": 133,
           "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-12-05"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "luma",
@@ -363,7 +363,7 @@
           "pricePerMinUsd": 15.12,
           "markupVsCheapestPct": 161,
           "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-12-04"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "leonardo",
@@ -427,7 +427,7 @@
           "pricePerMinUsd": 17.98,
           "markupVsCheapestPct": 210,
           "isEntryTierLocked": true,
-          "lastVerifiedAt": "2026-12-05"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "renderforest",
@@ -459,7 +459,7 @@
           "pricePerMinUsd": 18.59,
           "markupVsCheapestPct": 221,
           "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-10-19"
+          "lastVerifiedAt": "2026-12-05"
         },
         {
           "toolSlug": "dzine",
@@ -571,7 +571,7 @@
           "pricePerMinUsd": 22.5,
           "markupVsCheapestPct": 288,
           "isEntryTierLocked": true,
-          "lastVerifiedAt": "2026-12-05"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "heygen",
@@ -635,7 +635,7 @@
           "pricePerMinUsd": 24.4,
           "markupVsCheapestPct": 321,
           "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-12-04"
+          "lastVerifiedAt": "2026-12-05"
         },
         {
           "toolSlug": "leonardo",
@@ -747,7 +747,7 @@
           "pricePerMinUsd": 32.4,
           "markupVsCheapestPct": 459,
           "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-12-04"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "picsart",
@@ -955,7 +955,7 @@
           "pricePerMinUsd": 46.02,
           "markupVsCheapestPct": 694,
           "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-10-19"
+          "lastVerifiedAt": "2026-12-05"
         },
         {
           "toolSlug": "higgsfield",
@@ -1019,7 +1019,7 @@
           "pricePerMinUsd": 51,
           "markupVsCheapestPct": 780,
           "isEntryTierLocked": true,
-          "lastVerifiedAt": "2026-12-05"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "dreamina",
@@ -1099,7 +1099,7 @@
           "pricePerMinUsd": 59.8,
           "markupVsCheapestPct": 932,
           "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-12-04"
+          "lastVerifiedAt": "2026-12-05"
         },
         {
           "toolSlug": "creatify",
@@ -1291,7 +1291,7 @@
           "pricePerMinUsd": 79.92,
           "markupVsCheapestPct": 1279,
           "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-12-04"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "magichour",
@@ -1387,7 +1387,7 @@
           "pricePerMinUsd": 85.8,
           "markupVsCheapestPct": 1380,
           "isEntryTierLocked": true,
-          "lastVerifiedAt": "2026-12-05"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "leonardo",
@@ -1499,7 +1499,7 @@
           "pricePerMinUsd": 162,
           "markupVsCheapestPct": 2695,
           "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-12-04"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "pollo",
@@ -1669,7 +1669,7 @@
           "costPerMinUsd": 7.06,
           "billingUnit": "per_second",
           "markupVsCheapestPct": 16,
-          "lastVerifiedAt": "2026-12-05"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "modelslab",
@@ -1789,7 +1789,7 @@
           "costPerMinUsd": 13.23,
           "billingUnit": "USD per second",
           "markupVsCheapestPct": 117,
-          "lastVerifiedAt": "2026-12-05"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "elyum",
@@ -1861,7 +1861,7 @@
           "costPerMinUsd": 15.88,
           "billingUnit": "per_second",
           "markupVsCheapestPct": 161,
-          "lastVerifiedAt": "2026-12-05"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "evolink",
@@ -1945,7 +1945,7 @@
           "costPerMinUsd": 28.38,
           "billingUnit": "USD per second",
           "markupVsCheapestPct": 366,
-          "lastVerifiedAt": "2026-12-05"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "segmind",
@@ -2005,7 +2005,7 @@
           "costPerMinUsd": 39.11,
           "billingUnit": "per_second",
           "markupVsCheapestPct": 542,
-          "lastVerifiedAt": "2026-12-05"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "runway",
@@ -2113,7 +2113,7 @@
           "costPerMinUsd": 69.84,
           "billingUnit": "USD per second",
           "markupVsCheapestPct": 1046,
-          "lastVerifiedAt": "2026-12-05"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "evolink",
@@ -2173,7 +2173,7 @@
           "costPerMinUsd": 110.4,
           "billingUnit": "per_second",
           "markupVsCheapestPct": 1711,
-          "lastVerifiedAt": "2026-12-05"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "segmind",
@@ -2397,7 +2397,7 @@
           "pricePerMinUsd": 4.5,
           "markupVsCheapestPct": 117,
           "isEntryTierLocked": true,
-          "lastVerifiedAt": "2026-12-05"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "lovart",
@@ -2445,7 +2445,7 @@
           "pricePerMinUsd": 4.95,
           "markupVsCheapestPct": 139,
           "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-11-25"
+          "lastVerifiedAt": "2026-12-05"
         },
         {
           "toolSlug": "picsart",
@@ -2509,7 +2509,7 @@
           "pricePerMinUsd": 6.48,
           "markupVsCheapestPct": 213,
           "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-12-04"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "pika",
@@ -2525,7 +2525,7 @@
           "pricePerMinUsd": 6.6,
           "markupVsCheapestPct": 219,
           "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-12-04"
+          "lastVerifiedAt": "2026-12-05"
         },
         {
           "toolSlug": "leonardo",
@@ -2557,7 +2557,7 @@
           "pricePerMinUsd": 6.75,
           "markupVsCheapestPct": 226,
           "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-12-05"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "krea",
@@ -2685,7 +2685,7 @@
           "pricePerMinUsd": 9,
           "markupVsCheapestPct": 335,
           "isEntryTierLocked": true,
-          "lastVerifiedAt": "2026-12-05"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "lovart",
@@ -2765,7 +2765,7 @@
           "pricePerMinUsd": 9.9,
           "markupVsCheapestPct": 378,
           "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-10-19"
+          "lastVerifiedAt": "2026-12-05"
         },
         {
           "toolSlug": "heygen",
@@ -2813,7 +2813,7 @@
           "pricePerMinUsd": 10.8,
           "markupVsCheapestPct": 422,
           "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-12-04"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "picsart",
@@ -3085,7 +3085,7 @@
           "pricePerMinUsd": 18,
           "markupVsCheapestPct": 770,
           "isEntryTierLocked": true,
-          "lastVerifiedAt": "2026-12-05"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "creatify",
@@ -3117,7 +3117,7 @@
           "pricePerMinUsd": 19.8,
           "markupVsCheapestPct": 857,
           "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-10-19"
+          "lastVerifiedAt": "2026-12-05"
         },
         {
           "toolSlug": "heygen",
@@ -3165,7 +3165,7 @@
           "pricePerMinUsd": 21.6,
           "markupVsCheapestPct": 943,
           "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-12-04"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "imagineart",
@@ -3331,7 +3331,7 @@
           "costPerMinUsd": 2.25,
           "billingUnit": "per_second",
           "markupVsCheapestPct": 15,
-          "lastVerifiedAt": "2026-12-05"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "evolink",
@@ -3343,7 +3343,7 @@
           "costPerMinUsd": 2.28,
           "billingUnit": "per_second",
           "markupVsCheapestPct": 17,
-          "lastVerifiedAt": "2026-12-04"
+          "lastVerifiedAt": "2026-12-05"
         },
         {
           "toolSlug": "elyum",
@@ -3463,7 +3463,7 @@
           "costPerMinUsd": 3,
           "billingUnit": "per_second",
           "markupVsCheapestPct": 54,
-          "lastVerifiedAt": "2026-12-05"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "modelslab",
@@ -3559,7 +3559,7 @@
           "costPerMinUsd": 4.5,
           "billingUnit": "per_second",
           "markupVsCheapestPct": 131,
-          "lastVerifiedAt": "2026-12-05"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "elyum",
@@ -3619,7 +3619,7 @@
           "costPerMinUsd": 6,
           "billingUnit": "per_second",
           "markupVsCheapestPct": 208,
-          "lastVerifiedAt": "2026-12-05"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "deepinfra",
@@ -3703,7 +3703,7 @@
           "costPerMinUsd": 9,
           "billingUnit": "per_second",
           "markupVsCheapestPct": 362,
-          "lastVerifiedAt": "2026-12-05"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "elyum",
@@ -3799,7 +3799,7 @@
           "costPerMinUsd": 12,
           "billingUnit": "per_second",
           "markupVsCheapestPct": 515,
-          "lastVerifiedAt": "2026-12-05"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "deepinfra",
@@ -3860,35 +3860,19 @@
       "platformCount": 35,
       "retailPlatformCount": 23,
       "apiPlatformCount": 18,
-      "cheapestRetailPpsUsd": 0.0985,
-      "cheapestRetailPerMinUsd": 5.91,
-      "cheapestRetailToolSlug": "kling",
-      "cheapestRetailToolName": "Kling AI",
-      "medianRetailPpsUsd": 0.3416,
+      "cheapestRetailPpsUsd": 0.1173,
+      "cheapestRetailPerMinUsd": 7.04,
+      "cheapestRetailToolSlug": "elyum",
+      "cheapestRetailToolName": "Elyum AI",
+      "medianRetailPpsUsd": 0.3492,
       "maxRetailPpsUsd": 1.08,
       "cheapestApiPpsUsd": 0.1257,
       "cheapestApiPerMinUsd": 7.54,
       "cheapestApiToolSlug": "higgsfield",
       "cheapestApiToolName": "Higgsfield",
-      "arbitrageSpreadMultiple": 4.47,
-      "spreadPct": 347,
+      "arbitrageSpreadMultiple": 3.83,
+      "spreadPct": 283,
       "retailOffers": [
-        {
-          "toolSlug": "kling",
-          "toolName": "Kling AI",
-          "resolution": "720p",
-          "audio": "unspecified",
-          "headlineTier": "Standard",
-          "creditsPerSecond": 10,
-          "monthlyPriceUsd": 6.5,
-          "monthlyCredits": 660,
-          "pricePerSecondUsd": 0.0985,
-          "pricePer10sUsd": 0.99,
-          "pricePerMinUsd": 5.91,
-          "markupVsCheapestPct": 0,
-          "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-12-05"
-        },
         {
           "toolSlug": "elyum",
           "toolName": "Elyum AI",
@@ -3901,9 +3885,9 @@
           "pricePerSecondUsd": 0.1173,
           "pricePer10sUsd": 1.17,
           "pricePerMinUsd": 7.04,
-          "markupVsCheapestPct": 19,
+          "markupVsCheapestPct": 0,
           "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-12-05"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "higgsfield",
@@ -3917,7 +3901,7 @@
           "pricePerSecondUsd": 0.1225,
           "pricePer10sUsd": 1.23,
           "pricePerMinUsd": 7.35,
-          "markupVsCheapestPct": 24,
+          "markupVsCheapestPct": 4,
           "isEntryTierLocked": true,
           "lastVerifiedAt": "2026-12-05"
         },
@@ -3933,7 +3917,7 @@
           "pricePerSecondUsd": 0.128,
           "pricePer10sUsd": 1.28,
           "pricePerMinUsd": 7.68,
-          "markupVsCheapestPct": 30,
+          "markupVsCheapestPct": 9,
           "isEntryTierLocked": false,
           "lastVerifiedAt": "2026-11-15"
         },
@@ -3949,9 +3933,25 @@
           "pricePerSecondUsd": 0.1331,
           "pricePer10sUsd": 1.33,
           "pricePerMinUsd": 7.99,
-          "markupVsCheapestPct": 35,
+          "markupVsCheapestPct": 13,
           "isEntryTierLocked": false,
           "lastVerifiedAt": "2026-11-25"
+        },
+        {
+          "toolSlug": "kling",
+          "toolName": "Kling AI",
+          "resolution": "720p",
+          "audio": "unspecified",
+          "headlineTier": "Standard",
+          "creditsPerSecond": 10,
+          "monthlyPriceUsd": 8.8,
+          "monthlyCredits": 660,
+          "pricePerSecondUsd": 0.1333,
+          "pricePer10sUsd": 1.33,
+          "pricePerMinUsd": 8,
+          "markupVsCheapestPct": 14,
+          "isEntryTierLocked": false,
+          "lastVerifiedAt": "2026-12-05"
         },
         {
           "toolSlug": "lovart",
@@ -3965,25 +3965,9 @@
           "pricePerSecondUsd": 0.1425,
           "pricePer10sUsd": 1.42,
           "pricePerMinUsd": 8.55,
-          "markupVsCheapestPct": 45,
+          "markupVsCheapestPct": 21,
           "isEntryTierLocked": false,
           "lastVerifiedAt": "2026-11-25"
-        },
-        {
-          "toolSlug": "kling",
-          "toolName": "Kling AI",
-          "resolution": "1080p",
-          "audio": "unspecified",
-          "headlineTier": "Standard",
-          "creditsPerSecond": 15,
-          "monthlyPriceUsd": 6.5,
-          "monthlyCredits": 660,
-          "pricePerSecondUsd": 0.1477,
-          "pricePer10sUsd": 1.48,
-          "pricePerMinUsd": 8.86,
-          "markupVsCheapestPct": 50,
-          "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-12-05"
         },
         {
           "toolSlug": "picsart",
@@ -3997,7 +3981,7 @@
           "pricePerSecondUsd": 0.15,
           "pricePer10sUsd": 1.5,
           "pricePerMinUsd": 9,
-          "markupVsCheapestPct": 52,
+          "markupVsCheapestPct": 28,
           "isEntryTierLocked": false,
           "lastVerifiedAt": "2026-11-13"
         },
@@ -4013,7 +3997,7 @@
           "pricePerSecondUsd": 0.159,
           "pricePer10sUsd": 1.59,
           "pricePerMinUsd": 9.54,
-          "markupVsCheapestPct": 61,
+          "markupVsCheapestPct": 36,
           "isEntryTierLocked": false,
           "lastVerifiedAt": "2026-12-05"
         },
@@ -4029,7 +4013,7 @@
           "pricePerSecondUsd": 0.1725,
           "pricePer10sUsd": 1.72,
           "pricePerMinUsd": 10.35,
-          "markupVsCheapestPct": 75,
+          "markupVsCheapestPct": 47,
           "isEntryTierLocked": false,
           "lastVerifiedAt": "2026-11-30"
         },
@@ -4045,7 +4029,7 @@
           "pricePerSecondUsd": 0.1837,
           "pricePer10sUsd": 1.84,
           "pricePerMinUsd": 11.03,
-          "markupVsCheapestPct": 86,
+          "markupVsCheapestPct": 57,
           "isEntryTierLocked": true,
           "lastVerifiedAt": "2026-12-05"
         },
@@ -4061,7 +4045,7 @@
           "pricePerSecondUsd": 0.1909,
           "pricePer10sUsd": 1.91,
           "pricePerMinUsd": 11.45,
-          "markupVsCheapestPct": 94,
+          "markupVsCheapestPct": 63,
           "isEntryTierLocked": false,
           "lastVerifiedAt": "2026-10-19"
         },
@@ -4077,9 +4061,25 @@
           "pricePerSecondUsd": 0.192,
           "pricePer10sUsd": 1.92,
           "pricePerMinUsd": 11.52,
-          "markupVsCheapestPct": 95,
+          "markupVsCheapestPct": 64,
           "isEntryTierLocked": false,
           "lastVerifiedAt": "2026-11-15"
+        },
+        {
+          "toolSlug": "kling",
+          "toolName": "Kling AI",
+          "resolution": "1080p",
+          "audio": "unspecified",
+          "headlineTier": "Standard",
+          "creditsPerSecond": 15,
+          "monthlyPriceUsd": 8.8,
+          "monthlyCredits": 660,
+          "pricePerSecondUsd": 0.2,
+          "pricePer10sUsd": 2,
+          "pricePerMinUsd": 12,
+          "markupVsCheapestPct": 71,
+          "isEntryTierLocked": false,
+          "lastVerifiedAt": "2026-12-05"
         },
         {
           "toolSlug": "artlist",
@@ -4093,7 +4093,7 @@
           "pricePerSecondUsd": 0.212,
           "pricePer10sUsd": 2.12,
           "pricePerMinUsd": 12.72,
-          "markupVsCheapestPct": 115,
+          "markupVsCheapestPct": 81,
           "isEntryTierLocked": false,
           "lastVerifiedAt": "2026-11-25"
         },
@@ -4109,7 +4109,7 @@
           "pricePerSecondUsd": 0.2185,
           "pricePer10sUsd": 2.19,
           "pricePerMinUsd": 13.11,
-          "markupVsCheapestPct": 122,
+          "markupVsCheapestPct": 86,
           "isEntryTierLocked": false,
           "lastVerifiedAt": "2026-11-25"
         },
@@ -4125,7 +4125,7 @@
           "pricePerSecondUsd": 0.2261,
           "pricePer10sUsd": 2.26,
           "pricePerMinUsd": 13.56,
-          "markupVsCheapestPct": 130,
+          "markupVsCheapestPct": 93,
           "isEntryTierLocked": true,
           "lastVerifiedAt": "2026-11-25"
         },
@@ -4141,7 +4141,7 @@
           "pricePerSecondUsd": 0.237,
           "pricePer10sUsd": 2.37,
           "pricePerMinUsd": 14.22,
-          "markupVsCheapestPct": 141,
+          "markupVsCheapestPct": 102,
           "isEntryTierLocked": false,
           "lastVerifiedAt": "2026-12-05"
         },
@@ -4157,7 +4157,7 @@
           "pricePerSecondUsd": 0.244,
           "pricePer10sUsd": 2.44,
           "pricePerMinUsd": 14.64,
-          "markupVsCheapestPct": 148,
+          "markupVsCheapestPct": 108,
           "isEntryTierLocked": true,
           "lastVerifiedAt": "2026-11-25"
         },
@@ -4173,9 +4173,9 @@
           "pricePerSecondUsd": 0.25,
           "pricePer10sUsd": 2.5,
           "pricePerMinUsd": 15,
-          "markupVsCheapestPct": 154,
+          "markupVsCheapestPct": 113,
           "isEntryTierLocked": true,
-          "lastVerifiedAt": "2026-12-05"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "magnific",
@@ -4189,7 +4189,7 @@
           "pricePerSecondUsd": 0.252,
           "pricePer10sUsd": 2.52,
           "pricePerMinUsd": 15.12,
-          "markupVsCheapestPct": 156,
+          "markupVsCheapestPct": 115,
           "isEntryTierLocked": false,
           "lastVerifiedAt": "2026-11-30"
         },
@@ -4205,7 +4205,7 @@
           "pricePerSecondUsd": 0.2633,
           "pricePer10sUsd": 2.63,
           "pricePerMinUsd": 15.8,
-          "markupVsCheapestPct": 167,
+          "markupVsCheapestPct": 124,
           "isEntryTierLocked": false,
           "lastVerifiedAt": "2026-11-25"
         },
@@ -4221,7 +4221,7 @@
           "pricePerSecondUsd": 0.2824,
           "pricePer10sUsd": 2.82,
           "pricePerMinUsd": 16.94,
-          "markupVsCheapestPct": 187,
+          "markupVsCheapestPct": 141,
           "isEntryTierLocked": false,
           "lastVerifiedAt": "2026-11-25"
         },
@@ -4237,7 +4237,7 @@
           "pricePerSecondUsd": 0.2864,
           "pricePer10sUsd": 2.86,
           "pricePerMinUsd": 17.18,
-          "markupVsCheapestPct": 191,
+          "markupVsCheapestPct": 144,
           "isEntryTierLocked": false,
           "lastVerifiedAt": "2026-10-19"
         },
@@ -4253,7 +4253,7 @@
           "pricePerSecondUsd": 0.2969,
           "pricePer10sUsd": 2.97,
           "pricePerMinUsd": 17.81,
-          "markupVsCheapestPct": 201,
+          "markupVsCheapestPct": 153,
           "isEntryTierLocked": false,
           "lastVerifiedAt": "2026-12-04"
         },
@@ -4269,7 +4269,7 @@
           "pricePerSecondUsd": 0.3332,
           "pricePer10sUsd": 3.33,
           "pricePerMinUsd": 19.99,
-          "markupVsCheapestPct": 238,
+          "markupVsCheapestPct": 184,
           "isEntryTierLocked": false,
           "lastVerifiedAt": "2026-11-25"
         },
@@ -4285,25 +4285,9 @@
           "pricePerSecondUsd": 0.3384,
           "pricePer10sUsd": 3.38,
           "pricePerMinUsd": 20.3,
-          "markupVsCheapestPct": 244,
+          "markupVsCheapestPct": 188,
           "isEntryTierLocked": true,
           "lastVerifiedAt": "2026-11-25"
-        },
-        {
-          "toolSlug": "kling",
-          "toolName": "Kling AI",
-          "resolution": "4k",
-          "audio": "unspecified",
-          "headlineTier": "Standard",
-          "creditsPerSecond": 35,
-          "monthlyPriceUsd": 6.5,
-          "monthlyCredits": 660,
-          "pricePerSecondUsd": 0.3447,
-          "pricePer10sUsd": 3.45,
-          "pricePerMinUsd": 20.68,
-          "markupVsCheapestPct": 250,
-          "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-12-05"
         },
         {
           "toolSlug": "topview",
@@ -4317,9 +4301,9 @@
           "pricePerSecondUsd": 0.36,
           "pricePer10sUsd": 3.6,
           "pricePerMinUsd": 21.6,
-          "markupVsCheapestPct": 265,
+          "markupVsCheapestPct": 207,
           "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-12-04"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "krea",
@@ -4333,7 +4317,7 @@
           "pricePerSecondUsd": 0.3654,
           "pricePer10sUsd": 3.65,
           "pricePerMinUsd": 21.92,
-          "markupVsCheapestPct": 271,
+          "markupVsCheapestPct": 212,
           "isEntryTierLocked": true,
           "lastVerifiedAt": "2026-11-25"
         },
@@ -4349,7 +4333,7 @@
           "pricePerSecondUsd": 0.375,
           "pricePer10sUsd": 3.75,
           "pricePerMinUsd": 22.5,
-          "markupVsCheapestPct": 281,
+          "markupVsCheapestPct": 220,
           "isEntryTierLocked": false,
           "lastVerifiedAt": "2026-11-13"
         },
@@ -4365,9 +4349,9 @@
           "pricePerSecondUsd": 0.375,
           "pricePer10sUsd": 3.75,
           "pricePerMinUsd": 22.5,
-          "markupVsCheapestPct": 281,
+          "markupVsCheapestPct": 220,
           "isEntryTierLocked": true,
-          "lastVerifiedAt": "2026-12-05"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "pika",
@@ -4381,9 +4365,9 @@
           "pricePerSecondUsd": 0.3933,
           "pricePer10sUsd": 3.93,
           "pricePerMinUsd": 23.6,
-          "markupVsCheapestPct": 299,
+          "markupVsCheapestPct": 235,
           "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-12-04"
+          "lastVerifiedAt": "2026-12-05"
         },
         {
           "toolSlug": "vidnoz",
@@ -4397,7 +4381,7 @@
           "pricePerSecondUsd": 0.4041,
           "pricePer10sUsd": 4.04,
           "pricePerMinUsd": 24.25,
-          "markupVsCheapestPct": 310,
+          "markupVsCheapestPct": 245,
           "isEntryTierLocked": false,
           "lastVerifiedAt": "2026-11-25"
         },
@@ -4413,7 +4397,7 @@
           "pricePerSecondUsd": 0.42,
           "pricePer10sUsd": 4.2,
           "pricePerMinUsd": 25.2,
-          "markupVsCheapestPct": 326,
+          "markupVsCheapestPct": 258,
           "isEntryTierLocked": false,
           "lastVerifiedAt": "2026-11-25"
         },
@@ -4429,7 +4413,7 @@
           "pricePerSecondUsd": 0.4235,
           "pricePer10sUsd": 4.24,
           "pricePerMinUsd": 25.41,
-          "markupVsCheapestPct": 330,
+          "markupVsCheapestPct": 261,
           "isEntryTierLocked": false,
           "lastVerifiedAt": "2026-11-25"
         },
@@ -4445,7 +4429,7 @@
           "pricePerSecondUsd": 0.441,
           "pricePer10sUsd": 4.41,
           "pricePerMinUsd": 26.46,
-          "markupVsCheapestPct": 348,
+          "markupVsCheapestPct": 276,
           "isEntryTierLocked": true,
           "lastVerifiedAt": "2026-12-05"
         },
@@ -4461,7 +4445,7 @@
           "pricePerSecondUsd": 0.4453,
           "pricePer10sUsd": 4.45,
           "pricePerMinUsd": 26.72,
-          "markupVsCheapestPct": 352,
+          "markupVsCheapestPct": 280,
           "isEntryTierLocked": false,
           "lastVerifiedAt": "2026-12-04"
         },
@@ -4477,9 +4461,25 @@
           "pricePerSecondUsd": 0.4537,
           "pricePer10sUsd": 4.54,
           "pricePerMinUsd": 27.22,
-          "markupVsCheapestPct": 361,
+          "markupVsCheapestPct": 287,
           "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-11-25"
+          "lastVerifiedAt": "2026-12-05"
+        },
+        {
+          "toolSlug": "kling",
+          "toolName": "Kling AI",
+          "resolution": "4k",
+          "audio": "unspecified",
+          "headlineTier": "Standard",
+          "creditsPerSecond": 35,
+          "monthlyPriceUsd": 8.8,
+          "monthlyCredits": 660,
+          "pricePerSecondUsd": 0.4667,
+          "pricePer10sUsd": 4.67,
+          "pricePerMinUsd": 28,
+          "markupVsCheapestPct": 298,
+          "isEntryTierLocked": false,
+          "lastVerifiedAt": "2026-12-05"
         },
         {
           "toolSlug": "topview",
@@ -4493,9 +4493,9 @@
           "pricePerSecondUsd": 0.54,
           "pricePer10sUsd": 5.4,
           "pricePerMinUsd": 32.4,
-          "markupVsCheapestPct": 448,
+          "markupVsCheapestPct": 360,
           "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-12-04"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "pollo",
@@ -4509,7 +4509,7 @@
           "pricePerSecondUsd": 0.5625,
           "pricePer10sUsd": 5.62,
           "pricePerMinUsd": 33.75,
-          "markupVsCheapestPct": 471,
+          "markupVsCheapestPct": 380,
           "isEntryTierLocked": false,
           "lastVerifiedAt": "2026-11-13"
         },
@@ -4525,7 +4525,7 @@
           "pricePerSecondUsd": 0.5664,
           "pricePer10sUsd": 5.66,
           "pricePerMinUsd": 33.98,
-          "markupVsCheapestPct": 475,
+          "markupVsCheapestPct": 383,
           "isEntryTierLocked": false,
           "lastVerifiedAt": "2026-11-27"
         },
@@ -4541,7 +4541,7 @@
           "pricePerSecondUsd": 0.57,
           "pricePer10sUsd": 5.7,
           "pricePerMinUsd": 34.2,
-          "markupVsCheapestPct": 479,
+          "markupVsCheapestPct": 386,
           "isEntryTierLocked": false,
           "lastVerifiedAt": "2026-11-25"
         },
@@ -4557,7 +4557,7 @@
           "pricePerSecondUsd": 0.5701,
           "pricePer10sUsd": 5.7,
           "pricePerMinUsd": 34.21,
-          "markupVsCheapestPct": 479,
+          "markupVsCheapestPct": 386,
           "isEntryTierLocked": false,
           "lastVerifiedAt": "2026-11-25"
         },
@@ -4573,7 +4573,7 @@
           "pricePerSecondUsd": 0.63,
           "pricePer10sUsd": 6.3,
           "pricePerMinUsd": 37.8,
-          "markupVsCheapestPct": 540,
+          "markupVsCheapestPct": 437,
           "isEntryTierLocked": false,
           "lastVerifiedAt": "2026-11-25"
         },
@@ -4589,9 +4589,9 @@
           "pricePerSecondUsd": 0.648,
           "pricePer10sUsd": 6.48,
           "pricePerMinUsd": 38.88,
-          "markupVsCheapestPct": 558,
+          "markupVsCheapestPct": 452,
           "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-12-04"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "easemate",
@@ -4605,9 +4605,9 @@
           "pricePerSecondUsd": 0.66,
           "pricePer10sUsd": 6.6,
           "pricePerMinUsd": 39.6,
-          "markupVsCheapestPct": 570,
+          "markupVsCheapestPct": 463,
           "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-11-25"
+          "lastVerifiedAt": "2026-12-05"
         },
         {
           "toolSlug": "artlist",
@@ -4621,7 +4621,7 @@
           "pricePerSecondUsd": 0.7875,
           "pricePer10sUsd": 7.87,
           "pricePerMinUsd": 47.25,
-          "markupVsCheapestPct": 699,
+          "markupVsCheapestPct": 571,
           "isEntryTierLocked": false,
           "lastVerifiedAt": "2026-11-25"
         },
@@ -4637,7 +4637,7 @@
           "pricePerSecondUsd": 0.7906,
           "pricePer10sUsd": 7.91,
           "pricePerMinUsd": 47.43,
-          "markupVsCheapestPct": 703,
+          "markupVsCheapestPct": 574,
           "isEntryTierLocked": true,
           "lastVerifiedAt": "2026-11-25"
         },
@@ -4653,7 +4653,7 @@
           "pricePerSecondUsd": 0.8539,
           "pricePer10sUsd": 8.54,
           "pricePerMinUsd": 51.23,
-          "markupVsCheapestPct": 767,
+          "markupVsCheapestPct": 628,
           "isEntryTierLocked": true,
           "lastVerifiedAt": "2026-11-25"
         },
@@ -4669,9 +4669,9 @@
           "pricePerSecondUsd": 0.875,
           "pricePer10sUsd": 8.75,
           "pricePerMinUsd": 52.5,
-          "markupVsCheapestPct": 788,
+          "markupVsCheapestPct": 646,
           "isEntryTierLocked": true,
-          "lastVerifiedAt": "2026-12-05"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "topview",
@@ -4685,9 +4685,9 @@
           "pricePerSecondUsd": 1.08,
           "pricePer10sUsd": 10.8,
           "pricePerMinUsd": 64.8,
-          "markupVsCheapestPct": 996,
+          "markupVsCheapestPct": 821,
           "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-12-04"
+          "lastVerifiedAt": "2026-12-06"
         }
       ],
       "apiOffers": [
@@ -4701,7 +4701,7 @@
           "costPerMinUsd": 7.54,
           "billingUnit": "per_second",
           "markupVsCheapestPct": 0,
-          "lastVerifiedAt": "2026-12-05"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "elyum",
@@ -4821,7 +4821,7 @@
           "costPerMinUsd": 9.42,
           "billingUnit": "per_second",
           "markupVsCheapestPct": 25,
-          "lastVerifiedAt": "2026-12-05"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "fal",
@@ -4893,7 +4893,7 @@
           "costPerMinUsd": 9.42,
           "billingUnit": "per_second",
           "markupVsCheapestPct": 25,
-          "lastVerifiedAt": "2026-12-04"
+          "lastVerifiedAt": "2026-12-05"
         },
         {
           "toolSlug": "segmind",
@@ -4929,7 +4929,7 @@
           "costPerMinUsd": 11.27,
           "billingUnit": "per_second",
           "markupVsCheapestPct": 49,
-          "lastVerifiedAt": "2026-12-05"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "elyum",
@@ -5049,7 +5049,7 @@
           "costPerMinUsd": 14.1,
           "billingUnit": "per_second",
           "markupVsCheapestPct": 87,
-          "lastVerifiedAt": "2026-12-05"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "replicate",
@@ -5169,7 +5169,7 @@
           "costPerMinUsd": 32.94,
           "billingUnit": "per_second",
           "markupVsCheapestPct": 337,
-          "lastVerifiedAt": "2026-12-05"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "fal",
@@ -5181,7 +5181,7 @@
           "costPerMinUsd": 32.94,
           "billingUnit": "per_second",
           "markupVsCheapestPct": 337,
-          "lastVerifiedAt": "2026-12-05"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "hedra",
@@ -5224,13 +5224,13 @@
       "cheapestRetailToolSlug": "googleflow",
       "cheapestRetailToolName": "Google Flow (Veo 3.1)",
       "medianRetailPpsUsd": 0.2267,
-      "maxRetailPpsUsd": 1.7856,
+      "maxRetailPpsUsd": 1.116,
       "cheapestApiPpsUsd": 0.03,
       "cheapestApiPerMinUsd": 1.8,
       "cheapestApiToolSlug": "fal",
       "cheapestApiToolName": "fal.ai",
-      "arbitrageSpreadMultiple": 6.36,
-      "spreadPct": 536,
+      "arbitrageSpreadMultiple": 3.97,
+      "spreadPct": 297,
       "retailOffers": [
         {
           "toolSlug": "googleflow",
@@ -5969,6 +5969,22 @@
           "lastVerifiedAt": "2026-11-25"
         },
         {
+          "toolSlug": "topview",
+          "toolName": "TopView",
+          "resolution": "720p",
+          "audio": "unspecified",
+          "headlineTier": "Basic",
+          "creditsPerSecond": 1.05,
+          "monthlyPriceUsd": 18,
+          "monthlyCredits": 50,
+          "pricePerSecondUsd": 0.378,
+          "pricePer10sUsd": 3.78,
+          "pricePerMinUsd": 22.68,
+          "markupVsCheapestPct": 2060,
+          "isEntryTierLocked": false,
+          "lastVerifiedAt": "2026-12-06"
+        },
+        {
           "toolSlug": "creatify",
           "toolName": "Creatify",
           "resolution": "1080p",
@@ -6083,18 +6099,18 @@
         {
           "toolSlug": "topview",
           "toolName": "TopView",
-          "resolution": "720p",
+          "resolution": "1080p",
           "audio": "unspecified",
           "headlineTier": "Basic",
-          "creditsPerSecond": 1.68,
+          "creditsPerSecond": 1.55,
           "monthlyPriceUsd": 18,
           "monthlyCredits": 50,
-          "pricePerSecondUsd": 0.6048,
-          "pricePer10sUsd": 6.05,
-          "pricePerMinUsd": 36.29,
-          "markupVsCheapestPct": 3356,
+          "pricePerSecondUsd": 0.558,
+          "pricePer10sUsd": 5.58,
+          "pricePerMinUsd": 33.48,
+          "markupVsCheapestPct": 3089,
           "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-11-25"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "easemate",
@@ -6177,22 +6193,6 @@
           "lastVerifiedAt": "2026-10-19"
         },
         {
-          "toolSlug": "topview",
-          "toolName": "TopView",
-          "resolution": "1080p",
-          "audio": "unspecified",
-          "headlineTier": "Basic",
-          "creditsPerSecond": 2.48,
-          "monthlyPriceUsd": 18,
-          "monthlyCredits": 50,
-          "pricePerSecondUsd": 0.8928,
-          "pricePer10sUsd": 8.93,
-          "pricePerMinUsd": 53.57,
-          "markupVsCheapestPct": 5002,
-          "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-11-25"
-        },
-        {
           "toolSlug": "hedra",
           "toolName": "Hedra",
           "resolution": "4k",
@@ -6214,15 +6214,15 @@
           "resolution": "4k",
           "audio": "unspecified",
           "headlineTier": "Basic",
-          "creditsPerSecond": 4.96,
+          "creditsPerSecond": 3.1,
           "monthlyPriceUsd": 18,
           "monthlyCredits": 50,
-          "pricePerSecondUsd": 1.7856,
-          "pricePer10sUsd": 17.86,
-          "pricePerMinUsd": 107.14,
-          "markupVsCheapestPct": 10103,
+          "pricePerSecondUsd": 1.116,
+          "pricePer10sUsd": 11.16,
+          "pricePerMinUsd": 66.96,
+          "markupVsCheapestPct": 6277,
           "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-11-25"
+          "lastVerifiedAt": "2026-12-06"
         }
       ],
       "apiOffers": [
@@ -6320,7 +6320,7 @@
           "costPerMinUsd": 6,
           "billingUnit": "per_second",
           "markupVsCheapestPct": 233,
-          "lastVerifiedAt": "2026-12-05"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "aimlapi",
@@ -6392,7 +6392,7 @@
           "costPerMinUsd": 9,
           "billingUnit": "per_second",
           "markupVsCheapestPct": 400,
-          "lastVerifiedAt": "2026-12-05"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "hedra",
@@ -6476,7 +6476,7 @@
           "costPerMinUsd": 18,
           "billingUnit": "per_second",
           "markupVsCheapestPct": 900,
-          "lastVerifiedAt": "2026-12-05"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "hedra",
@@ -6520,14 +6520,14 @@
       "nativeAudio": true,
       "releaseYear": 2026,
       "canonicalUrl": "https://aivideowatch.com/models/magi-2",
-      "platformCount": 8,
-      "retailPlatformCount": 3,
+      "platformCount": 9,
+      "retailPlatformCount": 4,
       "apiPlatformCount": 7,
       "cheapestRetailPpsUsd": 0.0759,
       "cheapestRetailPerMinUsd": 4.55,
       "cheapestRetailToolSlug": "elyum",
       "cheapestRetailToolName": "Elyum AI",
-      "medianRetailPpsUsd": 0.1225,
+      "medianRetailPpsUsd": 0.1727,
       "maxRetailPpsUsd": 0.252,
       "cheapestApiPpsUsd": 0.079,
       "cheapestApiPerMinUsd": 4.74,
@@ -6569,6 +6569,22 @@
           "lastVerifiedAt": "2026-11-30"
         },
         {
+          "toolSlug": "easemate",
+          "toolName": "EaseMate",
+          "resolution": "1080p",
+          "audio": "on",
+          "headlineTier": "Lite",
+          "creditsPerSecond": 27,
+          "monthlyPriceUsd": 9.9,
+          "monthlyCredits": 1200,
+          "pricePerSecondUsd": 0.2228,
+          "pricePer10sUsd": 2.23,
+          "pricePerMinUsd": 13.37,
+          "markupVsCheapestPct": 194,
+          "isEntryTierLocked": false,
+          "lastVerifiedAt": "2026-12-05"
+        },
+        {
           "toolSlug": "topview",
           "toolName": "TopView",
           "resolution": "1080p",
@@ -6582,7 +6598,7 @@
           "pricePerMinUsd": 15.12,
           "markupVsCheapestPct": 232,
           "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-12-04"
+          "lastVerifiedAt": "2026-12-06"
         }
       ],
       "apiOffers": [
@@ -6608,7 +6624,7 @@
           "costPerMinUsd": 4.8,
           "billingUnit": "Higgsfield Cloud API per-second (1080p + audio)",
           "markupVsCheapestPct": 1,
-          "lastVerifiedAt": "2026-12-05"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "hedra",
@@ -6644,7 +6660,7 @@
           "costPerMinUsd": 4.8,
           "billingUnit": "per_second",
           "markupVsCheapestPct": 1,
-          "lastVerifiedAt": "2026-12-04"
+          "lastVerifiedAt": "2026-12-05"
         },
         {
           "toolSlug": "segmind",
@@ -6673,6 +6689,42 @@
       ]
     },
     {
+      "slug": "happywan",
+      "name": "HappyWan (Wan 4.0)",
+      "modelNorm": "HappyWan (Wan 4.0)",
+      "creatorCompany": "Alibaba",
+      "family": "Wan",
+      "isKeyModel": true,
+      "status": "active",
+      "maxResolution": "1080p",
+      "resolutions": [
+        "480p",
+        "720p",
+        "1080p"
+      ],
+      "maxDurationSec": 45,
+      "nativeAudio": true,
+      "releaseYear": 2026,
+      "canonicalUrl": "https://aivideowatch.com/models/happywan",
+      "platformCount": 0,
+      "retailPlatformCount": 0,
+      "apiPlatformCount": 0,
+      "cheapestRetailPpsUsd": null,
+      "cheapestRetailPerMinUsd": null,
+      "cheapestRetailToolSlug": null,
+      "cheapestRetailToolName": null,
+      "medianRetailPpsUsd": null,
+      "maxRetailPpsUsd": null,
+      "cheapestApiPpsUsd": null,
+      "cheapestApiPerMinUsd": null,
+      "cheapestApiToolSlug": null,
+      "cheapestApiToolName": null,
+      "arbitrageSpreadMultiple": null,
+      "spreadPct": null,
+      "retailOffers": [],
+      "apiOffers": []
+    },
+    {
       "slug": "veo-3-1",
       "name": "Google Veo 3.1",
       "modelNorm": "Veo 3.1",
@@ -6690,14 +6742,14 @@
       "nativeAudio": true,
       "releaseYear": 2026,
       "canonicalUrl": "https://aivideowatch.com/models/veo-3-1",
-      "platformCount": 37,
-      "retailPlatformCount": 24,
+      "platformCount": 38,
+      "retailPlatformCount": 25,
       "apiPlatformCount": 17,
       "cheapestRetailPpsUsd": 0.07,
       "cheapestRetailPerMinUsd": 4.2,
       "cheapestRetailToolSlug": "openart",
       "cheapestRetailToolName": "OpenArt",
-      "medianRetailPpsUsd": 0.4894,
+      "medianRetailPpsUsd": 0.49,
       "maxRetailPpsUsd": 4,
       "cheapestApiPpsUsd": 0.2,
       "cheapestApiPerMinUsd": 12,
@@ -6784,7 +6836,7 @@
           "pricePerMinUsd": 13.5,
           "markupVsCheapestPct": 221,
           "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-12-05"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "invideo",
@@ -6928,7 +6980,7 @@
           "pricePerMinUsd": 15.73,
           "markupVsCheapestPct": 275,
           "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-12-05"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "leonardo",
@@ -7056,7 +7108,7 @@
           "pricePerMinUsd": 23.76,
           "markupVsCheapestPct": 466,
           "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-12-04"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "topview",
@@ -7072,7 +7124,7 @@
           "pricePerMinUsd": 23.76,
           "markupVsCheapestPct": 466,
           "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-12-04"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "seaart",
@@ -7315,6 +7367,38 @@
           "lastVerifiedAt": "2026-10-18"
         },
         {
+          "toolSlug": "easemate",
+          "toolName": "EaseMate",
+          "resolution": "720p",
+          "audio": "on",
+          "headlineTier": "Lite",
+          "creditsPerSecond": 75,
+          "monthlyPriceUsd": 9.9,
+          "monthlyCredits": 1200,
+          "pricePerSecondUsd": 0.6188,
+          "pricePer10sUsd": 6.19,
+          "pricePerMinUsd": 37.13,
+          "markupVsCheapestPct": 784,
+          "isEntryTierLocked": false,
+          "lastVerifiedAt": "2026-12-05"
+        },
+        {
+          "toolSlug": "easemate",
+          "toolName": "EaseMate",
+          "resolution": "1080p",
+          "audio": "on",
+          "headlineTier": "Lite",
+          "creditsPerSecond": 75,
+          "monthlyPriceUsd": 9.9,
+          "monthlyCredits": 1200,
+          "pricePerSecondUsd": 0.6188,
+          "pricePer10sUsd": 6.19,
+          "pricePerMinUsd": 37.13,
+          "markupVsCheapestPct": 784,
+          "isEntryTierLocked": false,
+          "lastVerifiedAt": "2026-12-05"
+        },
+        {
           "toolSlug": "krea",
           "toolName": "Krea",
           "resolution": "1080p",
@@ -7408,7 +7492,7 @@
           "pricePerMinUsd": 44.25,
           "markupVsCheapestPct": 954,
           "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-10-19"
+          "lastVerifiedAt": "2026-12-05"
         },
         {
           "toolSlug": "elyum",
@@ -7472,7 +7556,7 @@
           "pricePerMinUsd": 47.52,
           "markupVsCheapestPct": 1031,
           "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-12-04"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "pika",
@@ -7626,7 +7710,7 @@
           "costPerMinUsd": 12,
           "billingUnit": "USD per second",
           "markupVsCheapestPct": 0,
-          "lastVerifiedAt": "2026-12-05"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "replicate",
@@ -7662,7 +7746,7 @@
           "costPerMinUsd": 12,
           "billingUnit": "per_second",
           "markupVsCheapestPct": 0,
-          "lastVerifiedAt": "2026-12-05"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "hedra",
@@ -7806,7 +7890,7 @@
           "costPerMinUsd": 24,
           "billingUnit": "USD per second",
           "markupVsCheapestPct": 100,
-          "lastVerifiedAt": "2026-12-05"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "googleflow",
@@ -7960,14 +8044,14 @@
       "nativeAudio": true,
       "releaseYear": 2026,
       "canonicalUrl": "https://aivideowatch.com/models/kling-3-0",
-      "platformCount": 35,
-      "retailPlatformCount": 21,
+      "platformCount": 36,
+      "retailPlatformCount": 22,
       "apiPlatformCount": 19,
       "cheapestRetailPpsUsd": 0.0768,
       "cheapestRetailPerMinUsd": 4.61,
       "cheapestRetailToolSlug": "magichour",
       "cheapestRetailToolName": "Magic Hour",
-      "medianRetailPpsUsd": 0.1724,
+      "medianRetailPpsUsd": 0.1749,
       "maxRetailPpsUsd": 1.08,
       "cheapestApiPpsUsd": 0.068,
       "cheapestApiPerMinUsd": 4.08,
@@ -8342,7 +8426,7 @@
           "pricePerMinUsd": 9.52,
           "markupVsCheapestPct": 107,
           "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-12-05"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "pika",
@@ -8374,7 +8458,7 @@
           "pricePerMinUsd": 10.8,
           "markupVsCheapestPct": 134,
           "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-12-04"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "pika",
@@ -8454,7 +8538,7 @@
           "pricePerMinUsd": 17.28,
           "markupVsCheapestPct": 275,
           "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-12-04"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "higgsfield",
@@ -8470,6 +8554,22 @@
           "pricePerMinUsd": 17.64,
           "markupVsCheapestPct": 283,
           "isEntryTierLocked": true,
+          "lastVerifiedAt": "2026-12-05"
+        },
+        {
+          "toolSlug": "arcads",
+          "toolName": "Arcads",
+          "resolution": "unspecified",
+          "audio": "unspecified",
+          "headlineTier": "Starter",
+          "creditsPerSecond": 40,
+          "monthlyPriceUsd": 59,
+          "monthlyCredits": 8000,
+          "pricePerSecondUsd": 0.295,
+          "pricePer10sUsd": 2.95,
+          "pricePerMinUsd": 17.7,
+          "markupVsCheapestPct": 284,
+          "isEntryTierLocked": false,
           "lastVerifiedAt": "2026-12-05"
         },
         {
@@ -8502,22 +8602,6 @@
           "pricePerMinUsd": 21,
           "markupVsCheapestPct": 356,
           "isEntryTierLocked": true,
-          "lastVerifiedAt": "2026-10-19"
-        },
-        {
-          "toolSlug": "arcads",
-          "toolName": "Arcads",
-          "resolution": "unspecified",
-          "audio": "unspecified",
-          "headlineTier": "Starter",
-          "creditsPerSecond": 48,
-          "monthlyPriceUsd": 59,
-          "monthlyCredits": 8000,
-          "pricePerSecondUsd": 0.354,
-          "pricePer10sUsd": 3.54,
-          "pricePerMinUsd": 21.24,
-          "markupVsCheapestPct": 361,
-          "isEntryTierLocked": false,
           "lastVerifiedAt": "2026-10-19"
         },
         {
@@ -8581,6 +8665,22 @@
           "pricePer10sUsd": 4.41,
           "pricePerMinUsd": 26.46,
           "markupVsCheapestPct": 474,
+          "isEntryTierLocked": false,
+          "lastVerifiedAt": "2026-12-05"
+        },
+        {
+          "toolSlug": "easemate",
+          "toolName": "EaseMate",
+          "resolution": "720p",
+          "audio": "off",
+          "headlineTier": "Lite",
+          "creditsPerSecond": 54,
+          "monthlyPriceUsd": 9.9,
+          "monthlyCredits": 1200,
+          "pricePerSecondUsd": 0.4455,
+          "pricePer10sUsd": 4.46,
+          "pricePerMinUsd": 26.73,
+          "markupVsCheapestPct": 480,
           "isEntryTierLocked": false,
           "lastVerifiedAt": "2026-12-05"
         },
@@ -8678,7 +8778,7 @@
           "pricePerMinUsd": 64.8,
           "markupVsCheapestPct": 1306,
           "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-12-04"
+          "lastVerifiedAt": "2026-12-06"
         }
       ],
       "apiOffers": [
@@ -8704,7 +8804,7 @@
           "costPerMinUsd": 4.28,
           "billingUnit": "per_second",
           "markupVsCheapestPct": 5,
-          "lastVerifiedAt": "2026-12-05"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "atlascloud",
@@ -8740,7 +8840,7 @@
           "costPerMinUsd": 4.8,
           "billingUnit": "per_second",
           "markupVsCheapestPct": 18,
-          "lastVerifiedAt": "2026-12-04"
+          "lastVerifiedAt": "2026-12-05"
         },
         {
           "toolSlug": "runninghub",
@@ -8776,7 +8876,7 @@
           "costPerMinUsd": 5.04,
           "billingUnit": "per_second",
           "markupVsCheapestPct": 24,
-          "lastVerifiedAt": "2026-12-05"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "krea",
@@ -9051,14 +9151,14 @@
       "nativeAudio": true,
       "releaseYear": 2026,
       "canonicalUrl": "https://aivideowatch.com/models/seedance-2-0",
-      "platformCount": 35,
-      "retailPlatformCount": 28,
+      "platformCount": 36,
+      "retailPlatformCount": 29,
       "apiPlatformCount": 11,
       "cheapestRetailPpsUsd": 0.072,
       "cheapestRetailPerMinUsd": 4.32,
       "cheapestRetailToolSlug": "luma",
       "cheapestRetailToolName": "Luma Dream Machine",
-      "medianRetailPpsUsd": 0.378,
+      "medianRetailPpsUsd": 0.396,
       "maxRetailPpsUsd": 3,
       "cheapestApiPpsUsd": 0.063,
       "cheapestApiPerMinUsd": 3.78,
@@ -9097,7 +9197,7 @@
           "pricePerMinUsd": 4.55,
           "markupVsCheapestPct": 5,
           "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-12-05"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "lovart",
@@ -9353,7 +9453,7 @@
           "pricePerMinUsd": 10.8,
           "markupVsCheapestPct": 150,
           "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-12-04"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "krea",
@@ -9402,6 +9502,22 @@
           "markupVsCheapestPct": 172,
           "isEntryTierLocked": true,
           "lastVerifiedAt": "2026-10-19"
+        },
+        {
+          "toolSlug": "easemate",
+          "toolName": "EaseMate",
+          "resolution": "480p",
+          "audio": "off",
+          "headlineTier": "Lite",
+          "creditsPerSecond": 24,
+          "monthlyPriceUsd": 9.9,
+          "monthlyCredits": 1200,
+          "pricePerSecondUsd": 0.198,
+          "pricePer10sUsd": 1.98,
+          "pricePerMinUsd": 11.88,
+          "markupVsCheapestPct": 175,
+          "isEntryTierLocked": false,
+          "lastVerifiedAt": "2026-12-05"
         },
         {
           "toolSlug": "leonardo",
@@ -9593,7 +9709,7 @@
           "pricePerMinUsd": 16,
           "markupVsCheapestPct": 270,
           "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-12-04"
+          "lastVerifiedAt": "2026-12-05"
         },
         {
           "toolSlug": "openart",
@@ -9641,7 +9757,7 @@
           "pricePerMinUsd": 18,
           "markupVsCheapestPct": 317,
           "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-12-05"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "hedra",
@@ -9689,7 +9805,7 @@
           "pricePerMinUsd": 21.6,
           "markupVsCheapestPct": 400,
           "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-12-04"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "picsart",
@@ -9786,6 +9902,22 @@
           "markupVsCheapestPct": 449,
           "isEntryTierLocked": false,
           "lastVerifiedAt": "2026-12-04"
+        },
+        {
+          "toolSlug": "easemate",
+          "toolName": "EaseMate",
+          "resolution": "720p",
+          "audio": "off",
+          "headlineTier": "Lite",
+          "creditsPerSecond": 48,
+          "monthlyPriceUsd": 9.9,
+          "monthlyCredits": 1200,
+          "pricePerSecondUsd": 0.396,
+          "pricePer10sUsd": 3.96,
+          "pricePerMinUsd": 23.76,
+          "markupVsCheapestPct": 450,
+          "isEntryTierLocked": false,
+          "lastVerifiedAt": "2026-12-05"
         },
         {
           "toolSlug": "mootion",
@@ -10105,7 +10237,7 @@
           "pricePerMinUsd": 54,
           "markupVsCheapestPct": 1150,
           "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-12-04"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "krea",
@@ -10234,6 +10366,22 @@
           "markupVsCheapestPct": 1367,
           "isEntryTierLocked": true,
           "lastVerifiedAt": "2026-10-19"
+        },
+        {
+          "toolSlug": "easemate",
+          "toolName": "EaseMate",
+          "resolution": "1080p",
+          "audio": "off",
+          "headlineTier": "Lite",
+          "creditsPerSecond": 130,
+          "monthlyPriceUsd": 9.9,
+          "monthlyCredits": 1200,
+          "pricePerSecondUsd": 1.0725,
+          "pricePer10sUsd": 10.73,
+          "pricePerMinUsd": 64.35,
+          "markupVsCheapestPct": 1390,
+          "isEntryTierLocked": false,
+          "lastVerifiedAt": "2026-12-05"
         },
         {
           "toolSlug": "higgsfield",
@@ -10396,6 +10544,22 @@
           "lastVerifiedAt": "2026-10-19"
         },
         {
+          "toolSlug": "easemate",
+          "toolName": "EaseMate",
+          "resolution": "4k",
+          "audio": "off",
+          "headlineTier": "Lite",
+          "creditsPerSecond": 260,
+          "monthlyPriceUsd": 9.9,
+          "monthlyCredits": 1200,
+          "pricePerSecondUsd": 2.145,
+          "pricePer10sUsd": 21.45,
+          "pricePerMinUsd": 128.7,
+          "markupVsCheapestPct": 2879,
+          "isEntryTierLocked": false,
+          "lastVerifiedAt": "2026-12-05"
+        },
+        {
           "toolSlug": "dreamina",
           "toolName": "Dreamina (CapCut AI)",
           "resolution": "1080p",
@@ -10441,7 +10605,7 @@
           "pricePerMinUsd": 151.2,
           "markupVsCheapestPct": 3400,
           "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-12-04"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "leonardo",
@@ -10511,7 +10675,7 @@
           "costPerMinUsd": 4.82,
           "billingUnit": "per_second",
           "markupVsCheapestPct": 28,
-          "lastVerifiedAt": "2026-12-05"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "atlascloud",
@@ -10655,7 +10819,7 @@
           "costPerMinUsd": 10.41,
           "billingUnit": "per_second",
           "markupVsCheapestPct": 175,
-          "lastVerifiedAt": "2026-12-05"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "atlascloud",
@@ -10763,7 +10927,7 @@
           "costPerMinUsd": 25.76,
           "billingUnit": "per_second",
           "markupVsCheapestPct": 581,
-          "lastVerifiedAt": "2026-12-05"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "atlascloud",
@@ -10847,7 +11011,7 @@
           "costPerMinUsd": 53.44,
           "billingUnit": "per_second",
           "markupVsCheapestPct": 1314,
-          "lastVerifiedAt": "2026-12-05"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "atlascloud",
@@ -10920,8 +11084,8 @@
       "nativeAudio": true,
       "releaseYear": 2026,
       "canonicalUrl": "https://aivideowatch.com/models/minimax-h3",
-      "platformCount": 33,
-      "retailPlatformCount": 17,
+      "platformCount": 34,
+      "retailPlatformCount": 18,
       "apiPlatformCount": 20,
       "cheapestRetailPpsUsd": 0.0169,
       "cheapestRetailPerMinUsd": 1.01,
@@ -10982,7 +11146,7 @@
           "pricePerMinUsd": 1.66,
           "markupVsCheapestPct": 63,
           "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-12-05"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "magichour",
@@ -11017,6 +11181,22 @@
           "lastVerifiedAt": "2026-11-30"
         },
         {
+          "toolSlug": "topview",
+          "toolName": "TopView",
+          "resolution": "480p",
+          "audio": "unspecified",
+          "headlineTier": "Basic",
+          "creditsPerSecond": 0.15,
+          "monthlyPriceUsd": 18,
+          "monthlyCredits": 50,
+          "pricePerSecondUsd": 0.054,
+          "pricePer10sUsd": 0.54,
+          "pricePerMinUsd": 3.24,
+          "markupVsCheapestPct": 220,
+          "isEntryTierLocked": false,
+          "lastVerifiedAt": "2026-12-06"
+        },
+        {
           "toolSlug": "hailuo",
           "toolName": "Hailuo AI (MiniMax)",
           "resolution": "768p",
@@ -11030,7 +11210,7 @@
           "pricePerMinUsd": 4.41,
           "markupVsCheapestPct": 335,
           "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-12-05"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "magichour",
@@ -11063,22 +11243,6 @@
           "markupVsCheapestPct": 397,
           "isEntryTierLocked": false,
           "lastVerifiedAt": "2026-12-05"
-        },
-        {
-          "toolSlug": "topview",
-          "toolName": "TopView",
-          "resolution": "480p",
-          "audio": "unspecified",
-          "headlineTier": "Basic",
-          "creditsPerSecond": 0.25,
-          "monthlyPriceUsd": 18,
-          "monthlyCredits": 50,
-          "pricePerSecondUsd": 0.09,
-          "pricePer10sUsd": 0.9,
-          "pricePerMinUsd": 5.4,
-          "markupVsCheapestPct": 433,
-          "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-10-19"
         },
         {
           "toolSlug": "picsart",
@@ -11129,6 +11293,22 @@
           "lastVerifiedAt": "2026-10-19"
         },
         {
+          "toolSlug": "easemate",
+          "toolName": "EaseMate",
+          "resolution": "768p",
+          "audio": "on",
+          "headlineTier": "Lite",
+          "creditsPerSecond": 14,
+          "monthlyPriceUsd": 9.9,
+          "monthlyCredits": 1200,
+          "pricePerSecondUsd": 0.1155,
+          "pricePer10sUsd": 1.16,
+          "pricePerMinUsd": 6.93,
+          "markupVsCheapestPct": 583,
+          "isEntryTierLocked": false,
+          "lastVerifiedAt": "2026-12-05"
+        },
+        {
           "toolSlug": "hedra",
           "toolName": "Hedra",
           "resolution": "768p",
@@ -11158,7 +11338,7 @@
           "pricePerMinUsd": 7.56,
           "markupVsCheapestPct": 646,
           "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-12-05"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "pika",
@@ -11257,6 +11437,22 @@
           "lastVerifiedAt": "2026-10-19"
         },
         {
+          "toolSlug": "easemate",
+          "toolName": "EaseMate",
+          "resolution": "2k",
+          "audio": "on",
+          "headlineTier": "Lite",
+          "creditsPerSecond": 22,
+          "monthlyPriceUsd": 9.9,
+          "monthlyCredits": 1200,
+          "pricePerSecondUsd": 0.1815,
+          "pricePer10sUsd": 1.82,
+          "pricePerMinUsd": 10.89,
+          "markupVsCheapestPct": 974,
+          "isEntryTierLocked": false,
+          "lastVerifiedAt": "2026-12-05"
+        },
+        {
           "toolSlug": "elyum",
           "toolName": "Elyum AI",
           "resolution": "2k",
@@ -11353,6 +11549,22 @@
           "lastVerifiedAt": "2026-10-19"
         },
         {
+          "toolSlug": "topview",
+          "toolName": "TopView",
+          "resolution": "2k",
+          "audio": "unspecified",
+          "headlineTier": "Basic",
+          "creditsPerSecond": 0.6,
+          "monthlyPriceUsd": 18,
+          "monthlyCredits": 50,
+          "pricePerSecondUsd": 0.216,
+          "pricePer10sUsd": 2.16,
+          "pricePerMinUsd": 12.96,
+          "markupVsCheapestPct": 1178,
+          "isEntryTierLocked": false,
+          "lastVerifiedAt": "2026-12-06"
+        },
+        {
           "toolSlug": "pika",
           "toolName": "Pika",
           "resolution": "2k",
@@ -11398,7 +11610,7 @@
           "pricePerMinUsd": 13.5,
           "markupVsCheapestPct": 1231,
           "isEntryTierLocked": true,
-          "lastVerifiedAt": "2026-12-05"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "hedra",
@@ -11446,7 +11658,7 @@
           "pricePerMinUsd": 18,
           "markupVsCheapestPct": 1675,
           "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-12-05"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "openart",
@@ -11479,22 +11691,6 @@
           "markupVsCheapestPct": 1793,
           "isEntryTierLocked": false,
           "lastVerifiedAt": "2026-10-19"
-        },
-        {
-          "toolSlug": "topview",
-          "toolName": "TopView",
-          "resolution": "2k",
-          "audio": "unspecified",
-          "headlineTier": "Basic",
-          "creditsPerSecond": 1,
-          "monthlyPriceUsd": 18,
-          "monthlyCredits": 50,
-          "pricePerSecondUsd": 0.36,
-          "pricePer10sUsd": 3.6,
-          "pricePerMinUsd": 21.6,
-          "markupVsCheapestPct": 2030,
-          "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-12-04"
         },
         {
           "toolSlug": "pollo",
@@ -11572,7 +11768,7 @@
           "costPerMinUsd": 3,
           "billingUnit": "USD per second",
           "markupVsCheapestPct": 88,
-          "lastVerifiedAt": "2026-12-05"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "hedra",
@@ -11668,7 +11864,7 @@
           "costPerMinUsd": 4.56,
           "billingUnit": "per_second",
           "markupVsCheapestPct": 186,
-          "lastVerifiedAt": "2026-12-04"
+          "lastVerifiedAt": "2026-12-05"
         },
         {
           "toolSlug": "hailuo",
@@ -11716,7 +11912,7 @@
           "costPerMinUsd": 4.8,
           "billingUnit": "per_second",
           "markupVsCheapestPct": 201,
-          "lastVerifiedAt": "2026-12-04"
+          "lastVerifiedAt": "2026-12-05"
         },
         {
           "toolSlug": "atlascloud",
@@ -11860,7 +12056,7 @@
           "costPerMinUsd": 7.8,
           "billingUnit": "USD per second",
           "markupVsCheapestPct": 389,
-          "lastVerifiedAt": "2026-12-05"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "hedra",
@@ -11884,7 +12080,7 @@
           "costPerMinUsd": 7.8,
           "billingUnit": "per_second",
           "markupVsCheapestPct": 389,
-          "lastVerifiedAt": "2026-12-04"
+          "lastVerifiedAt": "2026-12-05"
         },
         {
           "toolSlug": "atlascloud",
@@ -11956,7 +12152,7 @@
           "costPerMinUsd": 9.6,
           "billingUnit": "USD per second",
           "markupVsCheapestPct": 502,
-          "lastVerifiedAt": "2026-12-05"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "hedra",
@@ -12044,7 +12240,7 @@
           "pricePerMinUsd": 4.73,
           "markupVsCheapestPct": 0,
           "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-12-05"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "picsart",
@@ -12124,7 +12320,7 @@
           "pricePerMinUsd": 5.8,
           "markupVsCheapestPct": 23,
           "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-12-05"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "firefly",
@@ -12204,7 +12400,7 @@
           "pricePerMinUsd": 6.75,
           "markupVsCheapestPct": 43,
           "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-12-05"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "invideo",
@@ -12444,7 +12640,7 @@
           "pricePerMinUsd": 12.96,
           "markupVsCheapestPct": 174,
           "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-12-04"
+          "lastVerifiedAt": "2026-12-05"
         },
         {
           "toolSlug": "topview",
@@ -12460,7 +12656,7 @@
           "pricePerMinUsd": 12.96,
           "markupVsCheapestPct": 174,
           "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-12-04"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "topview",
@@ -12476,7 +12672,7 @@
           "pricePerMinUsd": 12.96,
           "markupVsCheapestPct": 174,
           "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-12-04"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "lovart",
@@ -12652,7 +12848,7 @@
           "pricePerMinUsd": 36.72,
           "markupVsCheapestPct": 677,
           "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-12-04"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "imagineart",
@@ -12870,7 +13066,7 @@
           "costPerMinUsd": 6,
           "billingUnit": "per_second",
           "markupVsCheapestPct": 32,
-          "lastVerifiedAt": "2026-12-05"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "fal",
@@ -12882,7 +13078,7 @@
           "costPerMinUsd": 6,
           "billingUnit": "per_second",
           "markupVsCheapestPct": 32,
-          "lastVerifiedAt": "2026-12-05"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "aimlapi",
@@ -13098,7 +13294,7 @@
           "costPerMinUsd": 18,
           "billingUnit": "per_second",
           "markupVsCheapestPct": 295,
-          "lastVerifiedAt": "2026-12-05"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "elyum",
@@ -13132,38 +13328,22 @@
       "nativeAudio": true,
       "releaseYear": 2026,
       "canonicalUrl": "https://aivideowatch.com/models/kling-3-0-omni",
-      "platformCount": 25,
-      "retailPlatformCount": 13,
+      "platformCount": 26,
+      "retailPlatformCount": 14,
       "apiPlatformCount": 16,
-      "cheapestRetailPpsUsd": 0.0591,
-      "cheapestRetailPerMinUsd": 3.55,
-      "cheapestRetailToolSlug": "kling",
-      "cheapestRetailToolName": "Kling AI",
-      "medianRetailPpsUsd": 0.225,
+      "cheapestRetailPpsUsd": 0.065,
+      "cheapestRetailPerMinUsd": 3.9,
+      "cheapestRetailToolSlug": "higgsfield",
+      "cheapestRetailToolName": "Higgsfield",
+      "medianRetailPpsUsd": 0.2372,
       "maxRetailPpsUsd": 1.125,
       "cheapestApiPpsUsd": 0.068,
       "cheapestApiPerMinUsd": 4.08,
       "cheapestApiToolSlug": "pika-api",
       "cheapestApiToolName": "Pika API Club",
-      "arbitrageSpreadMultiple": 5.07,
-      "spreadPct": 407,
+      "arbitrageSpreadMultiple": 5.08,
+      "spreadPct": 408,
       "retailOffers": [
-        {
-          "toolSlug": "kling",
-          "toolName": "Kling AI",
-          "resolution": "720p",
-          "audio": "off",
-          "headlineTier": "Standard",
-          "creditsPerSecond": 6,
-          "monthlyPriceUsd": 6.5,
-          "monthlyCredits": 660,
-          "pricePerSecondUsd": 0.0591,
-          "pricePer10sUsd": 0.59,
-          "pricePerMinUsd": 3.55,
-          "markupVsCheapestPct": 0,
-          "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-12-05"
-        },
         {
           "toolSlug": "higgsfield",
           "toolName": "Higgsfield",
@@ -13176,7 +13356,7 @@
           "pricePerSecondUsd": 0.065,
           "pricePer10sUsd": 0.65,
           "pricePerMinUsd": 3.9,
-          "markupVsCheapestPct": 10,
+          "markupVsCheapestPct": 0,
           "isEntryTierLocked": true,
           "lastVerifiedAt": "2026-10-18"
         },
@@ -13192,7 +13372,7 @@
           "pricePerSecondUsd": 0.076,
           "pricePer10sUsd": 0.76,
           "pricePerMinUsd": 4.56,
-          "markupVsCheapestPct": 29,
+          "markupVsCheapestPct": 17,
           "isEntryTierLocked": false,
           "lastVerifiedAt": "2026-10-19"
         },
@@ -13208,23 +13388,23 @@
           "pricePerSecondUsd": 0.078,
           "pricePer10sUsd": 0.78,
           "pricePerMinUsd": 4.68,
-          "markupVsCheapestPct": 32,
+          "markupVsCheapestPct": 20,
           "isEntryTierLocked": true,
           "lastVerifiedAt": "2026-10-18"
         },
         {
           "toolSlug": "kling",
           "toolName": "Kling AI",
-          "resolution": "1080p",
+          "resolution": "720p",
           "audio": "off",
           "headlineTier": "Standard",
-          "creditsPerSecond": 8,
-          "monthlyPriceUsd": 6.5,
+          "creditsPerSecond": 6,
+          "monthlyPriceUsd": 8.8,
           "monthlyCredits": 660,
-          "pricePerSecondUsd": 0.0788,
-          "pricePer10sUsd": 0.79,
-          "pricePerMinUsd": 4.73,
-          "markupVsCheapestPct": 33,
+          "pricePerSecondUsd": 0.08,
+          "pricePer10sUsd": 0.8,
+          "pricePerMinUsd": 4.8,
+          "markupVsCheapestPct": 23,
           "isEntryTierLocked": false,
           "lastVerifiedAt": "2026-12-05"
         },
@@ -13240,7 +13420,7 @@
           "pricePerSecondUsd": 0.09,
           "pricePer10sUsd": 0.9,
           "pricePerMinUsd": 5.4,
-          "markupVsCheapestPct": 52,
+          "markupVsCheapestPct": 38,
           "isEntryTierLocked": false,
           "lastVerifiedAt": "2026-12-05"
         },
@@ -13256,9 +13436,25 @@
           "pricePerSecondUsd": 0.0999,
           "pricePer10sUsd": 1,
           "pricePerMinUsd": 5.99,
-          "markupVsCheapestPct": 69,
+          "markupVsCheapestPct": 54,
           "isEntryTierLocked": false,
           "lastVerifiedAt": "2026-10-19"
+        },
+        {
+          "toolSlug": "kling",
+          "toolName": "Kling AI",
+          "resolution": "1080p",
+          "audio": "off",
+          "headlineTier": "Standard",
+          "creditsPerSecond": 8,
+          "monthlyPriceUsd": 8.8,
+          "monthlyCredits": 660,
+          "pricePerSecondUsd": 0.1067,
+          "pricePer10sUsd": 1.07,
+          "pricePerMinUsd": 6.4,
+          "markupVsCheapestPct": 64,
+          "isEntryTierLocked": false,
+          "lastVerifiedAt": "2026-12-05"
         },
         {
           "toolSlug": "luma",
@@ -13272,7 +13468,7 @@
           "pricePerSecondUsd": 0.12,
           "pricePer10sUsd": 1.2,
           "pricePerMinUsd": 7.2,
-          "markupVsCheapestPct": 103,
+          "markupVsCheapestPct": 85,
           "isEntryTierLocked": false,
           "lastVerifiedAt": "2026-12-05"
         },
@@ -13288,7 +13484,7 @@
           "pricePerSecondUsd": 0.1249,
           "pricePer10sUsd": 1.25,
           "pricePerMinUsd": 7.49,
-          "markupVsCheapestPct": 111,
+          "markupVsCheapestPct": 92,
           "isEntryTierLocked": false,
           "lastVerifiedAt": "2026-10-19"
         },
@@ -13304,7 +13500,7 @@
           "pricePerSecondUsd": 0.125,
           "pricePer10sUsd": 1.25,
           "pricePerMinUsd": 7.5,
-          "markupVsCheapestPct": 112,
+          "markupVsCheapestPct": 92,
           "isEntryTierLocked": true,
           "lastVerifiedAt": "2026-10-19"
         },
@@ -13320,7 +13516,7 @@
           "pricePerSecondUsd": 0.1587,
           "pricePer10sUsd": 1.59,
           "pricePerMinUsd": 9.52,
-          "markupVsCheapestPct": 169,
+          "markupVsCheapestPct": 144,
           "isEntryTierLocked": false,
           "lastVerifiedAt": "2026-12-04"
         },
@@ -13336,7 +13532,7 @@
           "pricePerSecondUsd": 0.165,
           "pricePer10sUsd": 1.65,
           "pricePerMinUsd": 9.9,
-          "markupVsCheapestPct": 179,
+          "markupVsCheapestPct": 154,
           "isEntryTierLocked": false,
           "lastVerifiedAt": "2026-12-04"
         },
@@ -13352,7 +13548,7 @@
           "pricePerSecondUsd": 0.175,
           "pricePer10sUsd": 1.75,
           "pricePerMinUsd": 10.5,
-          "markupVsCheapestPct": 196,
+          "markupVsCheapestPct": 169,
           "isEntryTierLocked": true,
           "lastVerifiedAt": "2026-10-19"
         },
@@ -13368,9 +13564,9 @@
           "pricePerSecondUsd": 0.18,
           "pricePer10sUsd": 1.8,
           "pricePerMinUsd": 10.8,
-          "markupVsCheapestPct": 205,
+          "markupVsCheapestPct": 177,
           "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-12-04"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "dzine",
@@ -13384,7 +13580,7 @@
           "pricePerSecondUsd": 0.1888,
           "pricePer10sUsd": 1.89,
           "pricePerMinUsd": 11.33,
-          "markupVsCheapestPct": 219,
+          "markupVsCheapestPct": 190,
           "isEntryTierLocked": false,
           "lastVerifiedAt": "2026-11-13"
         },
@@ -13400,7 +13596,7 @@
           "pricePerSecondUsd": 0.2372,
           "pricePer10sUsd": 2.37,
           "pricePerMinUsd": 14.23,
-          "markupVsCheapestPct": 301,
+          "markupVsCheapestPct": 265,
           "isEntryTierLocked": false,
           "lastVerifiedAt": "2026-10-19"
         },
@@ -13416,7 +13612,7 @@
           "pricePerSecondUsd": 0.285,
           "pricePer10sUsd": 2.85,
           "pricePerMinUsd": 17.1,
-          "markupVsCheapestPct": 382,
+          "markupVsCheapestPct": 338,
           "isEntryTierLocked": false,
           "lastVerifiedAt": "2026-10-19"
         },
@@ -13432,9 +13628,9 @@
           "pricePerSecondUsd": 0.288,
           "pricePer10sUsd": 2.88,
           "pricePerMinUsd": 17.28,
-          "markupVsCheapestPct": 387,
+          "markupVsCheapestPct": 343,
           "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-12-04"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "higgsfield",
@@ -13448,24 +13644,8 @@
           "pricePerSecondUsd": 0.294,
           "pricePer10sUsd": 2.94,
           "pricePerMinUsd": 17.64,
-          "markupVsCheapestPct": 397,
+          "markupVsCheapestPct": 352,
           "isEntryTierLocked": true,
-          "lastVerifiedAt": "2026-12-05"
-        },
-        {
-          "toolSlug": "kling",
-          "toolName": "Kling AI",
-          "resolution": "4k",
-          "audio": "unspecified",
-          "headlineTier": "Standard",
-          "creditsPerSecond": 30,
-          "monthlyPriceUsd": 6.5,
-          "monthlyCredits": 660,
-          "pricePerSecondUsd": 0.2955,
-          "pricePer10sUsd": 2.96,
-          "pricePerMinUsd": 17.73,
-          "markupVsCheapestPct": 400,
-          "isEntryTierLocked": false,
           "lastVerifiedAt": "2026-12-05"
         },
         {
@@ -13480,7 +13660,7 @@
           "pricePerSecondUsd": 0.2967,
           "pricePer10sUsd": 2.97,
           "pricePerMinUsd": 17.8,
-          "markupVsCheapestPct": 402,
+          "markupVsCheapestPct": 356,
           "isEntryTierLocked": false,
           "lastVerifiedAt": "2026-11-13"
         },
@@ -13496,7 +13676,7 @@
           "pricePerSecondUsd": 0.3,
           "pricePer10sUsd": 3,
           "pricePerMinUsd": 18,
-          "markupVsCheapestPct": 408,
+          "markupVsCheapestPct": 362,
           "isEntryTierLocked": false,
           "lastVerifiedAt": "2026-10-19"
         },
@@ -13512,9 +13692,25 @@
           "pricePerSecondUsd": 0.3162,
           "pricePer10sUsd": 3.16,
           "pricePerMinUsd": 18.97,
-          "markupVsCheapestPct": 435,
+          "markupVsCheapestPct": 386,
           "isEntryTierLocked": false,
           "lastVerifiedAt": "2026-10-19"
+        },
+        {
+          "toolSlug": "easemate",
+          "toolName": "EaseMate",
+          "resolution": "1080p",
+          "audio": "off",
+          "headlineTier": "Lite",
+          "creditsPerSecond": 40,
+          "monthlyPriceUsd": 9.9,
+          "monthlyCredits": 1200,
+          "pricePerSecondUsd": 0.33,
+          "pricePer10sUsd": 3.3,
+          "pricePerMinUsd": 19.8,
+          "markupVsCheapestPct": 408,
+          "isEntryTierLocked": false,
+          "lastVerifiedAt": "2026-12-05"
         },
         {
           "toolSlug": "hedra",
@@ -13528,7 +13724,7 @@
           "pricePerSecondUsd": 0.35,
           "pricePer10sUsd": 3.5,
           "pricePerMinUsd": 21,
-          "markupVsCheapestPct": 492,
+          "markupVsCheapestPct": 438,
           "isEntryTierLocked": false,
           "lastVerifiedAt": "2026-10-19"
         },
@@ -13544,9 +13740,25 @@
           "pricePerSecondUsd": 0.375,
           "pricePer10sUsd": 3.75,
           "pricePerMinUsd": 22.5,
-          "markupVsCheapestPct": 535,
+          "markupVsCheapestPct": 477,
           "isEntryTierLocked": false,
           "lastVerifiedAt": "2026-10-19"
+        },
+        {
+          "toolSlug": "kling",
+          "toolName": "Kling AI",
+          "resolution": "4k",
+          "audio": "unspecified",
+          "headlineTier": "Standard",
+          "creditsPerSecond": 30,
+          "monthlyPriceUsd": 8.8,
+          "monthlyCredits": 660,
+          "pricePerSecondUsd": 0.4,
+          "pricePer10sUsd": 4,
+          "pricePerMinUsd": 24,
+          "markupVsCheapestPct": 515,
+          "isEntryTierLocked": false,
+          "lastVerifiedAt": "2026-12-05"
         },
         {
           "toolSlug": "luma",
@@ -13560,7 +13772,7 @@
           "pricePerSecondUsd": 0.441,
           "pricePer10sUsd": 4.41,
           "pricePerMinUsd": 26.46,
-          "markupVsCheapestPct": 646,
+          "markupVsCheapestPct": 578,
           "isEntryTierLocked": false,
           "lastVerifiedAt": "2026-12-05"
         },
@@ -13576,7 +13788,7 @@
           "pricePerSecondUsd": 0.5929,
           "pricePer10sUsd": 5.93,
           "pricePerMinUsd": 35.58,
-          "markupVsCheapestPct": 903,
+          "markupVsCheapestPct": 812,
           "isEntryTierLocked": false,
           "lastVerifiedAt": "2026-10-19"
         },
@@ -13592,7 +13804,7 @@
           "pricePerSecondUsd": 0.6,
           "pricePer10sUsd": 6,
           "pricePerMinUsd": 36,
-          "markupVsCheapestPct": 915,
+          "markupVsCheapestPct": 823,
           "isEntryTierLocked": true,
           "lastVerifiedAt": "2026-10-19"
         },
@@ -13608,7 +13820,7 @@
           "pricePerSecondUsd": 1.05,
           "pricePer10sUsd": 10.5,
           "pricePerMinUsd": 63,
-          "markupVsCheapestPct": 1677,
+          "markupVsCheapestPct": 1515,
           "isEntryTierLocked": false,
           "lastVerifiedAt": "2026-10-19"
         },
@@ -13624,7 +13836,7 @@
           "pricePerSecondUsd": 1.0788,
           "pricePer10sUsd": 10.79,
           "pricePerMinUsd": 64.73,
-          "markupVsCheapestPct": 1725,
+          "markupVsCheapestPct": 1560,
           "isEntryTierLocked": false,
           "lastVerifiedAt": "2026-11-13"
         },
@@ -13640,9 +13852,9 @@
           "pricePerSecondUsd": 1.08,
           "pricePer10sUsd": 10.8,
           "pricePerMinUsd": 64.8,
-          "markupVsCheapestPct": 1727,
+          "markupVsCheapestPct": 1562,
           "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-12-04"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "pollo",
@@ -13656,7 +13868,7 @@
           "pricePerSecondUsd": 1.125,
           "pricePer10sUsd": 11.25,
           "pricePerMinUsd": 67.5,
-          "markupVsCheapestPct": 1804,
+          "markupVsCheapestPct": 1631,
           "isEntryTierLocked": false,
           "lastVerifiedAt": "2026-10-19"
         }
@@ -13673,6 +13885,18 @@
           "billingUnit": "USD per second",
           "markupVsCheapestPct": 0,
           "lastVerifiedAt": "2026-11-30"
+        },
+        {
+          "toolSlug": "higgsfield",
+          "toolName": "Higgsfield",
+          "resolution": "unspecified",
+          "audio": "unspecified",
+          "costPerSecondUsd": 0.0683,
+          "costPer10sUsd": 0.68,
+          "costPerMinUsd": 4.1,
+          "billingUnit": "per_second",
+          "markupVsCheapestPct": 0,
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "kie",
@@ -13708,7 +13932,7 @@
           "costPerMinUsd": 4.8,
           "billingUnit": "per_second",
           "markupVsCheapestPct": 18,
-          "lastVerifiedAt": "2026-12-04"
+          "lastVerifiedAt": "2026-12-05"
         },
         {
           "toolSlug": "kling",
@@ -13744,7 +13968,7 @@
           "costPerMinUsd": 5.04,
           "billingUnit": "per_second",
           "markupVsCheapestPct": 24,
-          "lastVerifiedAt": "2026-12-05"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "hedra",
@@ -13805,18 +14029,6 @@
           "billingUnit": "USD per second",
           "markupVsCheapestPct": 32,
           "lastVerifiedAt": "2026-10-18"
-        },
-        {
-          "toolSlug": "higgsfield",
-          "toolName": "Higgsfield",
-          "resolution": "unspecified",
-          "audio": "unspecified",
-          "costPerSecondUsd": 0.0911,
-          "costPer10sUsd": 0.91,
-          "costPerMinUsd": 5.47,
-          "billingUnit": "per_second",
-          "markupVsCheapestPct": 34,
-          "lastVerifiedAt": "2026-12-04"
         },
         {
           "toolSlug": "atlascloud",
@@ -14044,8 +14256,8 @@
       "nativeAudio": false,
       "releaseYear": 2026,
       "canonicalUrl": "https://aivideowatch.com/models/seedance-2-0-mini",
-      "platformCount": 25,
-      "retailPlatformCount": 18,
+      "platformCount": 26,
+      "retailPlatformCount": 19,
       "apiPlatformCount": 9,
       "cheapestRetailPpsUsd": 0.0245,
       "cheapestRetailPerMinUsd": 1.47,
@@ -14106,7 +14318,7 @@
           "pricePerMinUsd": 2.4,
           "markupVsCheapestPct": 63,
           "isEntryTierLocked": true,
-          "lastVerifiedAt": "2026-12-05"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "higgsfield",
@@ -14298,7 +14510,7 @@
           "pricePerMinUsd": 5.4,
           "markupVsCheapestPct": 267,
           "isEntryTierLocked": true,
-          "lastVerifiedAt": "2026-12-05"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "elyum",
@@ -14317,6 +14529,22 @@
           "lastVerifiedAt": "2026-11-30"
         },
         {
+          "toolSlug": "easemate",
+          "toolName": "EaseMate",
+          "resolution": "480p",
+          "audio": "off",
+          "headlineTier": "Lite",
+          "creditsPerSecond": 12,
+          "monthlyPriceUsd": 9.9,
+          "monthlyCredits": 1200,
+          "pricePerSecondUsd": 0.099,
+          "pricePer10sUsd": 0.99,
+          "pricePerMinUsd": 5.94,
+          "markupVsCheapestPct": 304,
+          "isEntryTierLocked": false,
+          "lastVerifiedAt": "2026-12-05"
+        },
+        {
           "toolSlug": "topview",
           "toolName": "TopView",
           "resolution": "480p",
@@ -14330,7 +14558,7 @@
           "pricePerMinUsd": 6.05,
           "markupVsCheapestPct": 311,
           "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-12-04"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "invideo",
@@ -14410,7 +14638,7 @@
           "pricePerMinUsd": 8,
           "markupVsCheapestPct": 444,
           "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-12-04"
+          "lastVerifiedAt": "2026-12-05"
         },
         {
           "toolSlug": "openart",
@@ -14458,7 +14686,7 @@
           "pricePerMinUsd": 9,
           "markupVsCheapestPct": 512,
           "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-12-05"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "hedra",
@@ -14493,6 +14721,22 @@
           "lastVerifiedAt": "2026-10-19"
         },
         {
+          "toolSlug": "topview",
+          "toolName": "TopView",
+          "resolution": "720p",
+          "audio": "unspecified",
+          "headlineTier": "Basic",
+          "creditsPerSecond": 0.52,
+          "monthlyPriceUsd": 18,
+          "monthlyCredits": 50,
+          "pricePerSecondUsd": 0.1872,
+          "pricePer10sUsd": 1.87,
+          "pricePerMinUsd": 11.23,
+          "markupVsCheapestPct": 664,
+          "isEntryTierLocked": false,
+          "lastVerifiedAt": "2026-12-06"
+        },
+        {
           "toolSlug": "magichour",
           "toolName": "Magic Hour",
           "resolution": "720p",
@@ -14507,6 +14751,22 @@
           "markupVsCheapestPct": 684,
           "isEntryTierLocked": false,
           "lastVerifiedAt": "2026-10-19"
+        },
+        {
+          "toolSlug": "easemate",
+          "toolName": "EaseMate",
+          "resolution": "720p",
+          "audio": "off",
+          "headlineTier": "Lite",
+          "creditsPerSecond": 24,
+          "monthlyPriceUsd": 9.9,
+          "monthlyCredits": 1200,
+          "pricePerSecondUsd": 0.198,
+          "pricePer10sUsd": 1.98,
+          "pricePerMinUsd": 11.88,
+          "markupVsCheapestPct": 708,
+          "isEntryTierLocked": false,
+          "lastVerifiedAt": "2026-12-05"
         },
         {
           "toolSlug": "dreamina",
@@ -14555,22 +14815,6 @@
           "markupVsCheapestPct": 822,
           "isEntryTierLocked": false,
           "lastVerifiedAt": "2026-10-19"
-        },
-        {
-          "toolSlug": "topview",
-          "toolName": "TopView",
-          "resolution": "720p",
-          "audio": "unspecified",
-          "headlineTier": "Basic",
-          "creditsPerSecond": 0.65,
-          "monthlyPriceUsd": 18,
-          "monthlyCredits": 50,
-          "pricePerSecondUsd": 0.234,
-          "pricePer10sUsd": 2.34,
-          "pricePerMinUsd": 14.04,
-          "markupVsCheapestPct": 855,
-          "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-12-04"
         },
         {
           "toolSlug": "dreamina",
@@ -14716,7 +14960,7 @@
           "costPerMinUsd": 4.33,
           "billingUnit": "per_second",
           "markupVsCheapestPct": 279,
-          "lastVerifiedAt": "2026-12-05"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "hedra",
@@ -14800,7 +15044,7 @@
           "costPerMinUsd": 9.28,
           "billingUnit": "per_second",
           "markupVsCheapestPct": 714,
-          "lastVerifiedAt": "2026-12-05"
+          "lastVerifiedAt": "2026-12-06"
         }
       ]
     },
@@ -14824,8 +15068,8 @@
       "nativeAudio": true,
       "releaseYear": 2026,
       "canonicalUrl": "https://aivideowatch.com/models/seedance-2-0-fast",
-      "platformCount": 23,
-      "retailPlatformCount": 17,
+      "platformCount": 24,
+      "retailPlatformCount": 18,
       "apiPlatformCount": 9,
       "cheapestRetailPpsUsd": 0.049,
       "cheapestRetailPerMinUsd": 2.94,
@@ -14886,7 +15130,7 @@
           "pricePerMinUsd": 3.73,
           "markupVsCheapestPct": 27,
           "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-12-05"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "pixverse",
@@ -14902,7 +15146,7 @@
           "pricePerMinUsd": 4.5,
           "markupVsCheapestPct": 53,
           "isEntryTierLocked": true,
-          "lastVerifiedAt": "2026-12-05"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "invideo",
@@ -15030,7 +15274,7 @@
           "pricePerMinUsd": 8.64,
           "markupVsCheapestPct": 194,
           "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-12-04"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "firefly",
@@ -15062,7 +15306,7 @@
           "pricePerMinUsd": 9,
           "markupVsCheapestPct": 206,
           "isEntryTierLocked": true,
-          "lastVerifiedAt": "2026-12-05"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "leonardo",
@@ -15079,6 +15323,22 @@
           "markupVsCheapestPct": 224,
           "isEntryTierLocked": false,
           "lastVerifiedAt": "2026-10-19"
+        },
+        {
+          "toolSlug": "easemate",
+          "toolName": "EaseMate",
+          "resolution": "480p",
+          "audio": "off",
+          "headlineTier": "Lite",
+          "creditsPerSecond": 20,
+          "monthlyPriceUsd": 9.9,
+          "monthlyCredits": 1200,
+          "pricePerSecondUsd": 0.165,
+          "pricePer10sUsd": 1.65,
+          "pricePerMinUsd": 9.9,
+          "markupVsCheapestPct": 237,
+          "isEntryTierLocked": false,
+          "lastVerifiedAt": "2026-12-05"
         },
         {
           "toolSlug": "invideo",
@@ -15206,7 +15466,7 @@
           "pricePerMinUsd": 14.4,
           "markupVsCheapestPct": 390,
           "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-12-05"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "hedra",
@@ -15270,7 +15530,7 @@
           "pricePerMinUsd": 17.28,
           "markupVsCheapestPct": 488,
           "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-12-04"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "magichour",
@@ -15337,6 +15597,22 @@
           "lastVerifiedAt": "2026-12-05"
         },
         {
+          "toolSlug": "easemate",
+          "toolName": "EaseMate",
+          "resolution": "720p",
+          "audio": "off",
+          "headlineTier": "Lite",
+          "creditsPerSecond": 48,
+          "monthlyPriceUsd": 9.9,
+          "monthlyCredits": 1200,
+          "pricePerSecondUsd": 0.396,
+          "pricePer10sUsd": 3.96,
+          "pricePerMinUsd": 23.76,
+          "markupVsCheapestPct": 708,
+          "isEntryTierLocked": false,
+          "lastVerifiedAt": "2026-12-05"
+        },
+        {
           "toolSlug": "ltx",
           "toolName": "LTX Studio",
           "resolution": "720p",
@@ -15382,7 +15658,7 @@
           "pricePerMinUsd": 39.74,
           "markupVsCheapestPct": 1252,
           "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-12-04"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "higgsfield",
@@ -15612,7 +15888,7 @@
           "costPerMinUsd": 14.51,
           "billingUnit": "per_second",
           "markupVsCheapestPct": 404,
-          "lastVerifiedAt": "2026-12-05"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "elyum",
@@ -15658,14 +15934,14 @@
       "nativeAudio": true,
       "releaseYear": 2026,
       "canonicalUrl": "https://aivideowatch.com/models/wan-3-0-prime",
-      "platformCount": 23,
-      "retailPlatformCount": 14,
+      "platformCount": 24,
+      "retailPlatformCount": 15,
       "apiPlatformCount": 14,
       "cheapestRetailPpsUsd": 0.0612,
       "cheapestRetailPerMinUsd": 3.67,
       "cheapestRetailToolSlug": "higgsfield",
       "cheapestRetailToolName": "Higgsfield",
-      "medianRetailPpsUsd": 0.2315,
+      "medianRetailPpsUsd": 0.231,
       "maxRetailPpsUsd": 0.7552,
       "cheapestApiPpsUsd": 0.051,
       "cheapestApiPerMinUsd": 3.06,
@@ -15803,6 +16079,22 @@
           "lastVerifiedAt": "2026-11-13"
         },
         {
+          "toolSlug": "easemate",
+          "toolName": "EaseMate",
+          "resolution": "480p",
+          "audio": "on",
+          "headlineTier": "Lite",
+          "creditsPerSecond": 14,
+          "monthlyPriceUsd": 9.9,
+          "monthlyCredits": 1200,
+          "pricePerSecondUsd": 0.1155,
+          "pricePer10sUsd": 1.16,
+          "pricePerMinUsd": 6.93,
+          "markupVsCheapestPct": 139,
+          "isEntryTierLocked": false,
+          "lastVerifiedAt": "2026-12-05"
+        },
+        {
           "toolSlug": "openart",
           "toolName": "OpenArt",
           "resolution": "480p",
@@ -15896,7 +16188,7 @@
           "pricePerMinUsd": 9.72,
           "markupVsCheapestPct": 235,
           "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-12-04"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "pika",
@@ -15928,7 +16220,7 @@
           "pricePerMinUsd": 11.25,
           "markupVsCheapestPct": 288,
           "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-12-05"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "dzine",
@@ -15977,6 +16269,22 @@
           "markupVsCheapestPct": 351,
           "isEntryTierLocked": true,
           "lastVerifiedAt": "2026-11-13"
+        },
+        {
+          "toolSlug": "easemate",
+          "toolName": "EaseMate",
+          "resolution": "720p",
+          "audio": "on",
+          "headlineTier": "Lite",
+          "creditsPerSecond": 28,
+          "monthlyPriceUsd": 9.9,
+          "monthlyCredits": 1200,
+          "pricePerSecondUsd": 0.231,
+          "pricePer10sUsd": 2.31,
+          "pricePerMinUsd": 13.86,
+          "markupVsCheapestPct": 378,
+          "isEntryTierLocked": false,
+          "lastVerifiedAt": "2026-12-05"
         },
         {
           "toolSlug": "openart",
@@ -16040,7 +16348,7 @@
           "pricePerMinUsd": 16.2,
           "markupVsCheapestPct": 459,
           "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-12-04"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "picsart",
@@ -16171,6 +16479,22 @@
           "lastVerifiedAt": "2026-11-13"
         },
         {
+          "toolSlug": "easemate",
+          "toolName": "EaseMate",
+          "resolution": "1080p",
+          "audio": "on",
+          "headlineTier": "Lite",
+          "creditsPerSecond": 56,
+          "monthlyPriceUsd": 9.9,
+          "monthlyCredits": 1200,
+          "pricePerSecondUsd": 0.462,
+          "pricePer10sUsd": 4.62,
+          "pricePerMinUsd": 27.72,
+          "markupVsCheapestPct": 857,
+          "isEntryTierLocked": false,
+          "lastVerifiedAt": "2026-12-05"
+        },
+        {
           "toolSlug": "openart",
           "toolName": "OpenArt",
           "resolution": "1080p",
@@ -16200,7 +16524,7 @@
           "pricePerMinUsd": 32.4,
           "markupVsCheapestPct": 1018,
           "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-12-04"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "hedra",
@@ -16290,7 +16614,7 @@
           "costPerMinUsd": 3.06,
           "billingUnit": "per_second",
           "markupVsCheapestPct": 0,
-          "lastVerifiedAt": "2026-12-05"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "cometapi",
@@ -16314,7 +16638,7 @@
           "costPerMinUsd": 3.47,
           "billingUnit": "per_second",
           "markupVsCheapestPct": 13,
-          "lastVerifiedAt": "2026-12-04"
+          "lastVerifiedAt": "2026-12-05"
         },
         {
           "toolSlug": "elyum",
@@ -16398,7 +16722,7 @@
           "costPerMinUsd": 4.08,
           "billingUnit": "USD per second",
           "markupVsCheapestPct": 33,
-          "lastVerifiedAt": "2026-12-05"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "picsart",
@@ -16458,7 +16782,7 @@
           "costPerMinUsd": 6.3,
           "billingUnit": "per_second",
           "markupVsCheapestPct": 106,
-          "lastVerifiedAt": "2026-12-05"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "elyum",
@@ -16518,7 +16842,7 @@
           "costPerMinUsd": 8.4,
           "billingUnit": "USD per second",
           "markupVsCheapestPct": 175,
-          "lastVerifiedAt": "2026-12-05"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "wan",
@@ -16578,7 +16902,7 @@
           "costPerMinUsd": 12.6,
           "billingUnit": "per_second",
           "markupVsCheapestPct": 312,
-          "lastVerifiedAt": "2026-12-05"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "elyum",
@@ -16650,7 +16974,7 @@
           "costPerMinUsd": 16.8,
           "billingUnit": "USD per second",
           "markupVsCheapestPct": 449,
-          "lastVerifiedAt": "2026-12-05"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "wan",
@@ -16729,13 +17053,13 @@
       "cheapestRetailToolSlug": "invideo",
       "cheapestRetailToolName": "InVideo AI",
       "medianRetailPpsUsd": 0.1554,
-      "maxRetailPpsUsd": 1.2276,
+      "maxRetailPpsUsd": 0.7668,
       "cheapestApiPpsUsd": 0.0208,
       "cheapestApiPerMinUsd": 1.25,
       "cheapestApiToolSlug": "segmind",
       "cheapestApiToolName": "Segmind",
-      "arbitrageSpreadMultiple": 6.55,
-      "spreadPct": 555,
+      "arbitrageSpreadMultiple": 4.08,
+      "spreadPct": 308,
       "retailOffers": [
         {
           "toolSlug": "invideo",
@@ -16911,7 +17235,7 @@
           "pricePerMinUsd": 3.96,
           "markupVsCheapestPct": 257,
           "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-11-25"
+          "lastVerifiedAt": "2026-12-05"
         },
         {
           "toolSlug": "googleflow",
@@ -17231,7 +17555,7 @@
           "pricePerMinUsd": 11.88,
           "markupVsCheapestPct": 970,
           "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-11-25"
+          "lastVerifiedAt": "2026-12-05"
         },
         {
           "toolSlug": "heygen",
@@ -17298,6 +17622,22 @@
           "lastVerifiedAt": "2026-11-30"
         },
         {
+          "toolSlug": "topview",
+          "toolName": "TopView",
+          "resolution": "720p",
+          "audio": "unspecified",
+          "headlineTier": "Basic",
+          "creditsPerSecond": 0.72,
+          "monthlyPriceUsd": 18,
+          "monthlyCredits": 50,
+          "pricePerSecondUsd": 0.2592,
+          "pricePer10sUsd": 2.59,
+          "pricePerMinUsd": 15.55,
+          "markupVsCheapestPct": 1301,
+          "isEntryTierLocked": false,
+          "lastVerifiedAt": "2026-12-06"
+        },
+        {
           "toolSlug": "easemate",
           "toolName": "EaseMate",
           "resolution": "1080p",
@@ -17311,7 +17651,7 @@
           "pricePerMinUsd": 17.32,
           "markupVsCheapestPct": 1461,
           "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-11-25"
+          "lastVerifiedAt": "2026-12-05"
         },
         {
           "toolSlug": "artlist",
@@ -17412,18 +17752,18 @@
         {
           "toolSlug": "topview",
           "toolName": "TopView",
-          "resolution": "720p",
+          "resolution": "1080p",
           "audio": "unspecified",
           "headlineTier": "Basic",
-          "creditsPerSecond": 1.15,
+          "creditsPerSecond": 1.06,
           "monthlyPriceUsd": 18,
           "monthlyCredits": 50,
-          "pricePerSecondUsd": 0.414,
-          "pricePer10sUsd": 4.14,
-          "pricePerMinUsd": 24.84,
-          "markupVsCheapestPct": 2138,
+          "pricePerSecondUsd": 0.3816,
+          "pricePer10sUsd": 3.82,
+          "pricePerMinUsd": 22.9,
+          "markupVsCheapestPct": 1963,
           "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-11-25"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "dreamina",
@@ -17455,7 +17795,7 @@
           "pricePerMinUsd": 34.65,
           "markupVsCheapestPct": 3022,
           "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-11-25"
+          "lastVerifiedAt": "2026-12-05"
         },
         {
           "toolSlug": "artlist",
@@ -17470,22 +17810,6 @@
           "pricePer10sUsd": 6.06,
           "pricePerMinUsd": 36.35,
           "markupVsCheapestPct": 3175,
-          "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-11-25"
-        },
-        {
-          "toolSlug": "topview",
-          "toolName": "TopView",
-          "resolution": "1080p",
-          "audio": "unspecified",
-          "headlineTier": "Basic",
-          "creditsPerSecond": 1.7,
-          "monthlyPriceUsd": 18,
-          "monthlyCredits": 50,
-          "pricePerSecondUsd": 0.612,
-          "pricePer10sUsd": 6.12,
-          "pricePerMinUsd": 36.72,
-          "markupVsCheapestPct": 3208,
           "isEntryTierLocked": false,
           "lastVerifiedAt": "2026-11-25"
         },
@@ -17511,15 +17835,15 @@
           "resolution": "4k",
           "audio": "unspecified",
           "headlineTier": "Basic",
-          "creditsPerSecond": 3.41,
+          "creditsPerSecond": 2.13,
           "monthlyPriceUsd": 18,
           "monthlyCredits": 50,
-          "pricePerSecondUsd": 1.2276,
-          "pricePer10sUsd": 12.28,
-          "pricePerMinUsd": 73.66,
-          "markupVsCheapestPct": 6536,
+          "pricePerSecondUsd": 0.7668,
+          "pricePer10sUsd": 7.67,
+          "pricePerMinUsd": 46.01,
+          "markupVsCheapestPct": 4045,
           "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-11-25"
+          "lastVerifiedAt": "2026-12-06"
         }
       ],
       "apiOffers": [
@@ -17677,7 +18001,7 @@
           "costPerMinUsd": 4.91,
           "billingUnit": "per_second",
           "markupVsCheapestPct": 294,
-          "lastVerifiedAt": "2026-12-05"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "atlascloud",
@@ -17761,7 +18085,7 @@
           "costPerMinUsd": 7.37,
           "billingUnit": "per_second",
           "markupVsCheapestPct": 491,
-          "lastVerifiedAt": "2026-12-05"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "atlascloud",
@@ -17833,7 +18157,7 @@
           "costPerMinUsd": 14.74,
           "billingUnit": "per_second",
           "markupVsCheapestPct": 1081,
-          "lastVerifiedAt": "2026-12-05"
+          "lastVerifiedAt": "2026-12-06"
         }
       ]
     },
@@ -18108,7 +18432,7 @@
           "pricePerMinUsd": 10.08,
           "markupVsCheapestPct": 784,
           "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-10-19"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "openart",
@@ -18194,7 +18518,7 @@
           "costPerMinUsd": 1.76,
           "billingUnit": "per_clip_6s",
           "markupVsCheapestPct": 13,
-          "lastVerifiedAt": "2026-12-04"
+          "lastVerifiedAt": "2026-12-05"
         },
         {
           "toolSlug": "aimlapi",
@@ -18398,6 +18722,366 @@
           "costPerMinUsd": 6.1,
           "billingUnit": "per_clip_6s",
           "markupVsCheapestPct": 291,
+          "lastVerifiedAt": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "slug": "kling-4-0-flash",
+      "name": "Kling 4.0 Flash",
+      "modelNorm": "Kling 4.0 Flash",
+      "creatorCompany": "Kuaishou",
+      "family": "Kling",
+      "isKeyModel": false,
+      "status": "active",
+      "maxResolution": "720p",
+      "resolutions": [
+        "720p"
+      ],
+      "maxDurationSec": 15,
+      "nativeAudio": true,
+      "releaseYear": 2026,
+      "canonicalUrl": "https://aivideowatch.com/models/kling-4-0-flash",
+      "platformCount": 20,
+      "retailPlatformCount": 12,
+      "apiPlatformCount": 11,
+      "cheapestRetailPpsUsd": 0.0735,
+      "cheapestRetailPerMinUsd": 4.41,
+      "cheapestRetailToolSlug": "higgsfield",
+      "cheapestRetailToolName": "Higgsfield",
+      "medianRetailPpsUsd": 0.1086,
+      "maxRetailPpsUsd": 0.315,
+      "cheapestApiPpsUsd": 0.085,
+      "cheapestApiPerMinUsd": 5.1,
+      "cheapestApiToolSlug": "kie",
+      "cheapestApiToolName": "Kie.ai",
+      "arbitrageSpreadMultiple": 4.29,
+      "spreadPct": 329,
+      "retailOffers": [
+        {
+          "toolSlug": "higgsfield",
+          "toolName": "Higgsfield",
+          "resolution": "720p",
+          "audio": "unspecified",
+          "headlineTier": "Plus",
+          "creditsPerSecond": 1.5,
+          "monthlyPriceUsd": 49,
+          "monthlyCredits": 1000,
+          "pricePerSecondUsd": 0.0735,
+          "pricePer10sUsd": 0.74,
+          "pricePerMinUsd": 4.41,
+          "markupVsCheapestPct": 0,
+          "isEntryTierLocked": true,
+          "lastVerifiedAt": "2026-12-05"
+        },
+        {
+          "toolSlug": "kling",
+          "toolName": "Kling AI",
+          "resolution": "720p",
+          "audio": "unspecified",
+          "headlineTier": "Standard",
+          "creditsPerSecond": 6,
+          "monthlyPriceUsd": 8.8,
+          "monthlyCredits": 660,
+          "pricePerSecondUsd": 0.08,
+          "pricePer10sUsd": 0.8,
+          "pricePerMinUsd": 4.8,
+          "markupVsCheapestPct": 9,
+          "isEntryTierLocked": false,
+          "lastVerifiedAt": "2026-12-05"
+        },
+        {
+          "toolSlug": "lovart",
+          "toolName": "Lovart",
+          "resolution": "720p",
+          "audio": "unspecified",
+          "headlineTier": "Starter",
+          "creditsPerSecond": 9,
+          "monthlyPriceUsd": 19,
+          "monthlyCredits": 2000,
+          "pricePerSecondUsd": 0.0855,
+          "pricePer10sUsd": 0.86,
+          "pricePerMinUsd": 5.13,
+          "markupVsCheapestPct": 16,
+          "isEntryTierLocked": false,
+          "lastVerifiedAt": "2026-11-13"
+        },
+        {
+          "toolSlug": "seaart",
+          "toolName": "SeaArt",
+          "resolution": "720p",
+          "audio": "unspecified",
+          "headlineTier": "Beginner",
+          "creditsPerSecond": 130,
+          "monthlyPriceUsd": 5.99,
+          "monthlyCredits": 9000,
+          "pricePerSecondUsd": 0.0865,
+          "pricePer10sUsd": 0.87,
+          "pricePerMinUsd": 5.19,
+          "markupVsCheapestPct": 18,
+          "isEntryTierLocked": false,
+          "lastVerifiedAt": "2026-11-08"
+        },
+        {
+          "toolSlug": "picsart",
+          "toolName": "Picsart",
+          "resolution": "unspecified",
+          "audio": "unspecified",
+          "headlineTier": "Pro",
+          "creditsPerSecond": 3,
+          "monthlyPriceUsd": 15,
+          "monthlyCredits": 500,
+          "pricePerSecondUsd": 0.09,
+          "pricePer10sUsd": 0.9,
+          "pricePerMinUsd": 5.4,
+          "markupVsCheapestPct": 22,
+          "isEntryTierLocked": false,
+          "lastVerifiedAt": "2026-11-08"
+        },
+        {
+          "toolSlug": "luma",
+          "toolName": "Luma Dream Machine",
+          "resolution": "720p",
+          "audio": "on",
+          "headlineTier": "Plus",
+          "creditsPerSecond": 32,
+          "monthlyPriceUsd": 30,
+          "monthlyCredits": 10000,
+          "pricePerSecondUsd": 0.096,
+          "pricePer10sUsd": 0.96,
+          "pricePerMinUsd": 5.76,
+          "markupVsCheapestPct": 31,
+          "isEntryTierLocked": false,
+          "lastVerifiedAt": "2026-12-05"
+        },
+        {
+          "toolSlug": "artlist",
+          "toolName": "Artlist",
+          "resolution": "720p",
+          "audio": "on",
+          "headlineTier": "AI Starter",
+          "creditsPerSecond": 100,
+          "monthlyPriceUsd": 19.99,
+          "monthlyCredits": 16500,
+          "pricePerSecondUsd": 0.1212,
+          "pricePer10sUsd": 1.21,
+          "pricePerMinUsd": 7.27,
+          "markupVsCheapestPct": 65,
+          "isEntryTierLocked": false,
+          "lastVerifiedAt": "2026-11-25"
+        },
+        {
+          "toolSlug": "krea",
+          "toolName": "Krea",
+          "resolution": "720p",
+          "audio": "unspecified",
+          "headlineTier": "Pro",
+          "creditsPerSecond": 69.6,
+          "monthlyPriceUsd": 42,
+          "monthlyCredits": 20000,
+          "pricePerSecondUsd": 0.1462,
+          "pricePer10sUsd": 1.46,
+          "pricePerMinUsd": 8.77,
+          "markupVsCheapestPct": 99,
+          "isEntryTierLocked": true,
+          "lastVerifiedAt": "2026-11-13"
+        },
+        {
+          "toolSlug": "openart",
+          "toolName": "OpenArt",
+          "resolution": "720p",
+          "audio": "unspecified",
+          "headlineTier": "Starter",
+          "creditsPerSecond": 50,
+          "monthlyPriceUsd": 14,
+          "monthlyCredits": 4000,
+          "pricePerSecondUsd": 0.175,
+          "pricePer10sUsd": 1.75,
+          "pricePerMinUsd": 10.5,
+          "markupVsCheapestPct": 138,
+          "isEntryTierLocked": false,
+          "lastVerifiedAt": "2026-11-13"
+        },
+        {
+          "toolSlug": "easemate",
+          "toolName": "EaseMate",
+          "resolution": "720p",
+          "audio": "on",
+          "headlineTier": "Lite",
+          "creditsPerSecond": 35,
+          "monthlyPriceUsd": 9.9,
+          "monthlyCredits": 1200,
+          "pricePerSecondUsd": 0.2888,
+          "pricePer10sUsd": 2.89,
+          "pricePerMinUsd": 17.33,
+          "markupVsCheapestPct": 293,
+          "isEntryTierLocked": false,
+          "lastVerifiedAt": "2026-12-05"
+        },
+        {
+          "toolSlug": "pollo",
+          "toolName": "Pollo AI",
+          "resolution": "720p",
+          "audio": "unspecified",
+          "headlineTier": "Lite",
+          "creditsPerSecond": 8.4,
+          "monthlyPriceUsd": 15,
+          "monthlyCredits": 400,
+          "pricePerSecondUsd": 0.315,
+          "pricePer10sUsd": 3.15,
+          "pricePerMinUsd": 18.9,
+          "markupVsCheapestPct": 329,
+          "isEntryTierLocked": false,
+          "lastVerifiedAt": "2026-11-13"
+        },
+        {
+          "toolSlug": "nightcafe",
+          "toolName": "NightCafe",
+          "resolution": "unspecified",
+          "audio": "unspecified",
+          "headlineTier": "AI Enthusiast",
+          "creditsPerSecond": 7.5,
+          "monthlyPriceUsd": 24.99,
+          "monthlyCredits": 500,
+          "pricePerSecondUsd": 0.3749,
+          "pricePer10sUsd": 3.75,
+          "pricePerMinUsd": 22.49,
+          "markupVsCheapestPct": 410,
+          "isEntryTierLocked": false,
+          "lastVerifiedAt": "2026-11-08"
+        }
+      ],
+      "apiOffers": [
+        {
+          "toolSlug": "kie",
+          "toolName": "Kie.ai",
+          "resolution": "720p",
+          "audio": "on",
+          "costPerSecondUsd": 0.085,
+          "costPer10sUsd": 0.85,
+          "costPerMinUsd": 5.1,
+          "billingUnit": "per_second",
+          "markupVsCheapestPct": 0,
+          "lastVerifiedAt": "2026-12-04"
+        },
+        {
+          "toolSlug": "atlascloud",
+          "toolName": "Atlas Cloud",
+          "resolution": "720p",
+          "audio": "on",
+          "costPerSecondUsd": 0.0857,
+          "costPer10sUsd": 0.86,
+          "costPerMinUsd": 5.14,
+          "billingUnit": "per_second",
+          "markupVsCheapestPct": 1,
+          "lastVerifiedAt": "2026-12-04"
+        },
+        {
+          "toolSlug": "runway",
+          "toolName": "Runway",
+          "resolution": "720p",
+          "audio": "unspecified",
+          "costPerSecondUsd": 0.094,
+          "costPer10sUsd": 0.94,
+          "costPerMinUsd": 5.64,
+          "billingUnit": "USD per second",
+          "markupVsCheapestPct": 11,
+          "lastVerifiedAt": "2026-11-30"
+        },
+        {
+          "toolSlug": "kling",
+          "toolName": "Kling AI",
+          "resolution": "720p",
+          "audio": "on",
+          "costPerSecondUsd": 0.094,
+          "costPer10sUsd": 0.94,
+          "costPerMinUsd": 5.64,
+          "billingUnit": "per_second",
+          "markupVsCheapestPct": 11,
+          "lastVerifiedAt": "2026-12-04"
+        },
+        {
+          "toolSlug": "higgsfield",
+          "toolName": "Higgsfield",
+          "resolution": "720p",
+          "audio": "unspecified",
+          "costPerSecondUsd": 0.094,
+          "costPer10sUsd": 0.94,
+          "costPerMinUsd": 5.64,
+          "billingUnit": "per_second",
+          "markupVsCheapestPct": 11,
+          "lastVerifiedAt": "2026-12-06"
+        },
+        {
+          "toolSlug": "picsart",
+          "toolName": "Picsart",
+          "resolution": "unspecified",
+          "audio": "unspecified",
+          "costPerSecondUsd": 0.094,
+          "costPer10sUsd": 0.94,
+          "costPerMinUsd": 5.64,
+          "billingUnit": "per_second",
+          "markupVsCheapestPct": 11,
+          "lastVerifiedAt": "2026-12-04"
+        },
+        {
+          "toolSlug": "fal",
+          "toolName": "fal.ai",
+          "resolution": "720p",
+          "audio": "unspecified",
+          "costPerSecondUsd": 0.094,
+          "costPer10sUsd": 0.94,
+          "costPerMinUsd": 5.64,
+          "billingUnit": "per_second",
+          "markupVsCheapestPct": 11,
+          "lastVerifiedAt": "2026-12-06"
+        },
+        {
+          "toolSlug": "hedra",
+          "toolName": "Hedra",
+          "resolution": "720p",
+          "audio": "on",
+          "costPerSecondUsd": 0.094,
+          "costPer10sUsd": 0.94,
+          "costPerMinUsd": 5.64,
+          "billingUnit": "per_second",
+          "markupVsCheapestPct": 11,
+          "lastVerifiedAt": "2026-12-05"
+        },
+        {
+          "toolSlug": "wavespeed",
+          "toolName": "WaveSpeed",
+          "resolution": "unspecified",
+          "audio": "unspecified",
+          "costPerSecondUsd": 0.094,
+          "costPer10sUsd": 0.94,
+          "costPerMinUsd": 5.64,
+          "billingUnit": "per_second",
+          "markupVsCheapestPct": 11,
+          "lastVerifiedAt": "2026-12-04"
+        },
+        {
+          "toolSlug": "evolink",
+          "toolName": "EvoLink",
+          "resolution": "720p",
+          "audio": "on",
+          "costPerSecondUsd": 0.094,
+          "costPer10sUsd": 0.94,
+          "costPerMinUsd": 5.64,
+          "billingUnit": "per_second",
+          "markupVsCheapestPct": 11,
+          "lastVerifiedAt": "2026-12-05"
+        },
+        {
+          "toolSlug": "piapi",
+          "toolName": "PiAPI",
+          "resolution": "720p",
+          "audio": "on",
+          "costPerSecondUsd": 0.1,
+          "costPer10sUsd": 1,
+          "costPerMinUsd": 6,
+          "billingUnit": "per_second",
+          "markupVsCheapestPct": 18,
           "lastVerifiedAt": "2026-12-04"
         }
       ]
@@ -18610,7 +19294,7 @@
           "pricePerMinUsd": 4.5,
           "markupVsCheapestPct": 108,
           "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-12-05"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "pixverse",
@@ -18626,7 +19310,7 @@
           "pricePerMinUsd": 4.5,
           "markupVsCheapestPct": 108,
           "isEntryTierLocked": true,
-          "lastVerifiedAt": "2026-12-05"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "magichour",
@@ -18706,7 +19390,7 @@
           "pricePerMinUsd": 9,
           "markupVsCheapestPct": 317,
           "isEntryTierLocked": true,
-          "lastVerifiedAt": "2026-12-05"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "dzine",
@@ -18768,7 +19452,7 @@
           "costPerMinUsd": 1.74,
           "billingUnit": "per_second",
           "markupVsCheapestPct": 0,
-          "lastVerifiedAt": "2026-12-04"
+          "lastVerifiedAt": "2026-12-05"
         },
         {
           "toolSlug": "pika-api",
@@ -18804,7 +19488,7 @@
           "costPerMinUsd": 1.8,
           "billingUnit": "per_second",
           "markupVsCheapestPct": 3,
-          "lastVerifiedAt": "2026-12-05"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "aimlapi",
@@ -18852,7 +19536,7 @@
           "costPerMinUsd": 3,
           "billingUnit": "per_second",
           "markupVsCheapestPct": 72,
-          "lastVerifiedAt": "2026-12-05"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "aimlapi",
@@ -18965,350 +19649,6 @@
       ]
     },
     {
-      "slug": "kling-4-0-flash",
-      "name": "Kling 4.0 Flash",
-      "modelNorm": "Kling 4.0 Flash",
-      "creatorCompany": "Kuaishou",
-      "family": "Kling",
-      "isKeyModel": false,
-      "status": "active",
-      "maxResolution": "720p",
-      "resolutions": [
-        "720p"
-      ],
-      "maxDurationSec": 15,
-      "nativeAudio": true,
-      "releaseYear": 2026,
-      "canonicalUrl": "https://aivideowatch.com/models/kling-4-0-flash",
-      "platformCount": 19,
-      "retailPlatformCount": 11,
-      "apiPlatformCount": 11,
-      "cheapestRetailPpsUsd": 0.0591,
-      "cheapestRetailPerMinUsd": 3.55,
-      "cheapestRetailToolSlug": "kling",
-      "cheapestRetailToolName": "Kling AI",
-      "medianRetailPpsUsd": 0.096,
-      "maxRetailPpsUsd": 0.315,
-      "cheapestApiPpsUsd": 0.085,
-      "cheapestApiPerMinUsd": 5.1,
-      "cheapestApiToolSlug": "kie",
-      "cheapestApiToolName": "Kie.ai",
-      "arbitrageSpreadMultiple": 5.33,
-      "spreadPct": 433,
-      "retailOffers": [
-        {
-          "toolSlug": "kling",
-          "toolName": "Kling AI",
-          "resolution": "720p",
-          "audio": "unspecified",
-          "headlineTier": "Standard",
-          "creditsPerSecond": 6,
-          "monthlyPriceUsd": 6.5,
-          "monthlyCredits": 660,
-          "pricePerSecondUsd": 0.0591,
-          "pricePer10sUsd": 0.59,
-          "pricePerMinUsd": 3.55,
-          "markupVsCheapestPct": 0,
-          "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-12-05"
-        },
-        {
-          "toolSlug": "higgsfield",
-          "toolName": "Higgsfield",
-          "resolution": "720p",
-          "audio": "unspecified",
-          "headlineTier": "Plus",
-          "creditsPerSecond": 1.5,
-          "monthlyPriceUsd": 49,
-          "monthlyCredits": 1000,
-          "pricePerSecondUsd": 0.0735,
-          "pricePer10sUsd": 0.74,
-          "pricePerMinUsd": 4.41,
-          "markupVsCheapestPct": 24,
-          "isEntryTierLocked": true,
-          "lastVerifiedAt": "2026-12-05"
-        },
-        {
-          "toolSlug": "lovart",
-          "toolName": "Lovart",
-          "resolution": "720p",
-          "audio": "unspecified",
-          "headlineTier": "Starter",
-          "creditsPerSecond": 9,
-          "monthlyPriceUsd": 19,
-          "monthlyCredits": 2000,
-          "pricePerSecondUsd": 0.0855,
-          "pricePer10sUsd": 0.86,
-          "pricePerMinUsd": 5.13,
-          "markupVsCheapestPct": 45,
-          "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-11-13"
-        },
-        {
-          "toolSlug": "seaart",
-          "toolName": "SeaArt",
-          "resolution": "720p",
-          "audio": "unspecified",
-          "headlineTier": "Beginner",
-          "creditsPerSecond": 130,
-          "monthlyPriceUsd": 5.99,
-          "monthlyCredits": 9000,
-          "pricePerSecondUsd": 0.0865,
-          "pricePer10sUsd": 0.87,
-          "pricePerMinUsd": 5.19,
-          "markupVsCheapestPct": 46,
-          "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-11-08"
-        },
-        {
-          "toolSlug": "picsart",
-          "toolName": "Picsart",
-          "resolution": "unspecified",
-          "audio": "unspecified",
-          "headlineTier": "Pro",
-          "creditsPerSecond": 3,
-          "monthlyPriceUsd": 15,
-          "monthlyCredits": 500,
-          "pricePerSecondUsd": 0.09,
-          "pricePer10sUsd": 0.9,
-          "pricePerMinUsd": 5.4,
-          "markupVsCheapestPct": 52,
-          "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-11-08"
-        },
-        {
-          "toolSlug": "luma",
-          "toolName": "Luma Dream Machine",
-          "resolution": "720p",
-          "audio": "on",
-          "headlineTier": "Plus",
-          "creditsPerSecond": 32,
-          "monthlyPriceUsd": 30,
-          "monthlyCredits": 10000,
-          "pricePerSecondUsd": 0.096,
-          "pricePer10sUsd": 0.96,
-          "pricePerMinUsd": 5.76,
-          "markupVsCheapestPct": 62,
-          "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-12-05"
-        },
-        {
-          "toolSlug": "artlist",
-          "toolName": "Artlist",
-          "resolution": "720p",
-          "audio": "on",
-          "headlineTier": "AI Starter",
-          "creditsPerSecond": 100,
-          "monthlyPriceUsd": 19.99,
-          "monthlyCredits": 16500,
-          "pricePerSecondUsd": 0.1212,
-          "pricePer10sUsd": 1.21,
-          "pricePerMinUsd": 7.27,
-          "markupVsCheapestPct": 105,
-          "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-11-25"
-        },
-        {
-          "toolSlug": "krea",
-          "toolName": "Krea",
-          "resolution": "720p",
-          "audio": "unspecified",
-          "headlineTier": "Pro",
-          "creditsPerSecond": 69.6,
-          "monthlyPriceUsd": 42,
-          "monthlyCredits": 20000,
-          "pricePerSecondUsd": 0.1462,
-          "pricePer10sUsd": 1.46,
-          "pricePerMinUsd": 8.77,
-          "markupVsCheapestPct": 147,
-          "isEntryTierLocked": true,
-          "lastVerifiedAt": "2026-11-13"
-        },
-        {
-          "toolSlug": "openart",
-          "toolName": "OpenArt",
-          "resolution": "720p",
-          "audio": "unspecified",
-          "headlineTier": "Starter",
-          "creditsPerSecond": 50,
-          "monthlyPriceUsd": 14,
-          "monthlyCredits": 4000,
-          "pricePerSecondUsd": 0.175,
-          "pricePer10sUsd": 1.75,
-          "pricePerMinUsd": 10.5,
-          "markupVsCheapestPct": 196,
-          "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-11-13"
-        },
-        {
-          "toolSlug": "pollo",
-          "toolName": "Pollo AI",
-          "resolution": "720p",
-          "audio": "unspecified",
-          "headlineTier": "Lite",
-          "creditsPerSecond": 8.4,
-          "monthlyPriceUsd": 15,
-          "monthlyCredits": 400,
-          "pricePerSecondUsd": 0.315,
-          "pricePer10sUsd": 3.15,
-          "pricePerMinUsd": 18.9,
-          "markupVsCheapestPct": 433,
-          "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-11-13"
-        },
-        {
-          "toolSlug": "nightcafe",
-          "toolName": "NightCafe",
-          "resolution": "unspecified",
-          "audio": "unspecified",
-          "headlineTier": "AI Enthusiast",
-          "creditsPerSecond": 7.5,
-          "monthlyPriceUsd": 24.99,
-          "monthlyCredits": 500,
-          "pricePerSecondUsd": 0.3749,
-          "pricePer10sUsd": 3.75,
-          "pricePerMinUsd": 22.49,
-          "markupVsCheapestPct": 534,
-          "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-11-08"
-        }
-      ],
-      "apiOffers": [
-        {
-          "toolSlug": "kie",
-          "toolName": "Kie.ai",
-          "resolution": "720p",
-          "audio": "on",
-          "costPerSecondUsd": 0.085,
-          "costPer10sUsd": 0.85,
-          "costPerMinUsd": 5.1,
-          "billingUnit": "per_second",
-          "markupVsCheapestPct": 0,
-          "lastVerifiedAt": "2026-12-04"
-        },
-        {
-          "toolSlug": "atlascloud",
-          "toolName": "Atlas Cloud",
-          "resolution": "720p",
-          "audio": "on",
-          "costPerSecondUsd": 0.0857,
-          "costPer10sUsd": 0.86,
-          "costPerMinUsd": 5.14,
-          "billingUnit": "per_second",
-          "markupVsCheapestPct": 1,
-          "lastVerifiedAt": "2026-12-04"
-        },
-        {
-          "toolSlug": "runway",
-          "toolName": "Runway",
-          "resolution": "720p",
-          "audio": "unspecified",
-          "costPerSecondUsd": 0.094,
-          "costPer10sUsd": 0.94,
-          "costPerMinUsd": 5.64,
-          "billingUnit": "USD per second",
-          "markupVsCheapestPct": 11,
-          "lastVerifiedAt": "2026-11-30"
-        },
-        {
-          "toolSlug": "kling",
-          "toolName": "Kling AI",
-          "resolution": "720p",
-          "audio": "on",
-          "costPerSecondUsd": 0.094,
-          "costPer10sUsd": 0.94,
-          "costPerMinUsd": 5.64,
-          "billingUnit": "per_second",
-          "markupVsCheapestPct": 11,
-          "lastVerifiedAt": "2026-12-04"
-        },
-        {
-          "toolSlug": "higgsfield",
-          "toolName": "Higgsfield",
-          "resolution": "720p",
-          "audio": "unspecified",
-          "costPerSecondUsd": 0.094,
-          "costPer10sUsd": 0.94,
-          "costPerMinUsd": 5.64,
-          "billingUnit": "per_second",
-          "markupVsCheapestPct": 11,
-          "lastVerifiedAt": "2026-12-05"
-        },
-        {
-          "toolSlug": "picsart",
-          "toolName": "Picsart",
-          "resolution": "unspecified",
-          "audio": "unspecified",
-          "costPerSecondUsd": 0.094,
-          "costPer10sUsd": 0.94,
-          "costPerMinUsd": 5.64,
-          "billingUnit": "per_second",
-          "markupVsCheapestPct": 11,
-          "lastVerifiedAt": "2026-12-04"
-        },
-        {
-          "toolSlug": "fal",
-          "toolName": "fal.ai",
-          "resolution": "720p",
-          "audio": "unspecified",
-          "costPerSecondUsd": 0.094,
-          "costPer10sUsd": 0.94,
-          "costPerMinUsd": 5.64,
-          "billingUnit": "per_second",
-          "markupVsCheapestPct": 11,
-          "lastVerifiedAt": "2026-12-05"
-        },
-        {
-          "toolSlug": "hedra",
-          "toolName": "Hedra",
-          "resolution": "720p",
-          "audio": "on",
-          "costPerSecondUsd": 0.094,
-          "costPer10sUsd": 0.94,
-          "costPerMinUsd": 5.64,
-          "billingUnit": "per_second",
-          "markupVsCheapestPct": 11,
-          "lastVerifiedAt": "2026-12-05"
-        },
-        {
-          "toolSlug": "wavespeed",
-          "toolName": "WaveSpeed",
-          "resolution": "unspecified",
-          "audio": "unspecified",
-          "costPerSecondUsd": 0.094,
-          "costPer10sUsd": 0.94,
-          "costPerMinUsd": 5.64,
-          "billingUnit": "per_second",
-          "markupVsCheapestPct": 11,
-          "lastVerifiedAt": "2026-12-04"
-        },
-        {
-          "toolSlug": "evolink",
-          "toolName": "EvoLink",
-          "resolution": "720p",
-          "audio": "on",
-          "costPerSecondUsd": 0.094,
-          "costPer10sUsd": 0.94,
-          "costPerMinUsd": 5.64,
-          "billingUnit": "per_second",
-          "markupVsCheapestPct": 11,
-          "lastVerifiedAt": "2026-12-04"
-        },
-        {
-          "toolSlug": "piapi",
-          "toolName": "PiAPI",
-          "resolution": "720p",
-          "audio": "on",
-          "costPerSecondUsd": 0.1,
-          "costPer10sUsd": 1,
-          "costPerMinUsd": 6,
-          "billingUnit": "per_second",
-          "markupVsCheapestPct": 18,
-          "lastVerifiedAt": "2026-12-04"
-        }
-      ]
-    },
-    {
       "slug": "minimax-h3-max",
       "name": "MiniMax H3 Max",
       "modelNorm": "MiniMax H3 Max",
@@ -19372,7 +19712,7 @@
           "pricePerMinUsd": 2.52,
           "markupVsCheapestPct": 40,
           "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-12-05"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "luma",
@@ -19420,7 +19760,7 @@
           "pricePerMinUsd": 3.73,
           "markupVsCheapestPct": 107,
           "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-12-05"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "hailuo",
@@ -19436,7 +19776,7 @@
           "pricePerMinUsd": 4.41,
           "markupVsCheapestPct": 145,
           "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-12-05"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "pixverse",
@@ -19452,7 +19792,7 @@
           "pricePerMinUsd": 4.5,
           "markupVsCheapestPct": 150,
           "isEntryTierLocked": true,
-          "lastVerifiedAt": "2026-12-05"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "luma",
@@ -19644,7 +19984,7 @@
           "pricePerMinUsd": 10.8,
           "markupVsCheapestPct": 500,
           "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-12-04"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "topview",
@@ -19660,7 +20000,7 @@
           "pricePerMinUsd": 17.28,
           "markupVsCheapestPct": 860,
           "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-12-04"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "pixverse",
@@ -19676,7 +20016,7 @@
           "pricePerMinUsd": 18,
           "markupVsCheapestPct": 900,
           "isEntryTierLocked": true,
-          "lastVerifiedAt": "2026-12-05"
+          "lastVerifiedAt": "2026-12-06"
         }
       ],
       "apiOffers": [
@@ -19690,7 +20030,7 @@
           "costPerMinUsd": 2.88,
           "billingUnit": "per_second",
           "markupVsCheapestPct": 0,
-          "lastVerifiedAt": "2026-12-04"
+          "lastVerifiedAt": "2026-12-05"
         },
         {
           "toolSlug": "runway",
@@ -19726,7 +20066,7 @@
           "costPerMinUsd": 3,
           "billingUnit": "per_second",
           "markupVsCheapestPct": 4,
-          "lastVerifiedAt": "2026-12-05"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "hedra",
@@ -19762,7 +20102,7 @@
           "costPerMinUsd": 3,
           "billingUnit": "per_second",
           "markupVsCheapestPct": 4,
-          "lastVerifiedAt": "2026-12-04"
+          "lastVerifiedAt": "2026-12-05"
         },
         {
           "toolSlug": "segmind",
@@ -19894,7 +20234,7 @@
           "costPerMinUsd": 4.8,
           "billingUnit": "per_second",
           "markupVsCheapestPct": 67,
-          "lastVerifiedAt": "2026-12-04"
+          "lastVerifiedAt": "2026-12-05"
         },
         {
           "toolSlug": "segmind",
@@ -19954,7 +20294,552 @@
           "costPerMinUsd": 9.6,
           "billingUnit": "per_second",
           "markupVsCheapestPct": 233,
+          "lastVerifiedAt": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "slug": "seedance-2-5-flash",
+      "name": "Seedance 2.5 Flash",
+      "modelNorm": "Seedance 2.5 Flash",
+      "creatorCompany": "ByteDance",
+      "family": "Seedance",
+      "isKeyModel": false,
+      "status": "active",
+      "maxResolution": "720p",
+      "resolutions": [
+        "480p",
+        "720p"
+      ],
+      "maxDurationSec": 30,
+      "nativeAudio": true,
+      "releaseYear": 2026,
+      "canonicalUrl": "https://aivideowatch.com/models/seedance-2-5-flash",
+      "platformCount": 18,
+      "retailPlatformCount": 10,
+      "apiPlatformCount": 9,
+      "cheapestRetailPpsUsd": 0.072,
+      "cheapestRetailPerMinUsd": 4.32,
+      "cheapestRetailToolSlug": "luma",
+      "cheapestRetailToolName": "Luma Dream Machine",
+      "medianRetailPpsUsd": 0.18,
+      "maxRetailPpsUsd": 0.4125,
+      "cheapestApiPpsUsd": 0.0665,
+      "cheapestApiPerMinUsd": 3.99,
+      "cheapestApiToolSlug": "elyum",
+      "cheapestApiToolName": "Elyum AI",
+      "arbitrageSpreadMultiple": 2.72,
+      "spreadPct": 172,
+      "retailOffers": [
+        {
+          "toolSlug": "luma",
+          "toolName": "Luma Dream Machine",
+          "resolution": "480p",
+          "audio": "on",
+          "headlineTier": "Plus",
+          "creditsPerSecond": 24,
+          "monthlyPriceUsd": 30,
+          "monthlyCredits": 10000,
+          "pricePerSecondUsd": 0.072,
+          "pricePer10sUsd": 0.72,
+          "pricePerMinUsd": 4.32,
+          "markupVsCheapestPct": 0,
+          "isEntryTierLocked": false,
           "lastVerifiedAt": "2026-12-05"
+        },
+        {
+          "toolSlug": "elyum",
+          "toolName": "Elyum AI",
+          "resolution": "480p",
+          "audio": "on",
+          "headlineTier": "Ultra (30,000 credits)",
+          "creditsPerSecond": 11,
+          "monthlyPriceUsd": 207,
+          "monthlyCredits": 30000,
+          "pricePerSecondUsd": 0.0759,
+          "pricePer10sUsd": 0.76,
+          "pricePerMinUsd": 4.55,
+          "markupVsCheapestPct": 5,
+          "isEntryTierLocked": false,
+          "lastVerifiedAt": "2026-11-30"
+        },
+        {
+          "toolSlug": "lovart",
+          "toolName": "Lovart",
+          "resolution": "480p",
+          "audio": "unspecified",
+          "headlineTier": "Starter",
+          "creditsPerSecond": 10,
+          "monthlyPriceUsd": 19,
+          "monthlyCredits": 2000,
+          "pricePerSecondUsd": 0.095,
+          "pricePer10sUsd": 0.95,
+          "pricePerMinUsd": 5.7,
+          "markupVsCheapestPct": 32,
+          "isEntryTierLocked": false,
+          "lastVerifiedAt": "2026-11-13"
+        },
+        {
+          "toolSlug": "higgsfield",
+          "toolName": "Higgsfield",
+          "resolution": "480p",
+          "audio": "unspecified",
+          "headlineTier": "Plus",
+          "creditsPerSecond": 2,
+          "monthlyPriceUsd": 49,
+          "monthlyCredits": 1000,
+          "pricePerSecondUsd": 0.098,
+          "pricePer10sUsd": 0.98,
+          "pricePerMinUsd": 5.88,
+          "markupVsCheapestPct": 36,
+          "isEntryTierLocked": true,
+          "lastVerifiedAt": "2026-12-05"
+        },
+        {
+          "toolSlug": "dreamina",
+          "toolName": "Dreamina (CapCut AI)",
+          "resolution": "480p",
+          "audio": "unspecified",
+          "headlineTier": "Basic",
+          "creditsPerSecond": 11,
+          "monthlyPriceUsd": 15,
+          "monthlyCredits": 1575,
+          "pricePerSecondUsd": 0.1048,
+          "pricePer10sUsd": 1.05,
+          "pricePerMinUsd": 6.29,
+          "markupVsCheapestPct": 46,
+          "isEntryTierLocked": false,
+          "lastVerifiedAt": "2026-11-13"
+        },
+        {
+          "toolSlug": "pixverse",
+          "toolName": "PixVerse",
+          "resolution": "480p",
+          "audio": "unspecified",
+          "headlineTier": "Pro",
+          "creditsPerSecond": 21,
+          "monthlyPriceUsd": 30,
+          "monthlyCredits": 6000,
+          "pricePerSecondUsd": 0.105,
+          "pricePer10sUsd": 1.05,
+          "pricePerMinUsd": 6.3,
+          "markupVsCheapestPct": 46,
+          "isEntryTierLocked": true,
+          "lastVerifiedAt": "2026-12-06"
+        },
+        {
+          "toolSlug": "openart",
+          "toolName": "OpenArt",
+          "resolution": "480p",
+          "audio": "unspecified",
+          "headlineTier": "Starter",
+          "creditsPerSecond": 39,
+          "monthlyPriceUsd": 14,
+          "monthlyCredits": 4000,
+          "pricePerSecondUsd": 0.1365,
+          "pricePer10sUsd": 1.37,
+          "pricePerMinUsd": 8.19,
+          "markupVsCheapestPct": 90,
+          "isEntryTierLocked": false,
+          "lastVerifiedAt": "2026-11-13"
+        },
+        {
+          "toolSlug": "elyum",
+          "toolName": "Elyum AI",
+          "resolution": "720p",
+          "audio": "on",
+          "headlineTier": "Ultra (30,000 credits)",
+          "creditsPerSecond": 22,
+          "monthlyPriceUsd": 207,
+          "monthlyCredits": 30000,
+          "pricePerSecondUsd": 0.1518,
+          "pricePer10sUsd": 1.52,
+          "pricePerMinUsd": 9.11,
+          "markupVsCheapestPct": 111,
+          "isEntryTierLocked": false,
+          "lastVerifiedAt": "2026-11-30"
+        },
+        {
+          "toolSlug": "luma",
+          "toolName": "Luma Dream Machine",
+          "resolution": "720p",
+          "audio": "on",
+          "headlineTier": "Plus",
+          "creditsPerSecond": 51,
+          "monthlyPriceUsd": 30,
+          "monthlyCredits": 10000,
+          "pricePerSecondUsd": 0.153,
+          "pricePer10sUsd": 1.53,
+          "pricePerMinUsd": 9.18,
+          "markupVsCheapestPct": 113,
+          "isEntryTierLocked": false,
+          "lastVerifiedAt": "2026-12-05"
+        },
+        {
+          "toolSlug": "topview",
+          "toolName": "TopView",
+          "resolution": "480p",
+          "audio": "unspecified",
+          "headlineTier": "Basic",
+          "creditsPerSecond": 0.5,
+          "monthlyPriceUsd": 18,
+          "monthlyCredits": 50,
+          "pricePerSecondUsd": 0.18,
+          "pricePer10sUsd": 1.8,
+          "pricePerMinUsd": 10.8,
+          "markupVsCheapestPct": 150,
+          "isEntryTierLocked": false,
+          "lastVerifiedAt": "2026-12-06"
+        },
+        {
+          "toolSlug": "lovart",
+          "toolName": "Lovart",
+          "resolution": "720p",
+          "audio": "unspecified",
+          "headlineTier": "Starter",
+          "creditsPerSecond": 20,
+          "monthlyPriceUsd": 19,
+          "monthlyCredits": 2000,
+          "pricePerSecondUsd": 0.19,
+          "pricePer10sUsd": 1.9,
+          "pricePerMinUsd": 11.4,
+          "markupVsCheapestPct": 164,
+          "isEntryTierLocked": false,
+          "lastVerifiedAt": "2026-11-13"
+        },
+        {
+          "toolSlug": "easemate",
+          "toolName": "EaseMate",
+          "resolution": "480p",
+          "audio": "off",
+          "headlineTier": "Lite",
+          "creditsPerSecond": 25,
+          "monthlyPriceUsd": 9.9,
+          "monthlyCredits": 1200,
+          "pricePerSecondUsd": 0.2063,
+          "pricePer10sUsd": 2.06,
+          "pricePerMinUsd": 12.38,
+          "markupVsCheapestPct": 187,
+          "isEntryTierLocked": false,
+          "lastVerifiedAt": "2026-12-05"
+        },
+        {
+          "toolSlug": "dreamina",
+          "toolName": "Dreamina (CapCut AI)",
+          "resolution": "720p",
+          "audio": "unspecified",
+          "headlineTier": "Basic",
+          "creditsPerSecond": 24,
+          "monthlyPriceUsd": 15,
+          "monthlyCredits": 1575,
+          "pricePerSecondUsd": 0.2286,
+          "pricePer10sUsd": 2.29,
+          "pricePerMinUsd": 13.71,
+          "markupVsCheapestPct": 218,
+          "isEntryTierLocked": false,
+          "lastVerifiedAt": "2026-11-13"
+        },
+        {
+          "toolSlug": "pixverse",
+          "toolName": "PixVerse",
+          "resolution": "720p",
+          "audio": "unspecified",
+          "headlineTier": "Pro",
+          "creditsPerSecond": 48,
+          "monthlyPriceUsd": 30,
+          "monthlyCredits": 6000,
+          "pricePerSecondUsd": 0.24,
+          "pricePer10sUsd": 2.4,
+          "pricePerMinUsd": 14.4,
+          "markupVsCheapestPct": 233,
+          "isEntryTierLocked": true,
+          "lastVerifiedAt": "2026-12-06"
+        },
+        {
+          "toolSlug": "higgsfield",
+          "toolName": "Higgsfield",
+          "resolution": "720p",
+          "audio": "unspecified",
+          "headlineTier": "Plus",
+          "creditsPerSecond": 5,
+          "monthlyPriceUsd": 49,
+          "monthlyCredits": 1000,
+          "pricePerSecondUsd": 0.245,
+          "pricePer10sUsd": 2.45,
+          "pricePerMinUsd": 14.7,
+          "markupVsCheapestPct": 240,
+          "isEntryTierLocked": true,
+          "lastVerifiedAt": "2026-12-05"
+        },
+        {
+          "toolSlug": "openart",
+          "toolName": "OpenArt",
+          "resolution": "720p",
+          "audio": "unspecified",
+          "headlineTier": "Starter",
+          "creditsPerSecond": 85,
+          "monthlyPriceUsd": 14,
+          "monthlyCredits": 4000,
+          "pricePerSecondUsd": 0.2975,
+          "pricePer10sUsd": 2.97,
+          "pricePerMinUsd": 17.85,
+          "markupVsCheapestPct": 313,
+          "isEntryTierLocked": false,
+          "lastVerifiedAt": "2026-11-13"
+        },
+        {
+          "toolSlug": "topview",
+          "toolName": "TopView",
+          "resolution": "720p",
+          "audio": "unspecified",
+          "headlineTier": "Basic",
+          "creditsPerSecond": 1,
+          "monthlyPriceUsd": 18,
+          "monthlyCredits": 50,
+          "pricePerSecondUsd": 0.36,
+          "pricePer10sUsd": 3.6,
+          "pricePerMinUsd": 21.6,
+          "markupVsCheapestPct": 400,
+          "isEntryTierLocked": false,
+          "lastVerifiedAt": "2026-12-06"
+        },
+        {
+          "toolSlug": "renderforest",
+          "toolName": "Renderforest",
+          "resolution": "720p",
+          "audio": "unspecified",
+          "headlineTier": "Lite",
+          "creditsPerSecond": 24,
+          "monthlyPriceUsd": 15,
+          "monthlyCredits": 1000,
+          "pricePerSecondUsd": 0.36,
+          "pricePer10sUsd": 3.6,
+          "pricePerMinUsd": 21.6,
+          "markupVsCheapestPct": 400,
+          "isEntryTierLocked": false,
+          "lastVerifiedAt": "2026-12-04"
+        },
+        {
+          "toolSlug": "easemate",
+          "toolName": "EaseMate",
+          "resolution": "720p",
+          "audio": "off",
+          "headlineTier": "Lite",
+          "creditsPerSecond": 50,
+          "monthlyPriceUsd": 9.9,
+          "monthlyCredits": 1200,
+          "pricePerSecondUsd": 0.4125,
+          "pricePer10sUsd": 4.13,
+          "pricePerMinUsd": 24.75,
+          "markupVsCheapestPct": 473,
+          "isEntryTierLocked": false,
+          "lastVerifiedAt": "2026-12-05"
+        }
+      ],
+      "apiOffers": [
+        {
+          "toolSlug": "elyum",
+          "toolName": "Elyum AI",
+          "resolution": "480p",
+          "audio": "on",
+          "costPerSecondUsd": 0.0665,
+          "costPer10sUsd": 0.67,
+          "costPerMinUsd": 3.99,
+          "billingUnit": "Elyum Open API zero-markup per-second",
+          "markupVsCheapestPct": 0,
+          "lastVerifiedAt": "2026-12-04"
+        },
+        {
+          "toolSlug": "byteplus-modelark",
+          "toolName": "BytePlus ModelArk (Seedance API)",
+          "resolution": "480p",
+          "audio": "on",
+          "costPerSecondUsd": 0.07,
+          "costPer10sUsd": 0.7,
+          "costPerMinUsd": 4.2,
+          "billingUnit": "Distilled Flash token rate",
+          "markupVsCheapestPct": 5,
+          "lastVerifiedAt": "2026-11-30"
+        },
+        {
+          "toolSlug": "segmind",
+          "toolName": "Segmind",
+          "resolution": "480p",
+          "audio": "on",
+          "costPerSecondUsd": 0.0715,
+          "costPer10sUsd": 0.72,
+          "costPerMinUsd": 4.29,
+          "billingUnit": "per_second",
+          "markupVsCheapestPct": 8,
+          "lastVerifiedAt": "2026-12-04"
+        },
+        {
+          "toolSlug": "atlascloud",
+          "toolName": "Atlas Cloud",
+          "resolution": "480p",
+          "audio": "on",
+          "costPerSecondUsd": 0.0787,
+          "costPer10sUsd": 0.79,
+          "costPerMinUsd": 4.72,
+          "billingUnit": "per_second",
+          "markupVsCheapestPct": 18,
+          "lastVerifiedAt": "2026-12-04"
+        },
+        {
+          "toolSlug": "aimlapi",
+          "toolName": "AI/ML API",
+          "resolution": "480p",
+          "audio": "on",
+          "costPerSecondUsd": 0.084,
+          "costPer10sUsd": 0.84,
+          "costPerMinUsd": 5.04,
+          "billingUnit": "per_second",
+          "markupVsCheapestPct": 26,
+          "lastVerifiedAt": "2026-12-04"
+        },
+        {
+          "toolSlug": "evolink",
+          "toolName": "EvoLink",
+          "resolution": "480p",
+          "audio": "on",
+          "costPerSecondUsd": 0.091,
+          "costPer10sUsd": 0.91,
+          "costPerMinUsd": 5.46,
+          "billingUnit": "per_second",
+          "markupVsCheapestPct": 37,
+          "lastVerifiedAt": "2026-12-04"
+        },
+        {
+          "toolSlug": "cometapi",
+          "toolName": "CometAPI",
+          "resolution": "480p",
+          "audio": "on",
+          "costPerSecondUsd": 0.1211,
+          "costPer10sUsd": 1.21,
+          "costPerMinUsd": 7.27,
+          "billingUnit": "per_second",
+          "markupVsCheapestPct": 82,
+          "lastVerifiedAt": "2026-12-04"
+        },
+        {
+          "toolSlug": "fal",
+          "toolName": "fal.ai",
+          "resolution": "480p",
+          "audio": "on",
+          "costPerSecondUsd": 0.1345,
+          "costPer10sUsd": 1.35,
+          "costPerMinUsd": 8.07,
+          "billingUnit": "per_second",
+          "markupVsCheapestPct": 102,
+          "lastVerifiedAt": "2026-12-06"
+        },
+        {
+          "toolSlug": "piapi",
+          "toolName": "PiAPI",
+          "resolution": "480p",
+          "audio": "on",
+          "costPerSecondUsd": 0.14,
+          "costPer10sUsd": 1.4,
+          "costPerMinUsd": 8.4,
+          "billingUnit": "per_second",
+          "markupVsCheapestPct": 111,
+          "lastVerifiedAt": "2026-12-04"
+        },
+        {
+          "toolSlug": "elyum",
+          "toolName": "Elyum AI",
+          "resolution": "720p",
+          "audio": "on",
+          "costPerSecondUsd": 0.1496,
+          "costPer10sUsd": 1.5,
+          "costPerMinUsd": 8.98,
+          "billingUnit": "Elyum Open API zero-markup per-second",
+          "markupVsCheapestPct": 125,
+          "lastVerifiedAt": "2026-12-04"
+        },
+        {
+          "toolSlug": "byteplus-modelark",
+          "toolName": "BytePlus ModelArk (Seedance API)",
+          "resolution": "720p",
+          "audio": "on",
+          "costPerSecondUsd": 0.15,
+          "costPer10sUsd": 1.5,
+          "costPerMinUsd": 9,
+          "billingUnit": "Distilled Flash token rate",
+          "markupVsCheapestPct": 126,
+          "lastVerifiedAt": "2026-11-30"
+        },
+        {
+          "toolSlug": "segmind",
+          "toolName": "Segmind",
+          "resolution": "720p",
+          "audio": "on",
+          "costPerSecondUsd": 0.1605,
+          "costPer10sUsd": 1.61,
+          "costPerMinUsd": 9.63,
+          "billingUnit": "per_second",
+          "markupVsCheapestPct": 141,
+          "lastVerifiedAt": "2026-12-04"
+        },
+        {
+          "toolSlug": "atlascloud",
+          "toolName": "Atlas Cloud",
+          "resolution": "720p",
+          "audio": "on",
+          "costPerSecondUsd": 0.1693,
+          "costPer10sUsd": 1.69,
+          "costPerMinUsd": 10.16,
+          "billingUnit": "per_second",
+          "markupVsCheapestPct": 155,
+          "lastVerifiedAt": "2026-12-04"
+        },
+        {
+          "toolSlug": "aimlapi",
+          "toolName": "AI/ML API",
+          "resolution": "720p",
+          "audio": "on",
+          "costPerSecondUsd": 0.18,
+          "costPer10sUsd": 1.8,
+          "costPerMinUsd": 10.8,
+          "billingUnit": "per_second",
+          "markupVsCheapestPct": 171,
+          "lastVerifiedAt": "2026-12-04"
+        },
+        {
+          "toolSlug": "evolink",
+          "toolName": "EvoLink",
+          "resolution": "720p",
+          "audio": "on",
+          "costPerSecondUsd": 0.195,
+          "costPer10sUsd": 1.95,
+          "costPerMinUsd": 11.7,
+          "billingUnit": "per_second",
+          "markupVsCheapestPct": 193,
+          "lastVerifiedAt": "2026-12-04"
+        },
+        {
+          "toolSlug": "piapi",
+          "toolName": "PiAPI",
+          "resolution": "720p",
+          "audio": "on",
+          "costPerSecondUsd": 0.3,
+          "costPer10sUsd": 3,
+          "costPerMinUsd": 18,
+          "billingUnit": "per_second",
+          "markupVsCheapestPct": 351,
+          "lastVerifiedAt": "2026-12-04"
+        },
+        {
+          "toolSlug": "fal",
+          "toolName": "fal.ai",
+          "resolution": "720p",
+          "audio": "on",
+          "costPerSecondUsd": 0.3024,
+          "costPer10sUsd": 3.02,
+          "costPerMinUsd": 18.14,
+          "billingUnit": "per_second",
+          "markupVsCheapestPct": 355,
+          "lastVerifiedAt": "2026-12-06"
         }
       ]
     },
@@ -20070,7 +20955,7 @@
           "pricePerMinUsd": 6,
           "markupVsCheapestPct": 190,
           "isEntryTierLocked": true,
-          "lastVerifiedAt": "2026-12-05"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "higgsfield",
@@ -20150,7 +21035,7 @@
           "pricePerMinUsd": 9.9,
           "markupVsCheapestPct": 378,
           "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-12-05"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "pixverse",
@@ -20166,7 +21051,7 @@
           "pricePerMinUsd": 12,
           "markupVsCheapestPct": 480,
           "isEntryTierLocked": true,
-          "lastVerifiedAt": "2026-12-05"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "higgsfield",
@@ -20214,7 +21099,7 @@
           "pricePerMinUsd": 22.5,
           "markupVsCheapestPct": 987,
           "isEntryTierLocked": true,
-          "lastVerifiedAt": "2026-12-05"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "higgsfield",
@@ -20268,7 +21153,7 @@
           "costPerMinUsd": 3.36,
           "billingUnit": "per_second",
           "markupVsCheapestPct": 12,
-          "lastVerifiedAt": "2026-12-04"
+          "lastVerifiedAt": "2026-12-05"
         },
         {
           "toolSlug": "higgsfield",
@@ -20292,7 +21177,7 @@
           "costPerMinUsd": 4.8,
           "billingUnit": "USD per second",
           "markupVsCheapestPct": 60,
-          "lastVerifiedAt": "2026-12-05"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "grok-imagine",
@@ -20448,7 +21333,7 @@
           "costPerMinUsd": 8.4,
           "billingUnit": "USD per second",
           "markupVsCheapestPct": 180,
-          "lastVerifiedAt": "2026-12-05"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "grok-imagine",
@@ -20556,7 +21441,7 @@
           "costPerMinUsd": 15,
           "billingUnit": "USD per second",
           "markupVsCheapestPct": 400,
-          "lastVerifiedAt": "2026-12-05"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "grok-imagine",
@@ -20617,519 +21502,6 @@
           "billingUnit": "per_second",
           "markupVsCheapestPct": 575,
           "lastVerifiedAt": "2026-12-04"
-        }
-      ]
-    },
-    {
-      "slug": "seedance-2-5-flash",
-      "name": "Seedance 2.5 Flash",
-      "modelNorm": "Seedance 2.5 Flash",
-      "creatorCompany": "ByteDance",
-      "family": "Seedance",
-      "isKeyModel": false,
-      "status": "active",
-      "maxResolution": "720p",
-      "resolutions": [
-        "480p",
-        "720p"
-      ],
-      "maxDurationSec": 30,
-      "nativeAudio": true,
-      "releaseYear": 2026,
-      "canonicalUrl": "https://aivideowatch.com/models/seedance-2-5-flash",
-      "platformCount": 17,
-      "retailPlatformCount": 9,
-      "apiPlatformCount": 9,
-      "cheapestRetailPpsUsd": 0.072,
-      "cheapestRetailPerMinUsd": 4.32,
-      "cheapestRetailToolSlug": "luma",
-      "cheapestRetailToolName": "Luma Dream Machine",
-      "medianRetailPpsUsd": 0.153,
-      "maxRetailPpsUsd": 0.36,
-      "cheapestApiPpsUsd": 0.0665,
-      "cheapestApiPerMinUsd": 3.99,
-      "cheapestApiToolSlug": "elyum",
-      "cheapestApiToolName": "Elyum AI",
-      "arbitrageSpreadMultiple": 2.37,
-      "spreadPct": 137,
-      "retailOffers": [
-        {
-          "toolSlug": "luma",
-          "toolName": "Luma Dream Machine",
-          "resolution": "480p",
-          "audio": "on",
-          "headlineTier": "Plus",
-          "creditsPerSecond": 24,
-          "monthlyPriceUsd": 30,
-          "monthlyCredits": 10000,
-          "pricePerSecondUsd": 0.072,
-          "pricePer10sUsd": 0.72,
-          "pricePerMinUsd": 4.32,
-          "markupVsCheapestPct": 0,
-          "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-12-05"
-        },
-        {
-          "toolSlug": "elyum",
-          "toolName": "Elyum AI",
-          "resolution": "480p",
-          "audio": "on",
-          "headlineTier": "Ultra (30,000 credits)",
-          "creditsPerSecond": 11,
-          "monthlyPriceUsd": 207,
-          "monthlyCredits": 30000,
-          "pricePerSecondUsd": 0.0759,
-          "pricePer10sUsd": 0.76,
-          "pricePerMinUsd": 4.55,
-          "markupVsCheapestPct": 5,
-          "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-11-30"
-        },
-        {
-          "toolSlug": "lovart",
-          "toolName": "Lovart",
-          "resolution": "480p",
-          "audio": "unspecified",
-          "headlineTier": "Starter",
-          "creditsPerSecond": 10,
-          "monthlyPriceUsd": 19,
-          "monthlyCredits": 2000,
-          "pricePerSecondUsd": 0.095,
-          "pricePer10sUsd": 0.95,
-          "pricePerMinUsd": 5.7,
-          "markupVsCheapestPct": 32,
-          "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-11-13"
-        },
-        {
-          "toolSlug": "higgsfield",
-          "toolName": "Higgsfield",
-          "resolution": "480p",
-          "audio": "unspecified",
-          "headlineTier": "Plus",
-          "creditsPerSecond": 2,
-          "monthlyPriceUsd": 49,
-          "monthlyCredits": 1000,
-          "pricePerSecondUsd": 0.098,
-          "pricePer10sUsd": 0.98,
-          "pricePerMinUsd": 5.88,
-          "markupVsCheapestPct": 36,
-          "isEntryTierLocked": true,
-          "lastVerifiedAt": "2026-12-05"
-        },
-        {
-          "toolSlug": "dreamina",
-          "toolName": "Dreamina (CapCut AI)",
-          "resolution": "480p",
-          "audio": "unspecified",
-          "headlineTier": "Basic",
-          "creditsPerSecond": 11,
-          "monthlyPriceUsd": 15,
-          "monthlyCredits": 1575,
-          "pricePerSecondUsd": 0.1048,
-          "pricePer10sUsd": 1.05,
-          "pricePerMinUsd": 6.29,
-          "markupVsCheapestPct": 46,
-          "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-11-13"
-        },
-        {
-          "toolSlug": "pixverse",
-          "toolName": "PixVerse",
-          "resolution": "480p",
-          "audio": "unspecified",
-          "headlineTier": "Pro",
-          "creditsPerSecond": 21,
-          "monthlyPriceUsd": 30,
-          "monthlyCredits": 6000,
-          "pricePerSecondUsd": 0.105,
-          "pricePer10sUsd": 1.05,
-          "pricePerMinUsd": 6.3,
-          "markupVsCheapestPct": 46,
-          "isEntryTierLocked": true,
-          "lastVerifiedAt": "2026-12-05"
-        },
-        {
-          "toolSlug": "openart",
-          "toolName": "OpenArt",
-          "resolution": "480p",
-          "audio": "unspecified",
-          "headlineTier": "Starter",
-          "creditsPerSecond": 39,
-          "monthlyPriceUsd": 14,
-          "monthlyCredits": 4000,
-          "pricePerSecondUsd": 0.1365,
-          "pricePer10sUsd": 1.37,
-          "pricePerMinUsd": 8.19,
-          "markupVsCheapestPct": 90,
-          "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-11-13"
-        },
-        {
-          "toolSlug": "elyum",
-          "toolName": "Elyum AI",
-          "resolution": "720p",
-          "audio": "on",
-          "headlineTier": "Ultra (30,000 credits)",
-          "creditsPerSecond": 22,
-          "monthlyPriceUsd": 207,
-          "monthlyCredits": 30000,
-          "pricePerSecondUsd": 0.1518,
-          "pricePer10sUsd": 1.52,
-          "pricePerMinUsd": 9.11,
-          "markupVsCheapestPct": 111,
-          "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-11-30"
-        },
-        {
-          "toolSlug": "luma",
-          "toolName": "Luma Dream Machine",
-          "resolution": "720p",
-          "audio": "on",
-          "headlineTier": "Plus",
-          "creditsPerSecond": 51,
-          "monthlyPriceUsd": 30,
-          "monthlyCredits": 10000,
-          "pricePerSecondUsd": 0.153,
-          "pricePer10sUsd": 1.53,
-          "pricePerMinUsd": 9.18,
-          "markupVsCheapestPct": 113,
-          "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-12-05"
-        },
-        {
-          "toolSlug": "topview",
-          "toolName": "TopView",
-          "resolution": "480p",
-          "audio": "unspecified",
-          "headlineTier": "Basic",
-          "creditsPerSecond": 0.5,
-          "monthlyPriceUsd": 18,
-          "monthlyCredits": 50,
-          "pricePerSecondUsd": 0.18,
-          "pricePer10sUsd": 1.8,
-          "pricePerMinUsd": 10.8,
-          "markupVsCheapestPct": 150,
-          "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-12-04"
-        },
-        {
-          "toolSlug": "lovart",
-          "toolName": "Lovart",
-          "resolution": "720p",
-          "audio": "unspecified",
-          "headlineTier": "Starter",
-          "creditsPerSecond": 20,
-          "monthlyPriceUsd": 19,
-          "monthlyCredits": 2000,
-          "pricePerSecondUsd": 0.19,
-          "pricePer10sUsd": 1.9,
-          "pricePerMinUsd": 11.4,
-          "markupVsCheapestPct": 164,
-          "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-11-13"
-        },
-        {
-          "toolSlug": "dreamina",
-          "toolName": "Dreamina (CapCut AI)",
-          "resolution": "720p",
-          "audio": "unspecified",
-          "headlineTier": "Basic",
-          "creditsPerSecond": 24,
-          "monthlyPriceUsd": 15,
-          "monthlyCredits": 1575,
-          "pricePerSecondUsd": 0.2286,
-          "pricePer10sUsd": 2.29,
-          "pricePerMinUsd": 13.71,
-          "markupVsCheapestPct": 218,
-          "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-11-13"
-        },
-        {
-          "toolSlug": "pixverse",
-          "toolName": "PixVerse",
-          "resolution": "720p",
-          "audio": "unspecified",
-          "headlineTier": "Pro",
-          "creditsPerSecond": 48,
-          "monthlyPriceUsd": 30,
-          "monthlyCredits": 6000,
-          "pricePerSecondUsd": 0.24,
-          "pricePer10sUsd": 2.4,
-          "pricePerMinUsd": 14.4,
-          "markupVsCheapestPct": 233,
-          "isEntryTierLocked": true,
-          "lastVerifiedAt": "2026-12-05"
-        },
-        {
-          "toolSlug": "higgsfield",
-          "toolName": "Higgsfield",
-          "resolution": "720p",
-          "audio": "unspecified",
-          "headlineTier": "Plus",
-          "creditsPerSecond": 5,
-          "monthlyPriceUsd": 49,
-          "monthlyCredits": 1000,
-          "pricePerSecondUsd": 0.245,
-          "pricePer10sUsd": 2.45,
-          "pricePerMinUsd": 14.7,
-          "markupVsCheapestPct": 240,
-          "isEntryTierLocked": true,
-          "lastVerifiedAt": "2026-12-05"
-        },
-        {
-          "toolSlug": "openart",
-          "toolName": "OpenArt",
-          "resolution": "720p",
-          "audio": "unspecified",
-          "headlineTier": "Starter",
-          "creditsPerSecond": 85,
-          "monthlyPriceUsd": 14,
-          "monthlyCredits": 4000,
-          "pricePerSecondUsd": 0.2975,
-          "pricePer10sUsd": 2.97,
-          "pricePerMinUsd": 17.85,
-          "markupVsCheapestPct": 313,
-          "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-11-13"
-        },
-        {
-          "toolSlug": "topview",
-          "toolName": "TopView",
-          "resolution": "720p",
-          "audio": "unspecified",
-          "headlineTier": "Basic",
-          "creditsPerSecond": 1,
-          "monthlyPriceUsd": 18,
-          "monthlyCredits": 50,
-          "pricePerSecondUsd": 0.36,
-          "pricePer10sUsd": 3.6,
-          "pricePerMinUsd": 21.6,
-          "markupVsCheapestPct": 400,
-          "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-12-04"
-        },
-        {
-          "toolSlug": "renderforest",
-          "toolName": "Renderforest",
-          "resolution": "720p",
-          "audio": "unspecified",
-          "headlineTier": "Lite",
-          "creditsPerSecond": 24,
-          "monthlyPriceUsd": 15,
-          "monthlyCredits": 1000,
-          "pricePerSecondUsd": 0.36,
-          "pricePer10sUsd": 3.6,
-          "pricePerMinUsd": 21.6,
-          "markupVsCheapestPct": 400,
-          "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-12-04"
-        }
-      ],
-      "apiOffers": [
-        {
-          "toolSlug": "elyum",
-          "toolName": "Elyum AI",
-          "resolution": "480p",
-          "audio": "on",
-          "costPerSecondUsd": 0.0665,
-          "costPer10sUsd": 0.67,
-          "costPerMinUsd": 3.99,
-          "billingUnit": "Elyum Open API zero-markup per-second",
-          "markupVsCheapestPct": 0,
-          "lastVerifiedAt": "2026-12-04"
-        },
-        {
-          "toolSlug": "byteplus-modelark",
-          "toolName": "BytePlus ModelArk (Seedance API)",
-          "resolution": "480p",
-          "audio": "on",
-          "costPerSecondUsd": 0.07,
-          "costPer10sUsd": 0.7,
-          "costPerMinUsd": 4.2,
-          "billingUnit": "Distilled Flash token rate",
-          "markupVsCheapestPct": 5,
-          "lastVerifiedAt": "2026-11-30"
-        },
-        {
-          "toolSlug": "segmind",
-          "toolName": "Segmind",
-          "resolution": "480p",
-          "audio": "on",
-          "costPerSecondUsd": 0.0715,
-          "costPer10sUsd": 0.72,
-          "costPerMinUsd": 4.29,
-          "billingUnit": "per_second",
-          "markupVsCheapestPct": 8,
-          "lastVerifiedAt": "2026-12-04"
-        },
-        {
-          "toolSlug": "atlascloud",
-          "toolName": "Atlas Cloud",
-          "resolution": "480p",
-          "audio": "on",
-          "costPerSecondUsd": 0.0787,
-          "costPer10sUsd": 0.79,
-          "costPerMinUsd": 4.72,
-          "billingUnit": "per_second",
-          "markupVsCheapestPct": 18,
-          "lastVerifiedAt": "2026-12-04"
-        },
-        {
-          "toolSlug": "aimlapi",
-          "toolName": "AI/ML API",
-          "resolution": "480p",
-          "audio": "on",
-          "costPerSecondUsd": 0.084,
-          "costPer10sUsd": 0.84,
-          "costPerMinUsd": 5.04,
-          "billingUnit": "per_second",
-          "markupVsCheapestPct": 26,
-          "lastVerifiedAt": "2026-12-04"
-        },
-        {
-          "toolSlug": "evolink",
-          "toolName": "EvoLink",
-          "resolution": "480p",
-          "audio": "on",
-          "costPerSecondUsd": 0.091,
-          "costPer10sUsd": 0.91,
-          "costPerMinUsd": 5.46,
-          "billingUnit": "per_second",
-          "markupVsCheapestPct": 37,
-          "lastVerifiedAt": "2026-12-04"
-        },
-        {
-          "toolSlug": "cometapi",
-          "toolName": "CometAPI",
-          "resolution": "480p",
-          "audio": "on",
-          "costPerSecondUsd": 0.1211,
-          "costPer10sUsd": 1.21,
-          "costPerMinUsd": 7.27,
-          "billingUnit": "per_second",
-          "markupVsCheapestPct": 82,
-          "lastVerifiedAt": "2026-12-04"
-        },
-        {
-          "toolSlug": "fal",
-          "toolName": "fal.ai",
-          "resolution": "480p",
-          "audio": "on",
-          "costPerSecondUsd": 0.1345,
-          "costPer10sUsd": 1.35,
-          "costPerMinUsd": 8.07,
-          "billingUnit": "per_second",
-          "markupVsCheapestPct": 102,
-          "lastVerifiedAt": "2026-12-05"
-        },
-        {
-          "toolSlug": "piapi",
-          "toolName": "PiAPI",
-          "resolution": "480p",
-          "audio": "on",
-          "costPerSecondUsd": 0.14,
-          "costPer10sUsd": 1.4,
-          "costPerMinUsd": 8.4,
-          "billingUnit": "per_second",
-          "markupVsCheapestPct": 111,
-          "lastVerifiedAt": "2026-12-04"
-        },
-        {
-          "toolSlug": "elyum",
-          "toolName": "Elyum AI",
-          "resolution": "720p",
-          "audio": "on",
-          "costPerSecondUsd": 0.1496,
-          "costPer10sUsd": 1.5,
-          "costPerMinUsd": 8.98,
-          "billingUnit": "Elyum Open API zero-markup per-second",
-          "markupVsCheapestPct": 125,
-          "lastVerifiedAt": "2026-12-04"
-        },
-        {
-          "toolSlug": "byteplus-modelark",
-          "toolName": "BytePlus ModelArk (Seedance API)",
-          "resolution": "720p",
-          "audio": "on",
-          "costPerSecondUsd": 0.15,
-          "costPer10sUsd": 1.5,
-          "costPerMinUsd": 9,
-          "billingUnit": "Distilled Flash token rate",
-          "markupVsCheapestPct": 126,
-          "lastVerifiedAt": "2026-11-30"
-        },
-        {
-          "toolSlug": "segmind",
-          "toolName": "Segmind",
-          "resolution": "720p",
-          "audio": "on",
-          "costPerSecondUsd": 0.1605,
-          "costPer10sUsd": 1.61,
-          "costPerMinUsd": 9.63,
-          "billingUnit": "per_second",
-          "markupVsCheapestPct": 141,
-          "lastVerifiedAt": "2026-12-04"
-        },
-        {
-          "toolSlug": "atlascloud",
-          "toolName": "Atlas Cloud",
-          "resolution": "720p",
-          "audio": "on",
-          "costPerSecondUsd": 0.1693,
-          "costPer10sUsd": 1.69,
-          "costPerMinUsd": 10.16,
-          "billingUnit": "per_second",
-          "markupVsCheapestPct": 155,
-          "lastVerifiedAt": "2026-12-04"
-        },
-        {
-          "toolSlug": "aimlapi",
-          "toolName": "AI/ML API",
-          "resolution": "720p",
-          "audio": "on",
-          "costPerSecondUsd": 0.18,
-          "costPer10sUsd": 1.8,
-          "costPerMinUsd": 10.8,
-          "billingUnit": "per_second",
-          "markupVsCheapestPct": 171,
-          "lastVerifiedAt": "2026-12-04"
-        },
-        {
-          "toolSlug": "evolink",
-          "toolName": "EvoLink",
-          "resolution": "720p",
-          "audio": "on",
-          "costPerSecondUsd": 0.195,
-          "costPer10sUsd": 1.95,
-          "costPerMinUsd": 11.7,
-          "billingUnit": "per_second",
-          "markupVsCheapestPct": 193,
-          "lastVerifiedAt": "2026-12-04"
-        },
-        {
-          "toolSlug": "piapi",
-          "toolName": "PiAPI",
-          "resolution": "720p",
-          "audio": "on",
-          "costPerSecondUsd": 0.3,
-          "costPer10sUsd": 3,
-          "costPerMinUsd": 18,
-          "billingUnit": "per_second",
-          "markupVsCheapestPct": 351,
-          "lastVerifiedAt": "2026-12-04"
-        },
-        {
-          "toolSlug": "fal",
-          "toolName": "fal.ai",
-          "resolution": "720p",
-          "audio": "on",
-          "costPerSecondUsd": 0.3024,
-          "costPer10sUsd": 3.02,
-          "costPerMinUsd": 18.14,
-          "billingUnit": "per_second",
-          "markupVsCheapestPct": 355,
-          "lastVerifiedAt": "2026-12-05"
         }
       ]
     },
@@ -21308,7 +21680,7 @@
           "pricePerMinUsd": 36.72,
           "markupVsCheapestPct": 286,
           "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-12-04"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "higgsfield",
@@ -21340,7 +21712,7 @@
           "pricePerMinUsd": 62.64,
           "markupVsCheapestPct": 558,
           "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-12-04"
+          "lastVerifiedAt": "2026-12-06"
         }
       ],
       "apiOffers": [
@@ -21378,7 +21750,7 @@
           "costPerMinUsd": 10.2,
           "billingUnit": "per_second",
           "markupVsCheapestPct": 25,
-          "lastVerifiedAt": "2026-12-05"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "hedra",
@@ -21486,7 +21858,7 @@
           "costPerMinUsd": 17.4,
           "billingUnit": "per_second",
           "markupVsCheapestPct": 113,
-          "lastVerifiedAt": "2026-12-05"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "hedra",
@@ -21534,7 +21906,7 @@
           "costPerMinUsd": 19.2,
           "billingUnit": "per_second",
           "markupVsCheapestPct": 135,
-          "lastVerifiedAt": "2026-12-05"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "elyum",
@@ -21570,7 +21942,7 @@
           "costPerMinUsd": 28.2,
           "billingUnit": "per_second",
           "markupVsCheapestPct": 246,
-          "lastVerifiedAt": "2026-12-05"
+          "lastVerifiedAt": "2026-12-06"
         }
       ]
     },
@@ -21671,7 +22043,7 @@
           "pricePerMinUsd": 4.5,
           "markupVsCheapestPct": 125,
           "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-12-05"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "renderforest",
@@ -21861,7 +22233,7 @@
           "costPerMinUsd": 2.7,
           "billingUnit": "per_second",
           "markupVsCheapestPct": 125,
-          "lastVerifiedAt": "2026-12-05"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "hedra",
@@ -21921,7 +22293,7 @@
           "costPerMinUsd": 5.4,
           "billingUnit": "per_second",
           "markupVsCheapestPct": 350,
-          "lastVerifiedAt": "2026-12-05"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "hedra",
@@ -22034,7 +22406,7 @@
           "pricePerMinUsd": 2.3,
           "markupVsCheapestPct": 0,
           "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-10-19"
+          "lastVerifiedAt": "2026-12-05"
         },
         {
           "toolSlug": "magichour",
@@ -22192,7 +22564,7 @@
           "costPerMinUsd": 5.4,
           "billingUnit": "per_second",
           "markupVsCheapestPct": 67,
-          "lastVerifiedAt": "2026-12-05"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "hedra",
@@ -22276,7 +22648,7 @@
           "costPerMinUsd": 7.8,
           "billingUnit": "per_second",
           "markupVsCheapestPct": 141,
-          "lastVerifiedAt": "2026-12-05"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "hedra",
@@ -22360,7 +22732,7 @@
           "costPerMinUsd": 11.4,
           "billingUnit": "per_second",
           "markupVsCheapestPct": 252,
-          "lastVerifiedAt": "2026-12-05"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "hedra",
@@ -22432,7 +22804,7 @@
           "costPerMinUsd": 18,
           "billingUnit": "per_second",
           "markupVsCheapestPct": 456,
-          "lastVerifiedAt": "2026-12-05"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "hedra",
@@ -22500,14 +22872,14 @@
       "nativeAudio": false,
       "releaseYear": 2025,
       "canonicalUrl": "https://aivideowatch.com/models/runway-gen-4-turbo",
-      "platformCount": 7,
-      "retailPlatformCount": 2,
+      "platformCount": 8,
+      "retailPlatformCount": 3,
       "apiPlatformCount": 6,
       "cheapestRetailPpsUsd": 0.12,
       "cheapestRetailPerMinUsd": 7.2,
       "cheapestRetailToolSlug": "runway",
       "cheapestRetailToolName": "Runway",
-      "medianRetailPpsUsd": 0.21,
+      "medianRetailPpsUsd": 0.1403,
       "maxRetailPpsUsd": 0.3,
       "cheapestApiPpsUsd": 0.04,
       "cheapestApiPerMinUsd": 2.4,
@@ -22533,6 +22905,22 @@
           "lastVerifiedAt": "2026-11-30"
         },
         {
+          "toolSlug": "easemate",
+          "toolName": "EaseMate",
+          "resolution": "720p",
+          "audio": "off",
+          "headlineTier": "Lite",
+          "creditsPerSecond": 17,
+          "monthlyPriceUsd": 9.9,
+          "monthlyCredits": 1200,
+          "pricePerSecondUsd": 0.1403,
+          "pricePer10sUsd": 1.4,
+          "pricePerMinUsd": 8.42,
+          "markupVsCheapestPct": 17,
+          "isEntryTierLocked": false,
+          "lastVerifiedAt": "2026-12-05"
+        },
+        {
           "toolSlug": "pollo",
           "toolName": "Pollo AI",
           "resolution": "720p",
@@ -22546,7 +22934,7 @@
           "pricePerMinUsd": 18,
           "markupVsCheapestPct": 150,
           "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-12-05"
+          "lastVerifiedAt": "2026-12-06"
         }
       ],
       "apiOffers": [
@@ -22989,7 +23377,7 @@
           "pricePerMinUsd": 21.6,
           "markupVsCheapestPct": 126,
           "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-12-04"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "topview",
@@ -23005,7 +23393,7 @@
           "pricePerMinUsd": 32.4,
           "markupVsCheapestPct": 240,
           "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-12-04"
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "renderforest",
@@ -23048,6 +23436,102 @@
           "billingUnit": "per_second",
           "markupVsCheapestPct": 50,
           "lastVerifiedAt": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "slug": "sora-2",
+      "name": "OpenAI Sora 2 (Discontinued)",
+      "modelNorm": "Sora 2",
+      "creatorCompany": "OpenAI",
+      "family": "Sora",
+      "isKeyModel": false,
+      "status": "discontinued",
+      "maxResolution": "1080p",
+      "resolutions": [
+        "1080p"
+      ],
+      "maxDurationSec": 20,
+      "nativeAudio": true,
+      "releaseYear": 2025,
+      "canonicalUrl": "https://aivideowatch.com/models/sora-2",
+      "platformCount": 4,
+      "retailPlatformCount": 3,
+      "apiPlatformCount": 1,
+      "cheapestRetailPpsUsd": 0.1,
+      "cheapestRetailPerMinUsd": 6,
+      "cheapestRetailToolSlug": "pixverse",
+      "cheapestRetailToolName": "PixVerse",
+      "medianRetailPpsUsd": 0.105,
+      "maxRetailPpsUsd": 0.165,
+      "cheapestApiPpsUsd": 0.1,
+      "cheapestApiPerMinUsd": 6,
+      "cheapestApiToolSlug": "krea",
+      "cheapestApiToolName": "Krea",
+      "arbitrageSpreadMultiple": 1.65,
+      "spreadPct": 65,
+      "retailOffers": [
+        {
+          "toolSlug": "pixverse",
+          "toolName": "PixVerse",
+          "resolution": "720p",
+          "audio": "unspecified",
+          "headlineTier": "Pro",
+          "creditsPerSecond": 20,
+          "monthlyPriceUsd": 30,
+          "monthlyCredits": 6000,
+          "pricePerSecondUsd": 0.1,
+          "pricePer10sUsd": 1,
+          "pricePerMinUsd": 6,
+          "markupVsCheapestPct": 0,
+          "isEntryTierLocked": true,
+          "lastVerifiedAt": "2026-12-06"
+        },
+        {
+          "toolSlug": "hailuo",
+          "toolName": "Hailuo AI (MiniMax)",
+          "resolution": "720p",
+          "audio": "unspecified",
+          "headlineTier": "Standard",
+          "creditsPerSecond": 10,
+          "monthlyPriceUsd": 10.5,
+          "monthlyCredits": 1000,
+          "pricePerSecondUsd": 0.105,
+          "pricePer10sUsd": 1.05,
+          "pricePerMinUsd": 6.3,
+          "markupVsCheapestPct": 5,
+          "isEntryTierLocked": false,
+          "lastVerifiedAt": "2026-12-06"
+        },
+        {
+          "toolSlug": "easemate",
+          "toolName": "EaseMate",
+          "resolution": "720p",
+          "audio": "on",
+          "headlineTier": "Lite",
+          "creditsPerSecond": 20,
+          "monthlyPriceUsd": 9.9,
+          "monthlyCredits": 1200,
+          "pricePerSecondUsd": 0.165,
+          "pricePer10sUsd": 1.65,
+          "pricePerMinUsd": 9.9,
+          "markupVsCheapestPct": 65,
+          "isEntryTierLocked": false,
+          "lastVerifiedAt": "2026-12-05"
+        }
+      ],
+      "apiOffers": [
+        {
+          "toolSlug": "krea",
+          "toolName": "Krea",
+          "resolution": "unspecified",
+          "audio": "unspecified",
+          "costPerSecondUsd": 0.1,
+          "costPer10sUsd": 1,
+          "costPerMinUsd": 6,
+          "billingUnit": "USD per second",
+          "markupVsCheapestPct": 0,
+          "lastVerifiedAt": "2026-11-12"
         }
       ]
     },
@@ -23415,86 +23899,6 @@
       ]
     },
     {
-      "slug": "sora-2",
-      "name": "OpenAI Sora 2 (Discontinued)",
-      "modelNorm": "Sora 2",
-      "creatorCompany": "OpenAI",
-      "family": "Sora",
-      "isKeyModel": false,
-      "status": "discontinued",
-      "maxResolution": "1080p",
-      "resolutions": [
-        "1080p"
-      ],
-      "maxDurationSec": 20,
-      "nativeAudio": true,
-      "releaseYear": 2025,
-      "canonicalUrl": "https://aivideowatch.com/models/sora-2",
-      "platformCount": 3,
-      "retailPlatformCount": 2,
-      "apiPlatformCount": 1,
-      "cheapestRetailPpsUsd": 0.1,
-      "cheapestRetailPerMinUsd": 6,
-      "cheapestRetailToolSlug": "pixverse",
-      "cheapestRetailToolName": "PixVerse",
-      "medianRetailPpsUsd": 0.1025,
-      "maxRetailPpsUsd": 0.105,
-      "cheapestApiPpsUsd": 0.1,
-      "cheapestApiPerMinUsd": 6,
-      "cheapestApiToolSlug": "krea",
-      "cheapestApiToolName": "Krea",
-      "arbitrageSpreadMultiple": 1.05,
-      "spreadPct": 5,
-      "retailOffers": [
-        {
-          "toolSlug": "pixverse",
-          "toolName": "PixVerse",
-          "resolution": "720p",
-          "audio": "unspecified",
-          "headlineTier": "Pro",
-          "creditsPerSecond": 20,
-          "monthlyPriceUsd": 30,
-          "monthlyCredits": 6000,
-          "pricePerSecondUsd": 0.1,
-          "pricePer10sUsd": 1,
-          "pricePerMinUsd": 6,
-          "markupVsCheapestPct": 0,
-          "isEntryTierLocked": true,
-          "lastVerifiedAt": "2026-12-05"
-        },
-        {
-          "toolSlug": "hailuo",
-          "toolName": "Hailuo AI (MiniMax)",
-          "resolution": "720p",
-          "audio": "unspecified",
-          "headlineTier": "Standard",
-          "creditsPerSecond": 10,
-          "monthlyPriceUsd": 10.5,
-          "monthlyCredits": 1000,
-          "pricePerSecondUsd": 0.105,
-          "pricePer10sUsd": 1.05,
-          "pricePerMinUsd": 6.3,
-          "markupVsCheapestPct": 5,
-          "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-12-05"
-        }
-      ],
-      "apiOffers": [
-        {
-          "toolSlug": "krea",
-          "toolName": "Krea",
-          "resolution": "unspecified",
-          "audio": "unspecified",
-          "costPerSecondUsd": 0.1,
-          "costPer10sUsd": 1,
-          "costPerMinUsd": 6,
-          "billingUnit": "USD per second",
-          "markupVsCheapestPct": 0,
-          "lastVerifiedAt": "2026-11-12"
-        }
-      ]
-    },
-    {
       "slug": "pika-2-5",
       "name": "Pika 2.5",
       "modelNorm": "Pika 2.5",
@@ -23541,7 +23945,7 @@
           "pricePerMinUsd": 4,
           "markupVsCheapestPct": 0,
           "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-12-04"
+          "lastVerifiedAt": "2026-12-05"
         },
         {
           "toolSlug": "pika",

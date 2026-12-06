@@ -15,9 +15,9 @@ A standalone, zero-dependency **Model Context Protocol (MCP) stdio server** ([`m
 Every rate is normalized from platform credit packs, subscription tiers, and pay-per-second APIs into comparable **`$/second`**, **`$/10s clip`**, **`$/30s clip`**, and **real-world usable clip costs** (accounting for the industry-standard **2.5× to 3× retry tax** required to land one production-ready take).
 
 <!-- SYNC:STATS_START -->
-> **Last Verified:** `2026-12-05` · **Platforms:** `90` (`89` active, `1` discontinued archived) · **Canonical Models:** `32` (`31` live-priced + `1` pre-rollout HappyWan / Wan 4.0 launch tracker) · **Subscription Tiers:** `380` · **Verified Calculator Rates:** `1,957` (`1,575` canonical model offers)
+> **Last Verified:** `2026-12-06` · **Platforms:** `90` (`89` active, `1` discontinued archived) · **Canonical Models:** `32` · **Subscription Tiers:** `382` · **Verified Calculator Rates:** `1,980` (`1,598` canonical model offers)
 >
-> **Market Medians (1080p):** `$10.14/min` subscription · `$7.20/min` direct API · **Peak Same-Model Arbitrage Spread:** `19.0× (Google Veo 3.1 720p)` · **Seedance 2.5 1080p Spread:** `8.0× ($0.400/s → $3.218/s)` · **License:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+> **Market Medians (1080p):** `$10.14/min` subscription · `$7.20/min` direct API · **Peak Same-Model Arbitrage Spread:** `19.0× (Google Veo 3.1 720p)` · **License:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 <!-- SYNC:STATS_END -->
 
 > **NEW — 90-Platform Deceptive Pricing Audit (Dec 2026):** Before budgeting around headline `$/sec` teasers, read our **[90-Platform AI Video Deceptive Pricing Audit](https://aivideowatch.com/guides/ai-video-deceptive-pricing-audit-2026)**. Verified traps documented in this dataset include:
@@ -160,11 +160,10 @@ Compare the flagship 2026 models — **[Seedance 2.5](https://aivideowatch.com/m
 | Model (Specs) | Hosts | Cheapest 1080p Sub | Cheapest 1080p API | 10s Raw / Usable (3×) | 30s Raw / Usable (3×) | 1080p Spread | Live Benchmark |
 | :--- | :---: | :--- | :--- | :---: | :---: | :---: | :--- |
 | [**Seedance 2.5**](https://aivideowatch.com/models/seedance-2-5) (4K, 30s, audio) | 44 | **Elyum AI** ($0.400/s) | **Elyum AI** ($0.562/s) | $4.00 / **$12.00** | $12.01 / **$36.03** | **8.0×** | [Calculator](https://aivideowatch.com/cost-per-clip-calculator?model=seedance-2-5) |
-| [**HappyWan (Wan 4.0)**](https://aivideowatch.com/models/happywan) (45s, audio — *Pre-Rollout*) | *Tracking* | *Pending launch* | *Pending launch* | *Pending* | *Pending* | — | [Live Tracker](https://aivideowatch.com/models/happywan) |
+| [**Kling 4.0**](https://aivideowatch.com/models/kling-4-0) (4K, 30s, audio) | 35 | **Elyum AI** ($0.173/s) | **Higgsfield** ($0.188/s) | $1.73 / **$5.19** | $5.18 / **$15.54** | **3.8×** | [Calculator](https://aivideowatch.com/cost-per-clip-calculator?model=kling-4-0) |
 | [**Wan 3.0**](https://aivideowatch.com/models/wan-3-0) (1080p, 30s, audio) | 36 | **Elyum AI** ($0.124/s) | **Pika API Club** ($0.130/s) | $1.24 / **$3.72** | $3.73 / **$11.19** | **4.8×** | [Calculator](https://aivideowatch.com/cost-per-clip-calculator?model=wan-3-0) |
-| [**Kling 4.0**](https://aivideowatch.com/models/kling-4-0) (4K, 30s, audio) | 35 | **Kling AI** ($0.148/s) | **Higgsfield** ($0.188/s) | $1.48 / **$4.44** | $4.43 / **$13.29** | **4.5×** | [Calculator](https://aivideowatch.com/cost-per-clip-calculator?model=kling-4-0) |
-| [**Google Veo 3.1**](https://aivideowatch.com/models/veo-3-1) (4K, 8s, audio) | 37 | **OpenArt** ($0.105/s) | **Pika API Club** ($0.200/s) | $1.05 / **$3.15** | $3.15 / **$9.45** | **18.8×** | [Calculator](https://aivideowatch.com/cost-per-clip-calculator?model=veo-3-1) |
-| [**Magi-2**](https://aivideowatch.com/models/magi-2) (1080p, 30s, audio) | 8 | **Elyum AI** ($0.076/s) | **Elyum AI** ($0.079/s) | $0.76 / **$2.28** | $2.28 / **$6.84** | **3.3×** | [Calculator](https://aivideowatch.com/cost-per-clip-calculator?model=magi-2) |
+| [**Google Veo 3.1**](https://aivideowatch.com/models/veo-3-1) (4K, 8s, audio) | 38 | **OpenArt** ($0.105/s) | **Pika API Club** ($0.200/s) | $1.05 / **$3.15** | $3.15 / **$9.45** | **18.8×** | [Calculator](https://aivideowatch.com/cost-per-clip-calculator?model=veo-3-1) |
+| [**Magi-2**](https://aivideowatch.com/models/magi-2) (1080p, 30s, audio) | 9 | **Elyum AI** ($0.076/s) | **Elyum AI** ($0.079/s) | $0.76 / **$2.28** | $2.28 / **$6.84** | **3.3×** | [Calculator](https://aivideowatch.com/cost-per-clip-calculator?model=magi-2) |
 | [**Runway Gen-4.5**](https://aivideowatch.com/models/runway-gen-4-5) (1080p, 10s) | 4 | **Picsart** ($0.120/s) | **Runway** ($0.120/s) | $1.20 / **$3.60** | $3.60 / **$10.80** | **2.4×** | [Calculator](https://aivideowatch.com/cost-per-clip-calculator?model=runway-gen-4-5) |
 <!-- SYNC:FLAGSHIP_TABLE_END -->
 
@@ -182,16 +181,16 @@ Multi-model video aggregators and creative suites run the **exact same underlyin
 <!-- SYNC:ARBITRAGE_TABLE_START -->
 | Model | Resolution | Cheapest Retail Host | Priciest Retail Host | Spread | Audited Offers | Model Page |
 | :--- | :---: | :--- | :--- | :---: | :---: | :--- |
-| **Google Veo 3.1** | `720p` | **OpenArt** ($0.070/s) | PixVerse ($1.333/s) | **19.0×** | 21 | [Inspect](https://aivideowatch.com/models/veo-3-1) |
-| **Google Veo 3.1** | `1080p` | **OpenArt** ($0.105/s) | MakeUGC ($1.975/s) | **18.8×** | 20 | [Inspect](https://aivideowatch.com/models/veo-3-1) |
-| **MiniMax H3 (Hailuo 3.0)** | `768p` | **Leonardo AI** ($0.021/s) | Pollo AI ($0.375/s) | **17.7×** | 12 | [Inspect](https://aivideowatch.com/models/minimax-h3) |
-| **Gemini Omni 1.1** | `720p` | **Google Flow (Veo 3.1)** ($0.037/s) | TopView ($0.605/s) | **16.2×** | 16 | [Inspect](https://aivideowatch.com/models/gemini-omni-1-1) |
+| **Google Veo 3.1** | `720p` | **OpenArt** ($0.070/s) | PixVerse ($1.333/s) | **19.0×** | 22 | [Inspect](https://aivideowatch.com/models/veo-3-1) |
+| **Google Veo 3.1** | `1080p` | **OpenArt** ($0.105/s) | MakeUGC ($1.975/s) | **18.8×** | 21 | [Inspect](https://aivideowatch.com/models/veo-3-1) |
+| **MiniMax H3 (Hailuo 3.0)** | `768p` | **Leonardo AI** ($0.021/s) | Pollo AI ($0.375/s) | **17.7×** | 13 | [Inspect](https://aivideowatch.com/models/minimax-h3) |
 | **Google Veo 3.1** | `4K` | **Hailuo AI (MiniMax)** ($0.337/s) | PixVerse ($4.000/s) | **11.9×** | 11 | [Inspect](https://aivideowatch.com/models/veo-3-1) |
 | **Gemini Omni 1.1** | `360p` | **Google Flow (Veo 3.1)** ($0.018/s) | TopView ($0.202/s) | **11.5×** | 15 | [Inspect](https://aivideowatch.com/models/gemini-omni-1-1) |
-| **Seedance 2.0** | `1080p` | **FreeMaker** ($0.193/s) | Dreamina (CapCut AI) ($2.219/s) | **11.5×** | 25 | [Inspect](https://aivideowatch.com/models/seedance-2-0) |
+| **Seedance 2.0** | `1080p` | **FreeMaker** ($0.193/s) | Dreamina (CapCut AI) ($2.219/s) | **11.5×** | 26 | [Inspect](https://aivideowatch.com/models/seedance-2-0) |
 | **MiniMax H3 (Hailuo 3.0)** | `480p` | **Leonardo AI** ($0.017/s) | Pollo AI ($0.188/s) | **11.1×** | 6 | [Inspect](https://aivideowatch.com/models/minimax-h3) |
 | **Google Veo 3.1 Fast** | `1080p` | **Lovart** ($0.095/s) | MakeUGC ($0.988/s) | **10.4×** | 17 | [Inspect](https://aivideowatch.com/models/veo-3-1-fast) |
-| **Seedance 2.5** | `1080p` | **Elyum AI** ($0.400/s) | EaseMate ($3.218/s) | **8.0×** | 29 | [Inspect](https://aivideowatch.com/models/seedance-2-5) |
+| **Gemini Omni 1.1** | `720p` | **Google Flow (Veo 3.1)** ($0.037/s) | TopView ($0.378/s) | **10.1×** | 16 | [Inspect](https://aivideowatch.com/models/gemini-omni-1-1) |
+| **Google Veo 3.1 Lite** | `1080p` | **Adobe Firefly** ($0.050/s) | MakeUGC ($0.494/s) | **9.9×** | 10 | [Inspect](https://aivideowatch.com/models/veo-3-1-lite) |
 <!-- SYNC:ARBITRAGE_TABLE_END -->
 
 ---
@@ -224,37 +223,37 @@ Explore custom clip lengths, retry multipliers, and resolution overrides on the 
 | Model | Creator | Max Spec | Hosts | Cheapest 1080p Sub | Cheapest 1080p API | 10s Raw / 3× Usable | 1080p Spread |
 | :--- | :--- | :---: | :---: | :--- | :--- | :---: | :---: |
 | [Seedance 2.5](https://aivideowatch.com/models/seedance-2-5) | ByteDance | 4K · 30s | 44 | Elyum AI ($0.400/s) | Elyum AI ($0.562/s) | $4.00 / $12.00 | 8.0× |
-| [HappyWan (Wan 4.0 / "Black Falcon")](https://aivideowatch.com/models/happywan) | Alibaba (Tongyi) | 45s · audio *(expected)* | *Pre-Rollout* | *Pending live launch* | *Pending live launch* | *Pending* | — |
-| [Google Veo 3.1](https://aivideowatch.com/models/veo-3-1) | Google DeepMind | 4K · 8s | 37 | OpenArt ($0.105/s) | Pika API Club ($0.200/s) | $1.05 / $3.15 | 18.8× |
+| [Google Veo 3.1](https://aivideowatch.com/models/veo-3-1) | Google DeepMind | 4K · 8s | 38 | OpenArt ($0.105/s) | Pika API Club ($0.200/s) | $1.05 / $3.15 | 18.8× |
+| [Kling 3.0](https://aivideowatch.com/models/kling-3-0) | Kuaishou | 4K · 15s | 36 | Magnific (Freepik AI) ($0.081/s) | Pika API Club ($0.090/s) | $0.81 / $2.43 | 4.4× |
+| [Seedance 2.0](https://aivideowatch.com/models/seedance-2-0) | ByteDance | 4K · 15s | 36 | FreeMaker ($0.193/s) | CometAPI ($0.337/s) | $1.93 / $5.79 | 11.5× |
 | [Wan 3.0](https://aivideowatch.com/models/wan-3-0) | Alibaba (Tongyi) | 1080p · 30s | 36 | Elyum AI ($0.124/s) | Pika API Club ($0.130/s) | $1.24 / $3.72 | 4.8× |
-| [Kling 3.0](https://aivideowatch.com/models/kling-3-0) | Kuaishou | 4K · 15s | 35 | Magnific (Freepik AI) ($0.081/s) | Pika API Club ($0.090/s) | $0.81 / $2.43 | 4.4× |
-| [Kling 4.0](https://aivideowatch.com/models/kling-4-0) | Kuaishou | 4K · 30s | 35 | Kling AI ($0.148/s) | Higgsfield ($0.188/s) | $1.48 / $4.44 | 4.5× |
-| [Seedance 2.0](https://aivideowatch.com/models/seedance-2-0) | ByteDance | 4K · 15s | 35 | FreeMaker ($0.193/s) | CometAPI ($0.337/s) | $1.93 / $5.79 | 11.5× |
-| [MiniMax H3 (Hailuo 3.0)](https://aivideowatch.com/models/minimax-h3) | MiniMax | 4K · 15s | 33 | Magic Hour ($0.115/s) | PiAPI ($0.070/s) | $1.15 / $3.45 | 17.7× |
+| [Kling 4.0](https://aivideowatch.com/models/kling-4-0) | Kuaishou | 4K · 30s | 35 | Elyum AI ($0.173/s) | Higgsfield ($0.188/s) | $1.73 / $5.19 | 3.8× |
+| [MiniMax H3 (Hailuo 3.0)](https://aivideowatch.com/models/minimax-h3) | MiniMax | 4K · 15s | 34 | Magic Hour ($0.115/s) | PiAPI ($0.070/s) | $1.15 / $3.45 | 17.7× |
 | [Google Veo 3.1 Fast](https://aivideowatch.com/models/veo-3-1-fast) | Google DeepMind | 4K · 8s | 32 | Lovart ($0.095/s) | Pika API Club ($0.100/s) | $0.95 / $2.85 | 10.4× |
-| [Kling 3.0 Omni (O3)](https://aivideowatch.com/models/kling-3-0-omni) | Kuaishou | 4K · 15s | 25 | Higgsfield ($0.078/s) | Pika API Club ($0.090/s) | $0.78 / $2.34 | 5.1× |
-| [Seedance 2.0 Mini](https://aivideowatch.com/models/seedance-2-0-mini) | ByteDance | 1080p · 10s | 25 | Dreamina (CapCut AI) ($0.171/s) | EvoLink ($0.019/s) | $1.71 / $5.13 | 5.5× |
-| [Gemini Omni 1.1](https://aivideowatch.com/models/gemini-omni-1-1) | Google DeepMind | 4K · 10s | 24 | InVideo AI ($0.140/s) | Atlas Cloud ($0.144/s) | $1.40 / $4.20 | 6.4× |
+| [Kling 3.0 Omni (O3)](https://aivideowatch.com/models/kling-3-0-omni) | Kuaishou | 4K · 15s | 26 | Higgsfield ($0.078/s) | Pika API Club ($0.090/s) | $0.78 / $2.34 | 5.1× |
+| [Seedance 2.0 Mini](https://aivideowatch.com/models/seedance-2-0-mini) | ByteDance | 1080p · 10s | 26 | Dreamina (CapCut AI) ($0.171/s) | EvoLink ($0.019/s) | $1.71 / $5.13 | 5.5× |
+| [Gemini Omni 1.1](https://aivideowatch.com/models/gemini-omni-1-1) | Google DeepMind | 4K · 10s | 24 | InVideo AI ($0.140/s) | Atlas Cloud ($0.144/s) | $1.40 / $4.20 | 4.0× |
+| [Seedance 2.0 Fast](https://aivideowatch.com/models/seedance-2-0-fast) | ByteDance | 4K · 15s | 24 | Dreamina (CapCut AI) ($0.191/s) | Elyum AI ($0.290/s) | $1.91 / $5.73 | 3.5× |
 | [Wan 3.0 Prime](https://aivideowatch.com/models/wan-3-0-prime) | Alibaba (Tongyi) | 1080p · 30s | 24 | Lovart ($0.266/s) | Pika API Club ($0.210/s) | $2.66 / $7.98 | 2.8× |
-| [Seedance 2.0 Fast](https://aivideowatch.com/models/seedance-2-0-fast) | ByteDance | 4K · 15s | 23 | Dreamina (CapCut AI) ($0.191/s) | Elyum AI ($0.290/s) | $1.91 / $5.73 | 3.5× |
-| [Gemini Omni 1.2](https://aivideowatch.com/models/gemini-omni-1-2) | Google DeepMind | 4K · 10s | 21 | InVideo AI ($0.094/s) | Atlas Cloud ($0.087/s) | $0.94 / $2.82 | 6.6× |
+| [Gemini Omni 1.2](https://aivideowatch.com/models/gemini-omni-1-2) | Google DeepMind | 4K · 10s | 21 | InVideo AI ($0.094/s) | Atlas Cloud ($0.087/s) | $0.94 / $2.82 | 4.1× |
 | [Hailuo 2.3 (Legacy)](https://aivideowatch.com/models/hailuo-2-3) | MiniMax | 1080p · 10s | 20 | Lovart ($0.038/s) | PiAPI ($0.043/s) | $0.38 / $1.14 | 5.3× |
+| [Kling 4.0 Flash](https://aivideowatch.com/models/kling-4-0-flash) | Kuaishou | 720p · 15s | 20 | Higgsfield ($0.074/s) | Kie.ai ($0.085/s) | $0.74 / $2.22 | 4.3× |
 | [Google Veo 3.1 Lite](https://aivideowatch.com/models/veo-3-1-lite) | Google DeepMind | 1080p · 8s | 19 | Adobe Firefly ($0.050/s) | Pika API Club ($0.050/s) | $0.50 / $1.50 | 9.9× |
-| [Kling 4.0 Flash](https://aivideowatch.com/models/kling-4-0-flash) | Kuaishou | 720p · 15s | 19 | Kling AI ($0.059/s) | Kie.ai ($0.085/s) | $0.59 / $1.77 | 5.3× |
 | [MiniMax H3 Max](https://aivideowatch.com/models/minimax-h3-max) | MiniMax | 1080p · 15s | 18 | Picsart ($0.090/s) | fal.ai ($0.160/s) | $0.90 / $2.70 | 3.3× |
-| [Seedance 2.5 Flash](https://aivideowatch.com/models/seedance-2-5-flash) | ByteDance | 720p · 30s | 18 | Elyum AI ($0.076/s)* | Elyum AI ($0.067/s)* | $0.76 / $2.28 | 2.7× |
+| [Seedance 2.5 Flash](https://aivideowatch.com/models/seedance-2-5-flash) | ByteDance | 720p · 30s | 18 | Luma Dream Machine ($0.072/s) | Elyum AI ($0.067/s) | $0.72 / $2.16 | 2.7× |
 | [Grok Imagine 1.5](https://aivideowatch.com/models/grok-imagine-1-5) | xAI | 1080p · 15s | 17 | Elyum AI ($0.124/s) | EvoLink ($0.175/s) | $1.24 / $3.72 | 3.2× |
 | [Flux.3 Video](https://aivideowatch.com/models/flux-3-video) | Black Forest Labs | 1080p · 10s | 15 | Elyum AI ($0.235/s) | Pika API Club ($0.290/s) | $2.35 / $7.05 | 4.5× |
 | [PixVerse V6](https://aivideowatch.com/models/pixverse-v6) | PixVerse (AISphere) | 1080p · 15s | 11 | PixVerse ($0.080/s) | fal.ai ($0.090/s) | $0.80 / $2.40 | 1.3× |
 | [LTX-2.5](https://aivideowatch.com/models/ltx-2-5) | Lightricks | 1080p · 10s | 10 | Magic Hour ($0.115/s) | Kie.ai ($0.078/s) | $1.15 / $3.45 | 1.9× |
-| [Magi-2](https://aivideowatch.com/models/magi-2) | Sand AI | 1080p · 30s | 8 | Elyum AI ($0.076/s) | Elyum AI ($0.079/s) | $0.76 / $2.28 | 3.3× |
-| [Runway Gen-4 Turbo](https://aivideowatch.com/models/runway-gen-4-turbo) | Runway | 720p · 10s | 7 | Runway ($0.120/s) | CometAPI ($0.040/s) | $1.20 / $3.60 | 2.5× |
+| [Magi-2](https://aivideowatch.com/models/magi-2) | Sand AI | 1080p · 30s | 9 | Elyum AI ($0.076/s) | Elyum AI ($0.079/s) | $0.76 / $2.28 | 3.3× |
+| [Runway Gen-4 Turbo](https://aivideowatch.com/models/runway-gen-4-turbo) | Runway | 720p · 10s | 8 | Runway ($0.120/s) | CometAPI ($0.040/s) | $1.20 / $3.60 | 2.5× |
 | [Luma Ray 3.2](https://aivideowatch.com/models/luma-ray-3-2) | Luma AI | 1080p · 10s | 5 | Luma Dream Machine ($0.240/s) | Luma Dream Machine ($0.240/s) | $2.40 / $7.20 | — |
 | [Kling 4.0 Omni](https://aivideowatch.com/models/kling-4-0-omni) | Kuaishou | 1080p · 15s | 4 | Luma Dream Machine ($0.237/s) | Pika API Club ($0.235/s) | $2.37 / $7.11 | 2.3× |
+| [OpenAI Sora 2 (Discontinued)](https://aivideowatch.com/models/sora-2) | OpenAI | 1080p · 20s | 4 | PixVerse ($0.100/s) | Krea ($0.100/s) | $1.00 / $3.00 | 1.7× |
 | [Runway Gen-4.5](https://aivideowatch.com/models/runway-gen-4-5) | Runway | 1080p · 10s | 4 | Picsart ($0.120/s) | Runway ($0.120/s) | $1.20 / $3.60 | 2.4× |
 | [Vidu Q4](https://aivideowatch.com/models/vidu-q4) | ShengShu Technology | 4K · 16s | 4 | — | Atlas Cloud ($0.086/s) | $0.86 / $2.58 | — |
-| [OpenAI Sora 2 (Discontinued)](https://aivideowatch.com/models/sora-2) | OpenAI | 1080p · 20s | 3 | PixVerse ($0.100/s) | Krea ($0.100/s) | $1.00 / $3.00 | 1.1× |
 | [Pika 2.5](https://aivideowatch.com/models/pika-2-5) | Pika Labs | 1080p · 10s | 2 | Pika ($0.150/s) | Pika API Club ($0.060/s) | $1.50 / $4.50 | — |
+| [HappyWan (Wan 4.0)](https://aivideowatch.com/models/happywan) | Alibaba | 1080p · 45s | 0 | — | — | — | — |
 <!-- SYNC:ALL_MODELS_TABLE_END -->
 
 *\*Seedance 2.5 Flash maxes out at 720p (`$0.0665/s` 480p API / `$0.0759/s` 480p sub; `$0.1496/s` 720p API / `$0.1518/s` 720p sub on Elyum AI).*
