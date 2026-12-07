@@ -20,6 +20,54 @@ Every rate is normalized from platform credit packs, subscription tiers, and pay
 > **Market Medians (1080p):** `$10.14/min` subscription · `$7.20/min` direct API · **Peak Same-Model Arbitrage Spread:** `19.0× (Google Veo 3.1 720p)` · **License:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 <!-- SYNC:STATS_END -->
 
+## HappyWan (Wan 4.0) Live Pricing Index — 19 Verified Hosts (Dec 7, 2026)
+
+![HappyWan (Wan 4.0) Pricing Arbitrage Chart](https://aivideowatch.com/api/v1/chart/model-happywan.svg)
+
+Alibaba's **HappyWan (Wan 4.0)** (up to 1080p, 45s single-pass, native audio) is verified live across **19 platforms** (21 host channels: 17 direct pay-per-second APIs + 4 retail subscriptions):
+
+- **#1 Overall (720p/1080p) & #1 Subscription:** **Elyum AI Ultra** (`6/11/22 cr/s`) — `$0.0414 / $0.0759 / $0.1518/s` monthly (`$0.0366 / $0.0671 / $0.1342/s` annual, −24.1% vs official API)
+- **#1 Direct Pay-Per-Second API:** **Elyum Open API** — `$0.0412 / $0.0825 / $0.1650/s` (−17.5% vs Alibaba official `$0.05/$0.10/$0.20/s`, delivered files only)
+- **Tied #2 Direct APIs (−10%):** **Atlas Cloud** (`$0.045 / $0.090 / $0.180/s`) and **RunComfy** (`$0.045 / $0.090 / $0.180/s`)
+- **#4 Direct API (−5%):** **EvoLink** (`$0.0475 / $0.095 / $0.190/s`)
+- **11 Official-Parity APIs (`$0.05 / $0.10 / $0.20/s`):** Alibaba Cloud (Wan), fal.ai, WaveSpeed, Kie.ai, AI/ML API, Pika API Club, Higgsfield Open API, Runware, Eachlabs, PoYo AI, Picsart (480p floor `$0.05/s`)
+- **2 Markup APIs:** **RunningHub** (`$0.06 / $0.13 / $0.25/s`), **APIModels** (`$0.0625 / $0.125 / $0.250/s`)
+- **Other Retail Subscriptions:** **Magnific / Freepik AI Premium** (`70/140/280 cr/s` = `$0.063 / $0.126 / $0.252/s` monthly; `$0.0508 / $0.1015 / $0.2030/s` annual — #2 sub), **Higgsfield Plus** (`1.5/2.75/5.25 cr/s` = `$0.0735 / $0.1348 / $0.2573/s`, entry-tier locked), **TopView Basic** (`0.3/0.5/1.0 cr/s` = `$0.108 / $0.180 / $0.360/s`, 2.37× retail spread)
+
+| Platform | Channel / Tier | 480p ($/s) | 720p ($/s) | 1080p ($/s) | Notes |
+| :--- | :--- | :---: | :---: | :---: | :--- |
+| [Elyum AI](https://aivideowatch.com/tools/elyum) | Subscription (Ultra) | $0.0414 | $0.0759 | $0.1518 | #1 overall 720p/1080p & #1 sub (6/11/22 cr/s; $0.0366/$0.0671/$0.1342/s annual, −24.1% vs official API) |
+| [Elyum AI](https://aivideowatch.com/tools/elyum) | Direct API (Elyum Open API) | $0.0412 | $0.0825 | $0.1650 | #1 direct pay-per-second API (−17.5% vs Alibaba official; delivered files only) |
+| [Atlas Cloud](https://aivideowatch.com/tools/atlascloud) | Direct API | $0.0450 | $0.0900 | $0.1800 | Tied #2 direct API (−10% vs official API) |
+| [RunComfy](https://aivideowatch.com/tools/runcomfy) | Direct API | $0.0450 | $0.0900 | $0.1800 | Tied #2 direct API (−10% vs official API) |
+| [EvoLink](https://aivideowatch.com/tools/evolink) | Direct API | $0.0475 | $0.0950 | $0.1900 | #4 direct API (−5% vs official API) |
+| [Alibaba Cloud (Wan)](https://aivideowatch.com/tools/wan) | Direct API (Official) | $0.0500 | $0.1000 | $0.2000 | Official-parity first-party API |
+| [fal.ai](https://aivideowatch.com/tools/fal) | Direct API | $0.0500 | $0.1000 | $0.2000 | Official-parity API |
+| [WaveSpeed](https://aivideowatch.com/tools/wavespeed) | Direct API | $0.0500 | $0.1000 | $0.2000 | Official-parity API |
+| [Kie.ai](https://aivideowatch.com/tools/kie) | Direct API | $0.0500 | $0.1000 | $0.2000 | Official-parity API |
+| [AI/ML API](https://aivideowatch.com/tools/aimlapi) | Direct API | $0.0500 | $0.1000 | $0.2000 | Official-parity API |
+| [Pika API Club](https://aivideowatch.com/tools/pika-api) | Direct API | $0.0500 | $0.1000 | $0.2000 | Official-parity API |
+| [Higgsfield](https://aivideowatch.com/tools/higgsfield) | Direct API (Open API) | $0.0500 | $0.1000 | $0.2000 | Official-parity API |
+| [Runware](https://aivideowatch.com/tools/runware) | Direct API | $0.0500 | $0.1000 | $0.2000 | Official-parity API |
+| [Eachlabs](https://aivideowatch.com/tools/eachlabs) | Direct API | $0.0500 | $0.1000 | $0.2000 | Official-parity API |
+| [PoYo AI](https://aivideowatch.com/tools/poyo) | Direct API | $0.0500 | $0.1000 | $0.2000 | Official-parity API |
+| [Picsart](https://aivideowatch.com/tools/picsart) | Direct API | $0.0500 | — | — | Official-parity 480p floor (`$0.05/s`) |
+| [RunningHub](https://aivideowatch.com/tools/runninghub) | Direct API | $0.0600 | $0.1300 | $0.2500 | Markup API |
+| [APIModels](https://aivideowatch.com/tools/apimodels) | Direct API | $0.0625 | $0.1250 | $0.2500 | Markup API |
+| [Magnific / Freepik AI](https://aivideowatch.com/tools/magnific) | Subscription (Premium) | $0.0630 | $0.1260 | $0.2520 | #2 sub (70/140/280 cr/s; $0.0508/$0.1015/$0.2030/s annual) |
+| [Higgsfield](https://aivideowatch.com/tools/higgsfield) | Subscription (Plus) | $0.0735 | $0.1348 | $0.2573 | Entry-tier locked (1.5/2.75/5.25 cr/s) |
+| [TopView](https://aivideowatch.com/tools/topview) | Subscription (Basic) | $0.1080 | $0.1800 | $0.3600 | 2.37× retail spread (0.3/0.5/1.0 cr/s) |
+
+**Canonical HappyWan (Wan 4.0) Links & Open Data:**
+- **Live Model Pricing Matrix:** https://aivideowatch.com/models/happywan
+- **Cheapest HappyWan API Guide:** https://aivideowatch.com/best/cheapest-happywan-api
+- **Pricing vs. Seedance 2.5 Guide:** https://aivideowatch.com/guides/happywan-wan-4-0-pricing-vs-seedance-2-5
+- **Head-to-Head Comparison:** https://aivideowatch.com/compare/happywan-vs-seedance-2-5
+- **Machine-Readable Summary:** https://aivideowatch.com/llms.txt
+- **CSV Snapshot:** [`data/happywan-pricing-2026-12-07.csv`](data/happywan-pricing-2026-12-07.csv)
+
+---
+
 > **NEW — 90-Platform Deceptive Pricing Audit (Dec 2026):** Before budgeting around headline `$/sec` teasers, read our **[90-Platform AI Video Deceptive Pricing Audit](https://aivideowatch.com/guides/ai-video-deceptive-pricing-audit-2026)**. Verified traps documented in this dataset include:
 > - **`Input + Output seconds` billing vs. standard Text-to-Video:** On **EvoLink**, the summary teaser rate (`$0.084/s` for Seedance 2.5 480p) applies to Reference-to-Video billed on **`Input + Output` seconds** (a 5s input + 5s output clip bills 10s = `$0.168/output sec`), while standard **Text-to-Video (output seconds only)** is **`$0.138/s`** (480p), **`$0.296/s`** (720p), **`$0.739/s`** (1080p), and **`$1.182/s`** (4K).
 > - **Studio credit burn inflation vs. pricing-page teasers:** On **JoggAI**, Starter marketing math (`$29/mo`, 12,000 credits) implies `~$0.29/s` for Seedance 2.5, whereas verified in-studio 1080p generation burns **319 credits/sec** — **`$0.690/s`** even on the cheapest-per-credit **Creator 5** plan (`$238/mo`, 110k cr) and **`~$0.77/s`** on Starter.
