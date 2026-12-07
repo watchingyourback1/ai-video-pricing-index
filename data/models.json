@@ -5,9 +5,9 @@
     "license": "CC BY 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
     "attribution": "https://aivideowatch.com",
-    "lastVerifiedAt": "2026-12-06",
+    "lastVerifiedAt": "2026-12-07",
     "modelCount": 32,
-    "generatedAt": "2026-12-06T06:56:34.146Z"
+    "generatedAt": "2026-12-07T07:19:34.475Z"
   },
   "models": [
     {
@@ -8795,18 +8795,6 @@
           "lastVerifiedAt": "2026-12-05"
         },
         {
-          "toolSlug": "higgsfield",
-          "toolName": "Higgsfield",
-          "resolution": "unspecified",
-          "audio": "unspecified",
-          "costPerSecondUsd": 0.0714,
-          "costPer10sUsd": 0.71,
-          "costPerMinUsd": 4.28,
-          "billingUnit": "per_second",
-          "markupVsCheapestPct": 5,
-          "lastVerifiedAt": "2026-12-06"
-        },
-        {
           "toolSlug": "atlascloud",
           "toolName": "Atlas Cloud",
           "resolution": "720p",
@@ -9021,6 +9009,18 @@
           "billingUnit": "per_second",
           "markupVsCheapestPct": 47,
           "lastVerifiedAt": "2026-12-04"
+        },
+        {
+          "toolSlug": "higgsfield",
+          "toolName": "Higgsfield",
+          "resolution": "unspecified",
+          "audio": "unspecified",
+          "costPerSecondUsd": 0.1071,
+          "costPer10sUsd": 1.07,
+          "costPerMinUsd": 6.43,
+          "billingUnit": "per_second",
+          "markupVsCheapestPct": 57,
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "kling",
@@ -13887,18 +13887,6 @@
           "lastVerifiedAt": "2026-11-30"
         },
         {
-          "toolSlug": "higgsfield",
-          "toolName": "Higgsfield",
-          "resolution": "unspecified",
-          "audio": "unspecified",
-          "costPerSecondUsd": 0.0683,
-          "costPer10sUsd": 0.68,
-          "costPerMinUsd": 4.1,
-          "billingUnit": "per_second",
-          "markupVsCheapestPct": 0,
-          "lastVerifiedAt": "2026-12-06"
-        },
-        {
           "toolSlug": "kie",
           "toolName": "Kie.ai",
           "resolution": "720p",
@@ -14029,6 +14017,18 @@
           "billingUnit": "USD per second",
           "markupVsCheapestPct": 32,
           "lastVerifiedAt": "2026-10-18"
+        },
+        {
+          "toolSlug": "higgsfield",
+          "toolName": "Higgsfield",
+          "resolution": "unspecified",
+          "audio": "unspecified",
+          "costPerSecondUsd": 0.0911,
+          "costPer10sUsd": 0.91,
+          "costPerMinUsd": 5.47,
+          "billingUnit": "per_second",
+          "markupVsCheapestPct": 34,
+          "lastVerifiedAt": "2026-12-06"
         },
         {
           "toolSlug": "atlascloud",

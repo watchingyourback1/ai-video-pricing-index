@@ -3,8 +3,8 @@
     "site": "https://aivideowatch.com",
     "calculatorUrl": "https://aivideowatch.com/cost-per-clip-calculator",
     "license": "CC-BY-4.0",
-    "attribution": "AIVideoWatch.com (verified 2026-12-06)",
-    "verifiedAt": "2026-12-06",
+    "attribution": "AIVideoWatch.com (verified 2026-12-07)",
+    "verifiedAt": "2026-12-07",
     "formula": {
       "singleTryUsd": "usdPerSec * durationSec",
       "usable2_5xUsd": "singleTryUsd * 2.5",
@@ -2318,7 +2318,7 @@
         "clip30sUsable3TriesUsd": 0.2,
         "usable10sClipsPerEntryPlan3Tries": 241
       },
-      "verifiedAt": "2026-12-06"
+      "verifiedAt": "2026-12-07"
     },
     {
       "slug": "opusclip",
@@ -2345,7 +2345,7 @@
         "clip30sUsable3TriesUsd": 0.14,
         "usable10sClipsPerEntryPlan3Tries": 250
       },
-      "verifiedAt": "2026-12-05"
+      "verifiedAt": "2026-12-07"
     },
     {
       "slug": "anam",
@@ -2372,7 +2372,7 @@
         "clip30sUsable3TriesUsd": 0.16,
         "usable10sClipsPerEntryPlan3Tries": null
       },
-      "verifiedAt": "2026-12-05"
+      "verifiedAt": "2026-12-07"
     },
     {
       "slug": "fliki",
@@ -2480,7 +2480,7 @@
         "clip30sUsable3TriesUsd": 1.43,
         "usable10sClipsPerEntryPlan3Tries": 20
       },
-      "verifiedAt": "2026-12-05"
+      "verifiedAt": "2026-12-07"
     },
     {
       "slug": "akool",
@@ -2507,7 +2507,7 @@
         "clip30sUsable3TriesUsd": 2.21,
         "usable10sClipsPerEntryPlan3Tries": 16
       },
-      "verifiedAt": "2026-12-06"
+      "verifiedAt": "2026-12-07"
     },
     {
       "slug": "synthesia",
@@ -2534,7 +2534,7 @@
         "clip30sUsable3TriesUsd": 2.28,
         "usable10sClipsPerEntryPlan3Tries": 25
       },
-      "verifiedAt": "2026-12-04"
+      "verifiedAt": "2026-12-06"
     },
     {
       "slug": "viggle",
@@ -2561,7 +2561,7 @@
         "clip30sUsable3TriesUsd": 2.7,
         "usable10sClipsPerEntryPlan3Tries": 11
       },
-      "verifiedAt": "2026-12-06"
+      "verifiedAt": "2026-12-07"
     },
     {
       "slug": "elai",
@@ -2588,7 +2588,7 @@
         "clip30sUsable3TriesUsd": 2.9,
         "usable10sClipsPerEntryPlan3Tries": 30
       },
-      "verifiedAt": "2026-12-05"
+      "verifiedAt": "2026-12-07"
     },
     {
       "slug": "d-id",
@@ -2615,7 +2615,7 @@
         "clip30sUsable3TriesUsd": 2.9,
         "usable10sClipsPerEntryPlan3Tries": 6
       },
-      "verifiedAt": "2026-12-05"
+      "verifiedAt": "2026-12-07"
     },
     {
       "slug": "descript",
@@ -2642,7 +2642,7 @@
         "clip30sUsable3TriesUsd": 3.6,
         "usable10sClipsPerEntryPlan3Tries": 20
       },
-      "verifiedAt": "2026-12-04"
+      "verifiedAt": "2026-12-06"
     },
     {
       "slug": "colossyan",
@@ -2669,7 +2669,7 @@
         "clip30sUsable3TriesUsd": 4.46,
         "usable10sClipsPerEntryPlan3Tries": 59
       },
-      "verifiedAt": "2026-12-05"
+      "verifiedAt": "2026-12-07"
     },
     {
       "slug": "genmo",
@@ -2723,7 +2723,7 @@
         "clip30sUsable3TriesUsd": 5.4,
         "usable10sClipsPerEntryPlan3Tries": null
       },
-      "verifiedAt": "2026-12-04"
+      "verifiedAt": "2026-12-07"
     },
     {
       "slug": "novita-ai",
@@ -2777,7 +2777,7 @@
         "clip30sUsable3TriesUsd": 7.2,
         "usable10sClipsPerEntryPlan3Tries": null
       },
-      "verifiedAt": "2026-12-05"
+      "verifiedAt": "2026-12-07"
     },
     {
       "slug": "googleflow",
@@ -2804,7 +2804,7 @@
         "clip30sUsable3TriesUsd": 7.2,
         "usable10sClipsPerEntryPlan3Tries": 2
       },
-      "verifiedAt": "2026-12-06"
+      "verifiedAt": "2026-12-07"
     },
     {
       "slug": "midjourney",
@@ -2831,7 +2831,7 @@
         "clip30sUsable3TriesUsd": 7.2,
         "usable10sClipsPerEntryPlan3Tries": 4
       },
-      "verifiedAt": "2026-12-04"
+      "verifiedAt": "2026-12-06"
     },
     {
       "slug": "kie",
@@ -2966,7 +2966,7 @@
         "clip30sUsable3TriesUsd": 9.39,
         "usable10sClipsPerEntryPlan3Tries": null
       },
-      "verifiedAt": "2026-12-05"
+      "verifiedAt": "2026-12-07"
     },
     {
       "slug": "sync-so",
@@ -2993,7 +2993,7 @@
         "clip30sUsable3TriesUsd": 9.76,
         "usable10sClipsPerEntryPlan3Tries": null
       },
-      "verifiedAt": "2026-12-06"
+      "verifiedAt": "2026-12-07"
     },
     {
       "slug": "302-ai",
@@ -3020,7 +3020,7 @@
         "clip30sUsable3TriesUsd": 10.08,
         "usable10sClipsPerEntryPlan3Tries": null
       },
-      "verifiedAt": "2026-12-05"
+      "verifiedAt": "2026-12-07"
     },
     {
       "slug": "deepinfra",
@@ -3101,7 +3101,7 @@
         "clip30sUsable3TriesUsd": 10.8,
         "usable10sClipsPerEntryPlan3Tries": 2
       },
-      "verifiedAt": "2026-12-06"
+      "verifiedAt": "2026-12-07"
     },
     {
       "slug": "vidu",
@@ -3182,7 +3182,7 @@
         "clip30sUsable3TriesUsd": 11.7,
         "usable10sClipsPerEntryPlan3Tries": null
       },
-      "verifiedAt": "2026-12-06"
+      "verifiedAt": "2026-12-07"
     },
     {
       "slug": "runpod",
@@ -3209,7 +3209,7 @@
         "clip30sUsable3TriesUsd": 11.79,
         "usable10sClipsPerEntryPlan3Tries": null
       },
-      "verifiedAt": "2026-12-05"
+      "verifiedAt": "2026-12-07"
     },
     {
       "slug": "aimlapi",
@@ -3236,7 +3236,7 @@
         "clip30sUsable3TriesUsd": 12.6,
         "usable10sClipsPerEntryPlan3Tries": null
       },
-      "verifiedAt": "2026-12-04"
+      "verifiedAt": "2026-12-07"
     },
     {
       "slug": "firefly",
@@ -3290,7 +3290,7 @@
         "clip30sUsable3TriesUsd": 13.95,
         "usable10sClipsPerEntryPlan3Tries": null
       },
-      "verifiedAt": "2026-12-04"
+      "verifiedAt": "2026-12-07"
     },
     {
       "slug": "wavespeed",
@@ -3317,7 +3317,7 @@
         "clip30sUsable3TriesUsd": 14.13,
         "usable10sClipsPerEntryPlan3Tries": null
       },
-      "verifiedAt": "2026-12-06"
+      "verifiedAt": "2026-12-07"
     },
     {
       "slug": "elyum",
@@ -3344,7 +3344,7 @@
         "clip30sUsable3TriesUsd": 14.28,
         "usable10sClipsPerEntryPlan3Tries": 1
       },
-      "verifiedAt": "2026-12-06"
+      "verifiedAt": "2026-12-07"
     },
     {
       "slug": "hailuo",
@@ -3371,7 +3371,7 @@
         "clip30sUsable3TriesUsd": 14.62,
         "usable10sClipsPerEntryPlan3Tries": 2
       },
-      "verifiedAt": "2026-12-06"
+      "verifiedAt": "2026-12-07"
     },
     {
       "slug": "picsart",
@@ -3398,7 +3398,7 @@
         "clip30sUsable3TriesUsd": 14.85,
         "usable10sClipsPerEntryPlan3Tries": 3
       },
-      "verifiedAt": "2026-12-06"
+      "verifiedAt": "2026-12-07"
     },
     {
       "slug": "invideo",
@@ -3479,7 +3479,7 @@
         "clip30sUsable3TriesUsd": 15.3,
         "usable10sClipsPerEntryPlan3Tries": null
       },
-      "verifiedAt": "2026-12-05"
+      "verifiedAt": "2026-12-07"
     },
     {
       "slug": "ltx",
@@ -3506,7 +3506,7 @@
         "clip30sUsable3TriesUsd": 17.04,
         "usable10sClipsPerEntryPlan3Tries": 2
       },
-      "verifiedAt": "2026-12-06"
+      "verifiedAt": "2026-12-07"
     },
     {
       "slug": "freemaker",
@@ -3533,7 +3533,7 @@
         "clip30sUsable3TriesUsd": 17.35,
         "usable10sClipsPerEntryPlan3Tries": 3
       },
-      "verifiedAt": "2026-12-05"
+      "verifiedAt": "2026-12-07"
     },
     {
       "slug": "openart",
@@ -3560,7 +3560,7 @@
         "clip30sUsable3TriesUsd": 17.33,
         "usable10sClipsPerEntryPlan3Tries": 2
       },
-      "verifiedAt": "2026-12-06"
+      "verifiedAt": "2026-12-07"
     },
     {
       "slug": "segmind",
@@ -3614,7 +3614,7 @@
         "clip30sUsable3TriesUsd": 18.96,
         "usable10sClipsPerEntryPlan3Tries": 1
       },
-      "verifiedAt": "2026-12-06"
+      "verifiedAt": "2026-12-07"
     },
     {
       "slug": "cometapi",
@@ -3641,7 +3641,7 @@
         "clip30sUsable3TriesUsd": 20.1,
         "usable10sClipsPerEntryPlan3Tries": null
       },
-      "verifiedAt": "2026-12-05"
+      "verifiedAt": "2026-12-07"
     },
     {
       "slug": "lovart",
@@ -3668,7 +3668,7 @@
         "clip30sUsable3TriesUsd": 20.1,
         "usable10sClipsPerEntryPlan3Tries": 2
       },
-      "verifiedAt": "2026-12-05"
+      "verifiedAt": "2026-12-07"
     },
     {
       "slug": "leonardo",
@@ -3722,7 +3722,7 @@
         "clip30sUsable3TriesUsd": 21.15,
         "usable10sClipsPerEntryPlan3Tries": null
       },
-      "verifiedAt": "2026-12-05"
+      "verifiedAt": "2026-12-07"
     },
     {
       "slug": "luma",
@@ -3749,7 +3749,7 @@
         "clip30sUsable3TriesUsd": 21.33,
         "usable10sClipsPerEntryPlan3Tries": 4
       },
-      "verifiedAt": "2026-12-06"
+      "verifiedAt": "2026-12-07"
     },
     {
       "slug": "wan",
@@ -3776,7 +3776,7 @@
         "clip30sUsable3TriesUsd": 21.6,
         "usable10sClipsPerEntryPlan3Tries": 0
       },
-      "verifiedAt": "2026-12-05"
+      "verifiedAt": "2026-12-07"
     },
     {
       "slug": "grok-imagine",
@@ -3803,7 +3803,7 @@
         "clip30sUsable3TriesUsd": 22.5,
         "usable10sClipsPerEntryPlan3Tries": 1
       },
-      "verifiedAt": "2026-12-06"
+      "verifiedAt": "2026-12-07"
     },
     {
       "slug": "deevid",
@@ -3830,7 +3830,7 @@
         "clip30sUsable3TriesUsd": 25.2,
         "usable10sClipsPerEntryPlan3Tries": 1
       },
-      "verifiedAt": "2026-12-05"
+      "verifiedAt": "2026-12-07"
     },
     {
       "slug": "pixverse",
@@ -3857,7 +3857,7 @@
         "clip30sUsable3TriesUsd": 27,
         "usable10sClipsPerEntryPlan3Tries": 1
       },
-      "verifiedAt": "2026-12-06"
+      "verifiedAt": "2026-12-07"
     },
     {
       "slug": "dreamina",
@@ -3965,7 +3965,7 @@
         "clip30sUsable3TriesUsd": 31.23,
         "usable10sClipsPerEntryPlan3Tries": 2
       },
-      "verifiedAt": "2026-12-05"
+      "verifiedAt": "2026-12-07"
     },
     {
       "slug": "pika",
@@ -3992,7 +3992,7 @@
         "clip30sUsable3TriesUsd": 31.5,
         "usable10sClipsPerEntryPlan3Tries": 0
       },
-      "verifiedAt": "2026-12-04"
+      "verifiedAt": "2026-12-07"
     },
     {
       "slug": "dzine",
@@ -4019,7 +4019,7 @@
         "clip30sUsable3TriesUsd": 32.36,
         "usable10sClipsPerEntryPlan3Tries": 0
       },
-      "verifiedAt": "2026-12-05"
+      "verifiedAt": "2026-12-07"
     },
     {
       "slug": "topview",
@@ -4100,7 +4100,7 @@
         "clip30sUsable3TriesUsd": 36,
         "usable10sClipsPerEntryPlan3Tries": 1
       },
-      "verifiedAt": "2026-12-06"
+      "verifiedAt": "2026-12-07"
     },
     {
       "slug": "krea",
@@ -4127,7 +4127,7 @@
         "clip30sUsable3TriesUsd": 36.04,
         "usable10sClipsPerEntryPlan3Tries": 0
       },
-      "verifiedAt": "2026-12-06"
+      "verifiedAt": "2026-12-07"
     },
     {
       "slug": "mootion",
@@ -4154,7 +4154,7 @@
         "clip30sUsable3TriesUsd": 36,
         "usable10sClipsPerEntryPlan3Tries": 0
       },
-      "verifiedAt": "2026-12-05"
+      "verifiedAt": "2026-12-07"
     },
     {
       "slug": "easemate",
@@ -4181,7 +4181,7 @@
         "clip30sUsable3TriesUsd": 38.61,
         "usable10sClipsPerEntryPlan3Tries": 0
       },
-      "verifiedAt": "2026-12-05"
+      "verifiedAt": "2026-12-07"
     },
     {
       "slug": "magnific",
@@ -4235,7 +4235,7 @@
         "clip30sUsable3TriesUsd": 44.1,
         "usable10sClipsPerEntryPlan3Tries": 1
       },
-      "verifiedAt": "2026-12-06"
+      "verifiedAt": "2026-12-07"
     },
     {
       "slug": "vidnoz",
@@ -4262,7 +4262,7 @@
         "clip30sUsable3TriesUsd": 47.74,
         "usable10sClipsPerEntryPlan3Tries": 0
       },
-      "verifiedAt": "2026-12-04"
+      "verifiedAt": "2026-12-06"
     },
     {
       "slug": "pollo",
@@ -4316,7 +4316,7 @@
         "clip30sUsable3TriesUsd": 50.98,
         "usable10sClipsPerEntryPlan3Tries": 0
       },
-      "verifiedAt": "2026-12-06"
+      "verifiedAt": "2026-12-07"
     },
     {
       "slug": "byteplus-modelark",
@@ -4370,7 +4370,7 @@
         "clip30sUsable3TriesUsd": 54,
         "usable10sClipsPerEntryPlan3Tries": 0
       },
-      "verifiedAt": "2026-12-06"
+      "verifiedAt": "2026-12-07"
     },
     {
       "slug": "renderforest",
@@ -4424,7 +4424,7 @@
         "clip30sUsable3TriesUsd": 69.03,
         "usable10sClipsPerEntryPlan3Tries": 2
       },
-      "verifiedAt": "2026-12-05"
+      "verifiedAt": "2026-12-07"
     },
     {
       "slug": "aws-bedrock",
@@ -4478,7 +4478,7 @@
         "clip30sUsable3TriesUsd": 177.75,
         "usable10sClipsPerEntryPlan3Tries": 0
       },
-      "verifiedAt": "2026-12-05"
+      "verifiedAt": "2026-12-07"
     },
     {
       "slug": "nightcafe",
@@ -4505,7 +4505,7 @@
         "clip30sUsable3TriesUsd": 256.4,
         "usable10sClipsPerEntryPlan3Tries": 0
       },
-      "verifiedAt": "2026-12-05"
+      "verifiedAt": "2026-12-07"
     }
   ]
 }

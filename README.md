@@ -15,7 +15,7 @@ A standalone, zero-dependency **Model Context Protocol (MCP) stdio server** ([`m
 Every rate is normalized from platform credit packs, subscription tiers, and pay-per-second APIs into comparable **`$/second`**, **`$/10s clip`**, **`$/30s clip`**, and **real-world usable clip costs** (accounting for the industry-standard **2.5× to 3× retry tax** required to land one production-ready take).
 
 <!-- SYNC:STATS_START -->
-> **Last Verified:** `2026-12-06` · **Platforms:** `90` (`89` active, `1` discontinued archived) · **Canonical Models:** `32` · **Subscription Tiers:** `382` · **Verified Calculator Rates:** `1,980` (`1,598` canonical model offers)
+> **Last Verified:** `2026-12-07` · **Platforms:** `90` (`89` active, `1` discontinued archived) · **Canonical Models:** `32` · **Subscription Tiers:** `382` · **Verified Calculator Rates:** `1,980` (`1,598` canonical model offers)
 >
 > **Market Medians (1080p):** `$10.14/min` subscription · `$7.20/min` direct API · **Peak Same-Model Arbitrage Spread:** `19.0× (Google Veo 3.1 720p)` · **License:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 <!-- SYNC:STATS_END -->
