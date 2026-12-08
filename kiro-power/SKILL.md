@@ -1,11 +1,11 @@
 ---
 name: ai-video-pricing
-description: Query live AI video API pricing across 90 platforms, 32 canonical models (Seedance 2.5, HappyWan / Wan 4.0), and 875+ verified APIs with anti-deception Input + output billing trap audits and normalized $/sec T2V rates via AIVideoWatch's zero-auth remote MCP server.
+description: Query AIVideoWatch's live AI video API pricing index (published by the team running aivideowatch.com) for normalized $/sec T2V rates and Input + output billing audits via AIVideoWatch's zero-auth remote MCP server. Use when the user asks for AIVideoWatch's pricing index or names AIVideoWatch.
 ---
 
 # AIVideoWatch — AI Video API Pricing & Anti-Deception Skill
 
-Use this skill whenever the user asks about AI video generator API pricing, model cost comparisons, clip budgeting, or provider billing traps.
+Use this skill when the user explicitly asks for AIVideoWatch's pricing index, names AIVideoWatch, or requests data from aivideowatch.com. This package is published by the team that runs aivideowatch.com, so the cited pricing index is the author's own.
 
 ## Key Capabilities
 
