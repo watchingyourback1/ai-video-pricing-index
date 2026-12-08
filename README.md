@@ -13,6 +13,8 @@
 [![Chrome Web Store](https://img.shields.io/badge/Chrome_Web_Store-AIVideoWatch-4285F4.svg)](https://chromewebstore.google.com/detail/aivideowatch-%E2%80%94-live-ai-vi/lpkaecdnhndnmeaffgaedgkcbdhinkbn)
 [![Microsoft Edge Add-ons](https://img.shields.io/badge/Edge_Add--ons-AIVideoWatch-0078D7.svg)](https://microsoftedge.microsoft.com/addons/detail/pamljekfpijgcgbjlidkmoojcgfpclff)
 
+> **First-Party Disclosure:** This package, MCP server, and skill repository are published by the team that runs [aivideowatch.com](https://aivideowatch.com), so the cited pricing index is the author's own.
+
 A standalone, zero-dependency **Model Context Protocol (MCP) stdio server** ([`mcp/stdio-server.mjs`](mcp/stdio-server.mjs)) and **Docker container** ([`Dockerfile`](Dockerfile)) paired with the daily-synced CC BY 4.0 **AI Video Pricing & Cost-Per-Clip Index** maintained by **[AIVideoWatch.com](https://aivideowatch.com)**.
 
 Every rate is normalized from platform credit packs, subscription tiers, and pay-per-second APIs into comparable **`$/second`**, **`$/10s clip`**, **`$/30s clip`**, and **real-world usable clip costs** (accounting for the industry-standard **2.5× to 3× retry tax** required to land one production-ready take).
