@@ -9,6 +9,9 @@
 [![PyPI](https://img.shields.io/badge/PyPI-aivideowatch-3776ab.svg)](https://pypi.org/project/aivideowatch/)
 [![Open API](https://img.shields.io/badge/Open_API-Free_JSON_%26_CSV-10b981.svg)](https://aivideowatch.com/api-docs)
 [![llms.txt](https://img.shields.io/badge/AI_Ready-llms.txt-6366f1.svg)](https://aivideowatch.com/llms.txt)
+[![Glama MCP Connector](https://glama.ai/mcp/connectors/com.aivideowatch/pricing-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.aivideowatch/pricing-mcp)
+[![Chrome Web Store](https://img.shields.io/badge/Chrome_Web_Store-AIVideoWatch-4285F4.svg)](https://chromewebstore.google.com/detail/aivideowatch-%E2%80%94-live-ai-vi/lpkaecdnhndnmeaffgaedgkcbdhinkbn)
+[![Microsoft Edge Add-ons](https://img.shields.io/badge/Edge_Add--ons-AIVideoWatch-0078D7.svg)](https://microsoftedge.microsoft.com/addons/detail/pamljekfpijgcgbjlidkmoojcgfpclff)
 
 A standalone, zero-dependency **Model Context Protocol (MCP) stdio server** ([`mcp/stdio-server.mjs`](mcp/stdio-server.mjs)) and **Docker container** ([`Dockerfile`](Dockerfile)) paired with the daily-synced CC BY 4.0 **AI Video Pricing & Cost-Per-Clip Index** maintained by **[AIVideoWatch.com](https://aivideowatch.com)**.
 
@@ -20,11 +23,11 @@ Every rate is normalized from platform credit packs, subscription tiers, and pay
 > **Market Medians (1080p):** `$10.14/min` subscription · `$7.20/min` direct API · **Peak Same-Model Arbitrage Spread:** `19.0× (Google Veo 3.1 720p)` · **License:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 <!-- SYNC:STATS_END -->
 
-## HappyWan (Wan 4.0) Live Pricing Index — 19 Verified Hosts (Dec 7, 2026)
+## HappyWan (Wan 4.0) Live Pricing Index — 24 Verified Hosts (Dec 7, 2026)
 
 ![HappyWan (Wan 4.0) Pricing Arbitrage Chart](https://aivideowatch.com/api/v1/chart/model-happywan.svg)
 
-Alibaba's **HappyWan (Wan 4.0)** (up to 1080p, 45s single-pass, native audio) is verified live across **19 platforms** (21 host channels: 17 direct pay-per-second APIs + 4 retail subscriptions):
+Alibaba's **HappyWan (Wan 4.0)** (up to 1080p, 45s single-pass, native audio) is verified live across **24 verified hosts** (18 pay-per-second APIs + 10 retail subscriptions, 5.93x retail spread):
 
 - **#1 Overall (720p/1080p) & #1 Subscription:** **Elyum AI Ultra** (`6/11/22 cr/s`) — `$0.0414 / $0.0759 / $0.1518/s` monthly (`$0.0366 / $0.0671 / $0.1342/s` annual, −24.1% vs official API)
 - **#1 Direct Pay-Per-Second API:** **Elyum Open API** — `$0.0412 / $0.0825 / $0.1650/s` (−17.5% vs Alibaba official `$0.05/$0.10/$0.20/s`, delivered files only)
