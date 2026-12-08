@@ -1,0 +1,11 @@
+provider,channel,model_id,res_1k_usd,res_2k_usd,res_4k_usd,res_8k_usd,vs_google_std,source_url,verified_at
+Kie.ai,Direct API,nano-banana-3,0.0200,0.0300,0.0450,0.0900,-40.5% to -73.5%,https://kie.ai/nano-banana-3,2026-12-08
+Google Gemini Batch API,Async API,gemini-nano-banana-3,0.0168,0.0252,0.0567,0.1701,-50.0% (async),https://ai.google.dev/gemini-api/docs/pricing,2026-12-08
+EvoLink,Direct API,gemini-nano-banana-3,0.0306,0.0470,0.1030,,-6.7% to -9.2%,https://evolink.ai/nano-banana-3,2026-12-08
+Elyum AI Open API,Direct API,google/nano-banana-3,0.0332,0.0498,0.1122,0.3367,-1.0% to -1.2%,https://elyum.ai/open/models/google/nano-banana-3,2026-12-08
+Google Gemini Standard API,Official API,gemini-nano-banana-3,0.0336,0.0504,0.1134,0.3402,0% baseline,https://ai.google.dev/gemini-api/docs/pricing,2026-12-08
+Replicate,Direct API,google/nano-banana-3,0.0336,0.0504,0.1134,0.3402,0% parity,https://replicate.com/google/nano-banana-3,2026-12-08
+Runware,Direct API,google:gemini-nano-banana@3,0.0336,0.0504,0.1134,0.3402,0% parity,https://runware.ai/pricing,2026-12-08
+Pika API Club,Direct API,google/gemini-nano-banana-3/text-to-image,0.0336,0.0504,0.1134,0.3402,0% parity,https://api.dev.pika.art/catalog/apis,2026-12-08
+Elyum AI Studio (Ultra Monthly),Subscription,nano-banana-3,0.0345,0.0552,0.1173,0.3519,Keep-or-Kill $0 kills ($0.0305-$0.3111 yr),https://elyum.ai/models/nano-banana-3,2026-12-08
+fal.ai,Direct API,google/nano-banana-3,0.0395,0.0593,0.1334,0.4002,+17.65% ($35.294/1M tok),https://fal.ai/models/google/nano-banana-3,2026-12-08
