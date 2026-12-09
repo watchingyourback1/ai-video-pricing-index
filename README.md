@@ -25,24 +25,36 @@ Every rate is normalized from platform credit packs, subscription tiers, and pay
 > **Market Medians (1080p):** `$11.36/min` subscription · `$8.13/min` direct API · **Peak Same-Model Arbitrage Spread:** `19.0× (Google Veo 3.1 720p)` · **License:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 <!-- SYNC:STATS_END -->
 
-## Google Nano Banana 3 (`gemini-nano-banana-3`) — Dec 8, 2026 Launch Pricing (8 Verified Hosts)
+## Google Nano Banana 3 (`gemini-nano-banana-3`) — Dec 9, 2026 Verified Pricing (14 Live APIs + 2 Retail Studios / 15 Verified Platforms)
 
 ![Nano Banana 3 Verified Pricing Chart](https://aivideowatch.com/api/v1/chart/model-nano-banana-3.svg)
 
-Day-1 verified 1K–8K pricing for Google's **Nano Banana 3** (`gemini-nano-banana-3`) across **8 live hosts** (up to **4.45×** 8K spread between **Kie.ai** at `$0.0900` and **fal.ai** at `$0.4002`): see the **[Nano Banana 3 Live Model Page](https://aivideowatch.com/models/nano-banana-3)**, **[Cheapest Nano Banana 3 API Rankings](https://aivideowatch.com/best/cheapest-nano-banana-3-api)**, and **[Nano Banana 3 Pricing Guide (2026)](https://aivideowatch.com/guides/nano-banana-3-pricing-guide-2026)** (CSV: [`data/nano-banana-3-pricing-2026-12-08.csv`](data/nano-banana-3-pricing-2026-12-08.csv)).
+Verified Dec 9, 2026 1K–8K pricing for Google's **Nano Banana 3** (`gemini-nano-banana-3`) across **14 live synchronous APIs + 2 retail studios (15 verified platforms)** — plus Google Gemini Async Batch API (`$0.0168` 1K, `-50.0%`). Synchronous 1K pricing spans **2.25×** (**PoYo AI** & **Kie.ai** tied at `$0.0200` → **WaveSpeed** at `$0.0450`, `+33.9%`), while 8K pricing spans **4.45×** (**PoYo AI** & **Kie.ai** at `$0.0900` → **fal.ai** at `$0.4002`): see the **[Nano Banana 3 Live Model Page](https://aivideowatch.com/models/nano-banana-3)**, **[Cheapest Nano Banana 3 API Rankings](https://aivideowatch.com/best/cheapest-nano-banana-3-api)**, and **[Nano Banana 3 Pricing Guide (2026)](https://aivideowatch.com/guides/nano-banana-3-pricing-guide-2026)** (CSV: [`data/nano-banana-3-pricing-2026-12-08.csv`](data/nano-banana-3-pricing-2026-12-08.csv)).
 
-| Provider | Channel | 1K | 2K | 4K | 8K | vs. Google Std |
-| :--- | :--- | :---: | :---: | :---: | :---: | :--- |
-| **[Kie.ai](https://aivideowatch.com/best/cheapest-nano-banana-3-api)** | Direct API | **$0.0200** | **$0.0300** | **$0.0450** | **$0.0900** | **-40.5% to -73.5%** |
-| **Google Gemini Batch API** | Async API | **$0.0168** | **$0.0252** | $0.0567 | $0.1701 | -50.0% async (`$15/1M` tok) |
-| **EvoLink** | Direct API | $0.0306 | $0.0470 | $0.1030 | — | -6.7% to -9.2% |
-| **Elyum AI Open API** | Direct API | $0.0332 | $0.0498 | $0.1122 | $0.3367 | -1.0% to -1.2% |
-| **Google Gemini Standard API** | Official API | $0.0336 | $0.0504 | $0.1134 | $0.3402 | 0% baseline (`$30/1M` tok) |
-| **Replicate** | Direct API | $0.0336 | $0.0504 | $0.1134 | $0.3402 | 0% parity |
-| **Runware** | Direct API | $0.0336 | $0.0504 | $0.1134 | $0.3402 | 0% parity |
-| **Pika API Club** | Direct API | $0.0336 | $0.0504 | $0.1134 | $0.3402 | 0% parity |
-| **Elyum AI Studio (Ultra Monthly)** | Subscription | $0.0345 | $0.0552 | $0.1173 | $0.3519 | Keep-or-Kill $0 kills (`$0.0305-$0.3111` yr) |
-| **fal.ai** | Direct API | $0.0395 | $0.0593 | $0.1334 | $0.4002 | +17.65% (`$35.294/1M` tok) |
+- **Tied #1 Synchronous APIs:** **PoYo AI** & **Kie.ai** at **`$0.0200`** 1K (`-40.5%`, `4/6/9/18 cr @ $0.005/cr`, `$0.0900` 8K / `-73.5%`; PoYo drops to `$0.0182` 1K on `$1,250 +10%` top-up)
+- **Cheapest Retail Studio:** **Higgsfield Studio (Plus, $49/mo)** launch promo at **`$0.0245`** 1K (`-27.1%`, `0.5/0.75/2.0/6.25 cr`, reg `1.25/1.75/3.5/11 cr`)
+- **Sub-Official & Parity APIs:** **EvoLink** (`$0.0306` 1K / **`$0.3062`** 8K, `-8.9%`), **Elyum AI Open API** (`$0.0332` 1K, `-1.2%`), and 5 official-parity APIs at `$0.0336` 1K (`$30/1M` image output tokens): **Google Gemini API (Standard)**, **Replicate**, **Runware**, **Pika API Club**, **AI/ML API**
+- **Retail Ultra & Markup APIs:** **Elyum AI Studio (Ultra, $207/mo)** at `$0.0345` 1K (`+2.7%`, Keep-or-Kill `$0` kills), **Segmind** at **`$0.0356`** (`+5.8%`), **Eachlabs** at **`$0.0380`** (`+13.1%`), **fal.ai** at `$0.0395` (`+17.6%`, highest 8K at **`$0.4002`**), **RunComfy** at **`$0.0400` / `$0.1350`** 4K (`+19.0%`, highest 4K), and **WaveSpeed** at **`$0.0450`** 1K (`+33.9%` / `2.25×` 1K spread, 10% launch off `$0.050/$0.070/$0.140/$0.400` list)
+
+| Provider | Channel | 1K | 2K | 4K | 8K | vs. Official 1K | Notes |
+| :--- | :--- | :---: | :---: | :---: | :---: | :---: | :--- |
+| **Google Gemini Batch API** | Async Batch API (-50%) | **$0.0168** | **$0.0252** | $0.0567 | $0.1701 | -50.0% | 24h async SLA (`$15/1M` image output tokens) |
+| **[PoYo AI](https://aivideowatch.com/best/cheapest-nano-banana-3-api)** | Sync Credit API | **$0.0200** | **$0.0300** | **$0.0450** | **$0.0900** | **-40.5%** | 4/6/9/18 cr @ `$0.005/cr` (`$0.0182` 1K on `$1250` +10% top-up) |
+| **[Kie.ai](https://aivideowatch.com/best/cheapest-nano-banana-3-api)** | Sync Credit API | **$0.0200** | **$0.0300** | **$0.0450** | **$0.0900** | **-40.5%** | 4/6/9/18 cr @ `$0.005/cr` (`-40.5%` to `-73.5%`) |
+| **Higgsfield Studio (Plus)** | Retail Subscription (`$49/mo`) | $0.0245 | $0.0368 | $0.0980 | $0.3063 | -27.1% | Launch promo `0.5/0.75/2.0/6.25` cr (reg `1.25/1.75/3.5/11` cr) |
+| **EvoLink** | Sync Unified API | $0.0306 | $0.0470 | $0.1030 | $0.3062 | -8.9% | `-9%` to `-10%` across 1K–8K |
+| **Elyum AI Open API** | Sync API | $0.0332 | $0.0498 | $0.1122 | $0.3367 | -1.2% | Delivered image file only |
+| **Google Gemini API (Standard)** | Official Sync API | $0.0336 | $0.0504 | $0.1134 | $0.3402 | 0.0% | Official `$30/1M` image output tokens (`1120/1680/3780/11340` tok) |
+| **Replicate** | Sync API | $0.0336 | $0.0504 | $0.1134 | $0.3402 | 0.0% | Official Google parity |
+| **Runware** | Sync API | $0.0336 | $0.0504 | $0.1134 | $0.3402 | 0.0% | Official Google parity |
+| **Pika API Club** | Sync API | $0.0336 | $0.0504 | $0.1134 | $0.3402 | 0.0% | `$30/1M` image output tokens (official parity) |
+| **AI/ML API** | Sync API | $0.0336 | $0.0504 | $0.1134 | $0.3402 | 0.0% | `$30/1M` image output tokens (official parity) |
+| **Elyum AI Studio (Ultra)** | Retail Subscription (`$207/mo`) | $0.0345 | $0.0552 | $0.1173 | $0.3519 | +2.7% | `5/8/17/51` cr (`$0.0305-$0.3111` annual) + Keep-or-Kill `$0` kills |
+| **Segmind** | Sync Token API | $0.0356 | $0.0533 | $0.1200 | $0.3600 | +5.8% | `$31.746/1M` image output tokens |
+| **Eachlabs** | Sync API | $0.0380 | $0.0560 | $0.1180 | $0.3460 | +13.1% | `$0.038-$0.346` across 1K–8K |
+| **fal.ai** | Sync Token API | $0.0395 | $0.0593 | $0.1334 | $0.4002 | +17.6% | `$35.294/1M` image tokens (highest 8K) |
+| **RunComfy** | Sync Serverless API | $0.0400 | $0.0600 | $0.1350 | $0.4000 | +19.0% | Highest 4K (edit adds `+$0.002`/ref image) |
+| **WaveSpeed** | Sync API (10% off list) | $0.0450 | $0.0630 | $0.1260 | $0.3600 | +33.9% | 10% launch off `$0.050/$0.070/$0.140/$0.400` list (highest 1K/2K) |
 
 ## HappyWan (Wan 4.0) Live Pricing Index — 24 Verified Hosts (Dec 7, 2026)
 
