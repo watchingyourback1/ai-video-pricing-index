@@ -1,11 +1,18 @@
-provider,channel,model_id,res_1k_usd,res_2k_usd,res_4k_usd,res_8k_usd,vs_google_std,source_url,verified_at
-Kie.ai,Direct API,nano-banana-3,0.0200,0.0300,0.0450,0.0900,-40.5% to -73.5%,https://kie.ai/nano-banana-3,2026-12-08
-Google Gemini Batch API,Async API,gemini-nano-banana-3,0.0168,0.0252,0.0567,0.1701,-50.0% (async),https://ai.google.dev/gemini-api/docs/pricing,2026-12-08
-EvoLink,Direct API,gemini-nano-banana-3,0.0306,0.0470,0.1030,,-6.7% to -9.2%,https://evolink.ai/nano-banana-3,2026-12-08
-Elyum AI Open API,Direct API,google/nano-banana-3,0.0332,0.0498,0.1122,0.3367,-1.0% to -1.2%,https://elyum.ai/open/models/google/nano-banana-3,2026-12-08
-Google Gemini Standard API,Official API,gemini-nano-banana-3,0.0336,0.0504,0.1134,0.3402,0% baseline,https://ai.google.dev/gemini-api/docs/pricing,2026-12-08
-Replicate,Direct API,google/nano-banana-3,0.0336,0.0504,0.1134,0.3402,0% parity,https://replicate.com/google/nano-banana-3,2026-12-08
-Runware,Direct API,google:gemini-nano-banana@3,0.0336,0.0504,0.1134,0.3402,0% parity,https://runware.ai/pricing,2026-12-08
-Pika API Club,Direct API,google/gemini-nano-banana-3/text-to-image,0.0336,0.0504,0.1134,0.3402,0% parity,https://api.dev.pika.art/catalog/apis,2026-12-08
-Elyum AI Studio (Ultra Monthly),Subscription,nano-banana-3,0.0345,0.0552,0.1173,0.3519,Keep-or-Kill $0 kills ($0.0305-$0.3111 yr),https://elyum.ai/models/nano-banana-3,2026-12-08
-fal.ai,Direct API,google/nano-banana-3,0.0395,0.0593,0.1334,0.4002,+17.65% ($35.294/1M tok),https://fal.ai/models/google/nano-banana-3,2026-12-08
+provider,channel,model_id,price_1k_usd,price_2k_usd,price_4k_usd,price_8k_usd,vs_official_1k_pct,notes,source_url,verified_at
+Google Gemini Batch API,Async Batch API (-50%),gemini-nano-banana-3,0.0168,0.0252,0.0567,0.1701,-50.0%,24h async SLA ($15/1M image output tokens),https://ai.google.dev/gemini-api/docs/pricing,2026-12-09
+PoYo AI,Sync Credit API,nano-banana-3,0.0200,0.0300,0.0450,0.0900,-40.5%,4/6/9/18 cr @ $0.005/cr ($0.0182 1K on $1250 +10% top-up),https://poyo.ai/models/nano-banana-3,2026-12-09
+Kie.ai,Sync Credit API,nano-banana-3,0.0200,0.0300,0.0450,0.0900,-40.5%,4/6/9/18 cr @ $0.005/cr (-40.5% to -73.5%),https://kie.ai/nano-banana-3,2026-12-09
+Higgsfield Studio (Plus),Retail Subscription ($49/mo),nano_banana_3,0.0245,0.0368,0.0980,0.3063,-27.1%,Launch promo 0.5/0.75/2.0/6.25 cr (reg 1.25/1.75/3.5/11 cr),https://higgsfield.ai/pricing,2026-12-09
+EvoLink,Sync Unified API,gemini-nano-banana-3,0.0306,0.0470,0.1030,0.3062,-8.9%,-9% to -10% across 1K-8K,https://evolink.ai/nano-banana-3,2026-12-09
+Elyum AI Open API,Sync API,google/nano-banana-3,0.0332,0.0498,0.1122,0.3367,-1.2%,Delivered image file only,https://elyum.ai/open/models/google/nano-banana-3,2026-12-09
+Google Gemini API (Standard),Official Sync API,gemini-nano-banana-3,0.0336,0.0504,0.1134,0.3402,0.0%,Official $30/1M image output tokens (1120/1680/3780/11340 tok),https://ai.google.dev/gemini-api/docs/pricing,2026-12-09
+Replicate,Sync API,google/nano-banana-3,0.0336,0.0504,0.1134,0.3402,0.0%,Official Google parity,https://replicate.com/google/nano-banana-3,2026-12-09
+Runware,Sync API,google:gemini-nano-banana@3,0.0336,0.0504,0.1134,0.3402,0.0%,Official Google parity,https://runware.ai/pricing,2026-12-09
+Pika API Club,Sync API,google/gemini-nano-banana-3/text-to-image,0.0336,0.0504,0.1134,0.3402,0.0%,$30/1M image output tokens (official parity),https://api.dev.pika.art/catalog/apis,2026-12-09
+AI/ML API,Sync API,google/gemini-nano-banana-3,0.0336,0.0504,0.1134,0.3402,0.0%,$30/1M image output tokens (official parity),https://aimlapi.com/ai-ml-api-pricing,2026-12-09
+Elyum AI Studio (Ultra),Retail Subscription ($207/mo),nano-banana-3,0.0345,0.0552,0.1173,0.3519,+2.7%,5/8/17/51 cr ($0.0305-$0.3111 annual) + Keep-or-Kill $0 kills,https://elyum.ai/models/nano-banana-3,2026-12-09
+Segmind,Sync Token API,nano-banana-3,0.0356,0.0533,0.1200,0.3600,+5.8%,$31.746/1M image output tokens,https://www.segmind.com/models/nano-banana-3/pricing,2026-12-09
+Eachlabs,Sync API,nano-banana-3-text-to-image,0.0380,0.0560,0.1180,0.3460,+13.1%,$0.038-$0.346 across 1K-8K,https://www.eachlabs.ai/google/nano-banana-3/nano-banana-3-text-to-image,2026-12-09
+fal.ai,Sync Token API,google/nano-banana-3,0.0395,0.0593,0.1334,0.4002,+17.6%,$35.294/1M image tokens (highest 8K),https://fal.ai/models/google/nano-banana-3,2026-12-09
+RunComfy,Sync Serverless API,google/nano-banana-3/text-to-image,0.0400,0.0600,0.1350,0.4000,+19.0%,Highest 4K (edit adds +$0.002/ref image),https://www.runcomfy.com/models/google/nano-banana-3/text-to-image,2026-12-09
+WaveSpeed,Sync API (10% off list),google/nano-banana-3/text-to-image,0.0450,0.0630,0.1260,0.3600,+33.9%,10% launch off $0.050/$0.070/$0.140/$0.400 list (highest 1K/2K),https://wavespeed.ai/models/google/nano-banana-3/text-to-image,2026-12-09
