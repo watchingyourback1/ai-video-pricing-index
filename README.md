@@ -12,6 +12,7 @@
 [![Glama MCP Connector](https://glama.ai/mcp/connectors/com.aivideowatch/pricing-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.aivideowatch/pricing-mcp)
 [![Chrome Web Store](https://img.shields.io/badge/Chrome_Web_Store-AIVideoWatch-4285F4.svg)](https://chromewebstore.google.com/detail/aivideowatch-%E2%80%94-live-ai-vi/lpkaecdnhndnmeaffgaedgkcbdhinkbn)
 [![Microsoft Edge Add-ons](https://img.shields.io/badge/Edge_Add--ons-AIVideoWatch-0078D7.svg)](https://microsoftedge.microsoft.com/addons/detail/pamljekfpijgcgbjlidkmoojcgfpclff)
+[![Mozilla Firefox Add-ons](https://img.shields.io/badge/Firefox_Add--ons-AIVideoWatch-FF7139.svg)](https://addons.mozilla.org/en-US/firefox/addon/aivideowatch-ai-video-pricing/)
 
 > **First-Party Disclosure:** This package, MCP server, and skill repository are published by the team that runs [aivideowatch.com](https://aivideowatch.com), so the cited pricing index is the author's own.
 
@@ -25,74 +26,39 @@ Every rate is normalized from platform credit packs, subscription tiers, and pay
 > **Market Medians (1080p):** `$11.36/min` subscription · `$8.13/min` direct API · **Peak Same-Model Arbitrage Spread:** `19.0× (Google Veo 3.1 720p)` · **License:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 <!-- SYNC:STATS_END -->
 
-## Google Nano Banana 3 (`gemini-nano-banana-3`) — Dec 9, 2026 Verified Pricing (14 Live APIs + 2 Retail Studios / 15 Verified Platforms)
-
-![Nano Banana 3 Verified Pricing Chart](https://aivideowatch.com/api/v1/chart/model-nano-banana-3.svg)
-
-Verified Dec 9, 2026 1K–8K pricing for Google's **Nano Banana 3** (`gemini-nano-banana-3`) across **14 live synchronous APIs + 2 retail studios (15 verified platforms)** — plus Google Gemini Async Batch API (`$0.0168` 1K, `-50.0%`). Synchronous 1K pricing spans **2.25×** (**PoYo AI** & **Kie.ai** tied at `$0.0200` → **WaveSpeed** at `$0.0450`, `+33.9%`), while 8K pricing spans **4.45×** (**PoYo AI** & **Kie.ai** at `$0.0900` → **fal.ai** at `$0.4002`): see the **[Nano Banana 3 Live Model Page](https://aivideowatch.com/models/nano-banana-3)**, **[Cheapest Nano Banana 3 API Rankings](https://aivideowatch.com/best/cheapest-nano-banana-3-api)**, and **[Nano Banana 3 Pricing Guide (2026)](https://aivideowatch.com/guides/nano-banana-3-pricing-guide-2026)** (CSV: [`data/nano-banana-3-pricing-2026-12-08.csv`](data/nano-banana-3-pricing-2026-12-08.csv)).
-
-- **Tied #1 Synchronous APIs:** **PoYo AI** & **Kie.ai** at **`$0.0200`** 1K (`-40.5%`, `4/6/9/18 cr @ $0.005/cr`, `$0.0900` 8K / `-73.5%`; PoYo drops to `$0.0182` 1K on `$1,250 +10%` top-up)
-- **Cheapest Retail Studio:** **Higgsfield Studio (Plus, $49/mo)** launch promo at **`$0.0245`** 1K (`-27.1%`, `0.5/0.75/2.0/6.25 cr`, reg `1.25/1.75/3.5/11 cr`)
-- **Sub-Official & Parity APIs:** **EvoLink** (`$0.0306` 1K / **`$0.3062`** 8K, `-8.9%`), **Elyum AI Open API** (`$0.0332` 1K, `-1.2%`), and 5 official-parity APIs at `$0.0336` 1K (`$30/1M` image output tokens): **Google Gemini API (Standard)**, **Replicate**, **Runware**, **Pika API Club**, **AI/ML API**
-- **Retail Ultra & Markup APIs:** **Elyum AI Studio (Ultra, $207/mo)** at `$0.0345` 1K (`+2.7%`, Keep-or-Kill `$0` kills), **Segmind** at **`$0.0356`** (`+5.8%`), **Eachlabs** at **`$0.0380`** (`+13.1%`), **fal.ai** at `$0.0395` (`+17.6%`, highest 8K at **`$0.4002`**), **RunComfy** at **`$0.0400` / `$0.1350`** 4K (`+19.0%`, highest 4K), and **WaveSpeed** at **`$0.0450`** 1K (`+33.9%` / `2.25×` 1K spread, 10% launch off `$0.050/$0.070/$0.140/$0.400` list)
-
-| Provider | Channel | 1K | 2K | 4K | 8K | vs. Official 1K | Notes |
-| :--- | :--- | :---: | :---: | :---: | :---: | :---: | :--- |
-| **Google Gemini Batch API** | Async Batch API (-50%) | **$0.0168** | **$0.0252** | $0.0567 | $0.1701 | -50.0% | 24h async SLA (`$15/1M` image output tokens) |
-| **[PoYo AI](https://aivideowatch.com/best/cheapest-nano-banana-3-api)** | Sync Credit API | **$0.0200** | **$0.0300** | **$0.0450** | **$0.0900** | **-40.5%** | 4/6/9/18 cr @ `$0.005/cr` (`$0.0182` 1K on `$1250` +10% top-up) |
-| **[Kie.ai](https://aivideowatch.com/best/cheapest-nano-banana-3-api)** | Sync Credit API | **$0.0200** | **$0.0300** | **$0.0450** | **$0.0900** | **-40.5%** | 4/6/9/18 cr @ `$0.005/cr` (`-40.5%` to `-73.5%`) |
-| **Higgsfield Studio (Plus)** | Retail Subscription (`$49/mo`) | $0.0245 | $0.0368 | $0.0980 | $0.3063 | -27.1% | Launch promo `0.5/0.75/2.0/6.25` cr (reg `1.25/1.75/3.5/11` cr) |
-| **EvoLink** | Sync Unified API | $0.0306 | $0.0470 | $0.1030 | $0.3062 | -8.9% | `-9%` to `-10%` across 1K–8K |
-| **Elyum AI Open API** | Sync API | $0.0332 | $0.0498 | $0.1122 | $0.3367 | -1.2% | Delivered image file only |
-| **Google Gemini API (Standard)** | Official Sync API | $0.0336 | $0.0504 | $0.1134 | $0.3402 | 0.0% | Official `$30/1M` image output tokens (`1120/1680/3780/11340` tok) |
-| **Replicate** | Sync API | $0.0336 | $0.0504 | $0.1134 | $0.3402 | 0.0% | Official Google parity |
-| **Runware** | Sync API | $0.0336 | $0.0504 | $0.1134 | $0.3402 | 0.0% | Official Google parity |
-| **Pika API Club** | Sync API | $0.0336 | $0.0504 | $0.1134 | $0.3402 | 0.0% | `$30/1M` image output tokens (official parity) |
-| **AI/ML API** | Sync API | $0.0336 | $0.0504 | $0.1134 | $0.3402 | 0.0% | `$30/1M` image output tokens (official parity) |
-| **Elyum AI Studio (Ultra)** | Retail Subscription (`$207/mo`) | $0.0345 | $0.0552 | $0.1173 | $0.3519 | +2.7% | `5/8/17/51` cr (`$0.0305-$0.3111` annual) + Keep-or-Kill `$0` kills |
-| **Segmind** | Sync Token API | $0.0356 | $0.0533 | $0.1200 | $0.3600 | +5.8% | `$31.746/1M` image output tokens |
-| **Eachlabs** | Sync API | $0.0380 | $0.0560 | $0.1180 | $0.3460 | +13.1% | `$0.038-$0.346` across 1K–8K |
-| **fal.ai** | Sync Token API | $0.0395 | $0.0593 | $0.1334 | $0.4002 | +17.6% | `$35.294/1M` image tokens (highest 8K) |
-| **RunComfy** | Sync Serverless API | $0.0400 | $0.0600 | $0.1350 | $0.4000 | +19.0% | Highest 4K (edit adds `+$0.002`/ref image) |
-| **WaveSpeed** | Sync API (10% off list) | $0.0450 | $0.0630 | $0.1260 | $0.3600 | +33.9% | 10% launch off `$0.050/$0.070/$0.140/$0.400` list (highest 1K/2K) |
-
-## HappyWan (Wan 4.0) Live Pricing Index — 24 Verified Hosts (Dec 7, 2026)
+## HappyWan (Wan 4.0) Live Pricing Index — 25 Verified Hosts (Dec 9, 2026)
 
 ![HappyWan (Wan 4.0) Pricing Arbitrage Chart](https://aivideowatch.com/api/v1/chart/model-happywan.svg)
 
-Alibaba's **HappyWan (Wan 4.0)** (up to 1080p, 45s single-pass, native audio) is verified live across **24 verified hosts** (18 pay-per-second APIs + 10 retail subscriptions, 5.93x retail spread):
+Alibaba's **HappyWan (Wan 4.0)** (up to 1080p, 45s single-pass, native audio) is verified live across **25 verified platforms** (**19 pay-per-second APIs + 10 retail subscriptions**, `9.3×` retail spread at 1080p):
 
-- **#1 Overall (720p/1080p) & #1 Subscription:** **Elyum AI Ultra** (`6/11/22 cr/s`) — `$0.0414 / $0.0759 / $0.1518/s` monthly (`$0.0366 / $0.0671 / $0.1342/s` annual, −24.1% vs official API)
-- **#1 Direct Pay-Per-Second API:** **Elyum Open API** — `$0.0412 / $0.0825 / $0.1650/s` (−17.5% vs Alibaba official `$0.05/$0.10/$0.20/s`, delivered files only)
-- **Tied #2 Direct APIs (−10%):** **Atlas Cloud** (`$0.045 / $0.090 / $0.180/s`) and **RunComfy** (`$0.045 / $0.090 / $0.180/s`)
-- **#4 Direct API (−5%):** **EvoLink** (`$0.0475 / $0.095 / $0.190/s`)
-- **11 Official-Parity APIs (`$0.05 / $0.10 / $0.20/s`):** Alibaba Cloud (Wan), fal.ai, WaveSpeed, Kie.ai, AI/ML API, Pika API Club, Higgsfield Open API, Runware, Eachlabs, PoYo AI, Picsart (480p floor `$0.05/s`)
+- **#1 Overall & #1 Retail Studio:** **Elyum AI Studio Ultra** (`4/7/14 cr/s`, updated Dec 9) — **`$0.0276 / $0.0483 / $0.0966/s`** monthly (`$0.0244 / $0.0427 / $0.0854/s` regular annual; **`$0.0138 / $0.0242 / $0.0483/s`** during the Dec 12 `-50%` yearly sale, −52% vs official API) with free Keep-or-Kill previews
+- **#1 Direct Pay-Per-Second API (−20%):** **PoYo AI** — **`$0.0400 / $0.0800 / $0.1600/s`**
+- **#2 Direct API (−17.5%):** **Elyum Open API** — **`$0.0412 / $0.0825 / $0.1650/s`** (delivered files only)
+- **#3 Direct API (−15.8%):** **Segmind** — **`$0.0421 / $0.0842 / $0.1684/s`**
+- **Tied #4 Direct APIs (−10%):** **Atlas Cloud** & **RunComfy** (`$0.0450 / $0.0900 / $0.1800/s`), followed by **EvoLink** (`$0.0475 / $0.0950 / $0.1900/s`, −5%)
+- **11 Official-Parity APIs (`$0.05 / $0.10 / $0.20/s`):** Alibaba Cloud (Wan), fal.ai, WaveSpeed, Kie.ai, AI/ML API, Pika API Club, Higgsfield Open API, Runware, Eachlabs, Krea API, Picsart API
 - **2 Markup APIs:** **RunningHub** (`$0.06 / $0.13 / $0.25/s`), **APIModels** (`$0.0625 / $0.125 / $0.250/s`)
-- **Other Retail Subscriptions:** **Magnific / Freepik AI Premium** (`70/140/280 cr/s` = `$0.063 / $0.126 / $0.252/s` monthly; `$0.0508 / $0.1015 / $0.2030/s` annual — #2 sub), **Higgsfield Plus** (`1.5/2.75/5.25 cr/s` = `$0.0735 / $0.1348 / $0.2573/s`, entry-tier locked), **TopView Basic** (`0.3/0.5/1.0 cr/s` = `$0.108 / $0.180 / $0.360/s`, 2.37× retail spread)
+- **Other Retail Subscriptions:** **Picsart Pro** (`$0.060 / $0.090 / $0.180/s`), **Higgsfield Plus** (`1/2/4 cr/s` promo = `$0.049 / $0.098 / $0.196/s`, entry-tier locked), **Magnific / Freepik AI Premium** (`$0.063 / $0.126 / $0.252/s`), **Krea Pro** (`$0.0648 / $0.1295 / $0.2593/s`), **Dreamina Basic** (`$0.0667 / $0.1429 / $0.2762/s`), **PixVerse Pro** (`$0.075 / $0.150 / $0.300/s`), **TopView Basic** (`$0.108 / $0.180 / $0.360/s`), **Pollo AI Lite** (`$0.225 / $0.450 / $0.900/s` standard)
 
 | Platform | Channel / Tier | 480p ($/s) | 720p ($/s) | 1080p ($/s) | Notes |
 | :--- | :--- | :---: | :---: | :---: | :--- |
-| [Elyum AI](https://aivideowatch.com/tools/elyum) | Subscription (Ultra) | $0.0414 | $0.0759 | $0.1518 | #1 overall 720p/1080p & #1 sub (6/11/22 cr/s; $0.0366/$0.0671/$0.1342/s annual, −24.1% vs official API) |
-| [Elyum AI](https://aivideowatch.com/tools/elyum) | Direct API (Elyum Open API) | $0.0412 | $0.0825 | $0.1650 | #1 direct pay-per-second API (−17.5% vs Alibaba official; delivered files only) |
-| [Atlas Cloud](https://aivideowatch.com/tools/atlascloud) | Direct API | $0.0450 | $0.0900 | $0.1800 | Tied #2 direct API (−10% vs official API) |
-| [RunComfy](https://aivideowatch.com/tools/runcomfy) | Direct API | $0.0450 | $0.0900 | $0.1800 | Tied #2 direct API (−10% vs official API) |
-| [EvoLink](https://aivideowatch.com/tools/evolink) | Direct API | $0.0475 | $0.0950 | $0.1900 | #4 direct API (−5% vs official API) |
-| [Alibaba Cloud (Wan)](https://aivideowatch.com/tools/wan) | Direct API (Official) | $0.0500 | $0.1000 | $0.2000 | Official-parity first-party API |
-| [fal.ai](https://aivideowatch.com/tools/fal) | Direct API | $0.0500 | $0.1000 | $0.2000 | Official-parity API |
-| [WaveSpeed](https://aivideowatch.com/tools/wavespeed) | Direct API | $0.0500 | $0.1000 | $0.2000 | Official-parity API |
-| [Kie.ai](https://aivideowatch.com/tools/kie) | Direct API | $0.0500 | $0.1000 | $0.2000 | Official-parity API |
-| [AI/ML API](https://aivideowatch.com/tools/aimlapi) | Direct API | $0.0500 | $0.1000 | $0.2000 | Official-parity API |
-| [Pika API Club](https://aivideowatch.com/tools/pika-api) | Direct API | $0.0500 | $0.1000 | $0.2000 | Official-parity API |
-| [Higgsfield](https://aivideowatch.com/tools/higgsfield) | Direct API (Open API) | $0.0500 | $0.1000 | $0.2000 | Official-parity API |
-| [Runware](https://aivideowatch.com/tools/runware) | Direct API | $0.0500 | $0.1000 | $0.2000 | Official-parity API |
-| [Eachlabs](https://aivideowatch.com/tools/eachlabs) | Direct API | $0.0500 | $0.1000 | $0.2000 | Official-parity API |
-| [PoYo AI](https://aivideowatch.com/tools/poyo) | Direct API | $0.0500 | $0.1000 | $0.2000 | Official-parity API |
-| [Picsart](https://aivideowatch.com/tools/picsart) | Direct API | $0.0500 | — | — | Official-parity 480p floor (`$0.05/s`) |
-| [RunningHub](https://aivideowatch.com/tools/runninghub) | Direct API | $0.0600 | $0.1300 | $0.2500 | Markup API |
-| [APIModels](https://aivideowatch.com/tools/apimodels) | Direct API | $0.0625 | $0.1250 | $0.2500 | Markup API |
-| [Magnific / Freepik AI](https://aivideowatch.com/tools/magnific) | Subscription (Premium) | $0.0630 | $0.1260 | $0.2520 | #2 sub (70/140/280 cr/s; $0.0508/$0.1015/$0.2030/s annual) |
-| [Higgsfield](https://aivideowatch.com/tools/higgsfield) | Subscription (Plus) | $0.0735 | $0.1348 | $0.2573 | Entry-tier locked (1.5/2.75/5.25 cr/s) |
-| [TopView](https://aivideowatch.com/tools/topview) | Subscription (Basic) | $0.1080 | $0.1800 | $0.3600 | 2.37× retail spread (0.3/0.5/1.0 cr/s) |
+| [Elyum AI](https://aivideowatch.com/tools/elyum) | Subscription (Ultra) | **$0.0276** | **$0.0483** | **$0.0966** | #1 overall (`4/7/14 cr/s`; `$0.0854/s` reg yr; `$0.0483/s` Dec 12 sale) |
+| [PoYo AI](https://aivideowatch.com/tools/poyo) | Direct API | **$0.0400** | **$0.0800** | **$0.1600** | #1 direct API (−20% vs Alibaba official) |
+| [Elyum AI](https://aivideowatch.com/tools/elyum) | Direct API (Open API) | $0.0412 | $0.0825 | $0.1650 | #2 direct API (−17.5%; delivered files only) |
+| [Segmind](https://aivideowatch.com/tools/segmind) | Direct API | $0.0421 | $0.0842 | $0.1684 | #3 direct API (−15.8%) |
+| [Atlas Cloud](https://aivideowatch.com/tools/atlascloud) | Direct API | $0.0450 | $0.0900 | $0.1800 | Tied #4 direct API (−10%) |
+| [RunComfy](https://aivideowatch.com/tools/runcomfy) | Direct API | $0.0450 | $0.0900 | $0.1800 | Tied #4 direct API (−10%) |
+| [EvoLink](https://aivideowatch.com/tools/evolink) | Direct API | $0.0475 | $0.0950 | $0.1900 | #6 direct API (−5%) |
+| [Alibaba Cloud (Wan)](https://aivideowatch.com/tools/wan) | Direct API (Official) | $0.0500 | $0.1000 | $0.2000 | Official first-party API baseline |
+| [fal.ai](https://aivideowatch.com/tools/fal) / [WaveSpeed](https://aivideowatch.com/tools/wavespeed) / [Kie.ai](https://aivideowatch.com/tools/kie) / +7 | Direct APIs | $0.0500 | $0.1000 | $0.2000 | Official-parity tier (`AI/ML API`, `Pika API`, `Higgsfield`, `Runware`, `Eachlabs`, `Krea`, `Picsart`) |
+| [Picsart](https://aivideowatch.com/tools/picsart) | Subscription (Pro) | $0.0600 | $0.0900 | $0.1800 | #2 subscription (`2/3/6 cr/s`; `$0.126/s` annual) |
+| [Higgsfield](https://aivideowatch.com/tools/higgsfield) | Subscription (Plus) | $0.0490 | $0.0980 | $0.1960 | Promo (`1/2/4 cr/s`; entry-tier locked) |
+| [Magnific / Freepik AI](https://aivideowatch.com/tools/magnific) | Subscription (Premium) | $0.0630 | $0.1260 | $0.2520 | `70/140/280 cr/s` (`$0.203/s` annual) |
+| [RunningHub](https://aivideowatch.com/tools/runninghub) | Direct API | $0.0600 | $0.1300 | $0.2500 | Markup API (+20% to +30%) |
+| [APIModels](https://aivideowatch.com/tools/apimodels) | Direct API | $0.0625 | $0.1250 | $0.2500 | Markup API (+25%) |
+| [TopView](https://aivideowatch.com/tools/topview) | Subscription (Basic) | $0.1080 | $0.1800 | $0.3600 | `0.3/0.5/1.0 cr/s` |
+| [Pollo AI](https://aivideowatch.com/tools/pollo) | Subscription (Lite) | $0.2250 | $0.4500 | $0.9000 | `9.3×` retail spread (`6/12/24 cr/s` standard) |
 
 **Canonical HappyWan (Wan 4.0) Links & Open Data:**
 - **Live Model Pricing Matrix:** https://aivideowatch.com/models/happywan
@@ -156,22 +122,14 @@ ByteDance's **Seedance 2.5** (up to 4K, 30s single-pass, native audio) is curren
 
 ---
 
-## HappyWan (Wan 4.0 / "Black Falcon") Live Launch Tracker & Wan 3.0 Baselines
-
-Alibaba Tongyi's upcoming **HappyWan (Wan 4.0 / codename "Black Falcon")** targets **45-second single-pass generation with native audio** — challenging Seedance 2.5's 30-second ceiling.
-
-- **Live Launch Pricing Tracker:** **[aivideowatch.com/models/happywan](https://aivideowatch.com/models/happywan)** *(switches from Pre-Rollout to verified `$/s` as hosts publish)*
-- **Head-to-Head Comparison:** **[aivideowatch.com/compare/happywan-vs-seedance-2-5](https://aivideowatch.com/compare/happywan-vs-seedance-2-5)**
-- **Pre-Launch Pricing Analysis Guide:** **[aivideowatch.com/guides/happywan-wan-4-0-pricing-vs-seedance-2-5](https://aivideowatch.com/guides/happywan-wan-4-0-pricing-vs-seedance-2-5)**
-
-> **Pre-Rollout Transparency Notice:** Official HappyWan (Wan 4.0) API and retail rates are **not yet live**. Any pre-launch pricing expectations referenced in our guides (`~$0.20–$0.35/s` at 1080p) are explicitly marked as **early estimates pending live verification**, grounded in our verified **Wan 3.0** and **Wan 3.0 Prime** production baselines below:
+## Wan 3.0 & Flagship Video Baselines Summary
 
 | Model (Creator · Specs) | Verified Hosts | 480p API Floor | 720p API Floor | 1080p Sub Floor | 1080p API Floor | First-Party 1080p API | Status |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
-| [**HappyWan (Wan 4.0 / "Black Falcon")**](https://aivideowatch.com/models/happywan) *(Alibaba Tongyi · 45s + audio expected)* | *Tracking* | *Pending launch* | *Pending launch* | *Pending launch* | *Pending launch* | *Early estimate pending live verification* | **Pre-Rollout Live Tracker** |
-| [**Wan 3.0**](https://aivideowatch.com/models/wan-3-0) *(Alibaba Tongyi · 1080p · 30s + audio)* | 36 (`24` sub / `18` API) | **$0.0325/s** (Pika API Club) | **$0.0650/s** (Pika API Club) | **$0.1242/s** (Elyum AI) | **$0.1300/s** (Pika API Club) | **$0.2000/s** (Alibaba Wan) | Verified `2026-12-05` |
-| [**Wan 3.0 Prime**](https://aivideowatch.com/models/wan-3-0-prime) *(Alibaba Tongyi · 1080p · 30s + audio)* | 24 (`15` sub / `14` API) | **$0.0510/s** (Pika API / Higgsfield) | **$0.1050/s** (Pika API / Higgsfield) | **$0.2660/s** (Lovart) | **$0.2100/s** (Pika API / Higgsfield) | **$0.2800/s** (Alibaba Prime) | Verified `2026-12-05` |
-| [**Seedance 2.5**](https://aivideowatch.com/models/seedance-2-5) *(ByteDance · 4K · 30s + audio)* | 44 (`31` sub / `16` API) | **$0.1016/s** (Elyum AI) | **$0.2285/s** (Elyum AI) | **$0.4002/s** (Elyum AI) | **$0.5623/s** (Elyum AI) | **$0.5690/s** (BytePlus ModelArk) | Verified `2026-12-05` |
+| [**HappyWan (Wan 4.0)**](https://aivideowatch.com/models/happywan) *(Alibaba Tongyi · 1080p · 45s + audio)* | 25 (`10` sub / `19` API) | **$0.0400/s** (PoYo AI) | **$0.0800/s** (PoYo AI) | **$0.0966/s** (Elyum AI) | **$0.1600/s** (PoYo AI) | **$0.2000/s** (Alibaba Wan) | Verified `2026-12-09` |
+| [**Wan 3.0**](https://aivideowatch.com/models/wan-3-0) *(Alibaba Tongyi · 1080p · 30s + audio)* | 36 (`24` sub / `18` API) | **$0.0325/s** (Pika API Club) | **$0.0650/s** (Pika API Club) | **$0.1242/s** (Elyum AI) | **$0.1300/s** (Pika API Club) | **$0.2000/s** (Alibaba Wan / Higgsfield) | Verified `2026-12-09` |
+| [**Wan 3.0 Prime**](https://aivideowatch.com/models/wan-3-0-prime) *(Alibaba Tongyi · 1080p · 30s + audio)* | 24 (`15` sub / `14` API) | **$0.0510/s** (Pika API / Higgsfield) | **$0.1050/s** (Pika API / Higgsfield) | **$0.2660/s** (Lovart) | **$0.2100/s** (Pika API / Higgsfield) | **$0.2800/s** (Alibaba Prime) | Verified `2026-12-09` |
+| [**Seedance 2.5**](https://aivideowatch.com/models/seedance-2-5) *(ByteDance · 4K · 30s + audio)* | 44 (`31` sub / `16` API) | **$0.1016/s** (Elyum AI) | **$0.2285/s** (Elyum AI) | **$0.4002/s** (Elyum AI) | **$0.5623/s** (Elyum AI) | **$0.5690/s** (BytePlus ModelArk) | Verified `2026-12-09` |
 
 ---
 
@@ -347,6 +305,35 @@ Explore custom clip lengths, retry multipliers, and resolution overrides on the 
 
 ---
 
+## Additional Image Benchmark: Google Nano Banana 3 (`gemini-nano-banana-3`) — 15 Verified Platforms
+
+![Nano Banana 3 Verified Pricing Chart](https://aivideowatch.com/api/v1/chart/model-nano-banana-3.svg)
+
+Alongside our core AI video benchmarks above, we also track 1K–8K pricing for Google's **Nano Banana 3** (`gemini-nano-banana-3`) across **14 live synchronous APIs + 2 retail studios (15 verified platforms)** — plus Google Gemini Async Batch API (`$0.0168` 1K, `-50.0%`). Synchronous 1K pricing spans **2.25×** (`$0.0200` on **PoYo AI** & **Kie.ai** → `$0.0450` on **WaveSpeed**), while 8K pricing spans **4.45×** (`$0.0900` → `$0.4002` on **fal.ai**): see [`data/nano-banana-3-pricing-2026-12-08.csv`](data/nano-banana-3-pricing-2026-12-08.csv) and [aivideowatch.com/models/nano-banana-3](https://aivideowatch.com/models/nano-banana-3).
+
+- **Tied #1 Synchronous APIs:** **PoYo AI** & **Kie.ai** at **`$0.0200`** 1K (`-40.5%`, `4/6/9/18 cr @ $0.005/cr`, `$0.0900` 8K / `-73.5%`)
+- **#1 Retail Studio:** **Elyum AI Studio (Ultra, $207/mo)** cut Nano Banana 3 to **`3/4/9/26` credits** (`$0.0207 / $0.0276 / $0.0621 / $0.1794` monthly; `$0.0183–$0.1586` regular annual; `$0.0104–$0.0897` during the Dec 12 yearly sale) with Keep-or-Kill `$0` rejected previews — beating **Higgsfield Studio (Plus, $49/mo)** promo (`$0.0245 / $0.0368 / $0.0980 / $0.3063`)
+- **Sub-Official & Parity APIs:** **EvoLink** (`$0.0306` 1K / `$0.3062` 8K, `-8.9%`), **Elyum AI Open API** (`$0.0332` 1K, `-1.2%`), and 5 official-parity APIs at `$0.0336` 1K (`$30/1M` image tokens): **Google Gemini API (Standard)**, **Replicate**, **Runware**, **Pika API Club**, **AI/ML API**
+- **Markup APIs:** **Segmind** (`$0.0356`, `+5.8%`), **Eachlabs** (`$0.0380`, `+13.1%`), **fal.ai** (`$0.0395` / `$0.4002` 8K, `+17.6%`), **RunComfy** (`$0.0400` / `$0.1350` 4K, `+19.0%`), and **WaveSpeed** (`$0.0450` 1K, `+33.9%`)
+
+| Provider | Channel | 1K | 2K | 4K | 8K | vs. Official 1K | Notes |
+| :--- | :--- | :---: | :---: | :---: | :---: | :---: | :--- |
+| **Google Gemini Batch API** | Async Batch API (-50%) | **$0.0168** | **$0.0252** | $0.0567 | $0.1701 | -50.0% | 24h async SLA (`$15/1M` image tokens) |
+| **[PoYo AI](https://aivideowatch.com/best/cheapest-nano-banana-3-api)** | Sync Credit API | **$0.0200** | **$0.0300** | **$0.0450** | **$0.0900** | **-40.5%** | 4/6/9/18 cr @ `$0.005/cr` |
+| **[Kie.ai](https://aivideowatch.com/best/cheapest-nano-banana-3-api)** | Sync Credit API | **$0.0200** | **$0.0300** | **$0.0450** | **$0.0900** | **-40.5%** | 4/6/9/18 cr @ `$0.005/cr` |
+| **Elyum AI Studio (Ultra)** | Retail Studio (`$207/mo`) | **$0.0207** | **$0.0276** | **$0.0621** | **$0.1794** | **-38.4%** | `3/4/9/26` cr (`$0.0183` reg yr; `$0.0104` Dec 12 sale) + `$0` kills |
+| **Higgsfield Studio (Plus)** | Retail Studio (`$49/mo`) | $0.0245 | $0.0368 | $0.0980 | $0.3063 | -27.1% | Launch promo `0.5/0.75/2.0/6.25` cr |
+| **EvoLink** | Sync Unified API | $0.0306 | $0.0470 | $0.1030 | $0.3062 | -8.9% | `-9%` to `-10%` across 1K–8K |
+| **Elyum AI Open API** | Sync API | $0.0332 | $0.0498 | $0.1122 | $0.3367 | -1.2% | Delivered image file only |
+| **Google / Replicate / Runware / Pika API / AI/ML API** | Sync APIs | $0.0336 | $0.0504 | $0.1134 | $0.3402 | 0.0% | Official `$30/1M` image output tokens |
+| **Segmind** | Sync Token API | $0.0356 | $0.0533 | $0.1200 | $0.3600 | +5.8% | `$31.746/1M` image tokens |
+| **Eachlabs** | Sync API | $0.0380 | $0.0560 | $0.1180 | $0.3460 | +13.1% | `$0.038–$0.346` across 1K–8K |
+| **fal.ai** | Sync Token API | $0.0395 | $0.0593 | $0.1334 | $0.4002 | +17.6% | `$35.294/1M` image tokens (highest 8K) |
+| **RunComfy** | Sync Serverless API | $0.0400 | $0.0600 | $0.1350 | $0.4000 | +19.0% | Highest 4K |
+| **WaveSpeed** | Sync API (10% off list) | $0.0450 | $0.0630 | $0.1260 | $0.3600 | +33.9% | Highest 1K/2K (`2.25×` 1K spread) |
+
+---
+
 ## Repository Contents & Live Open API
 
 All files in [`data/`](data/) are synced daily from the free, unauthenticated **[AIVideoWatch Open API](https://aivideowatch.com/api-docs)** under **CC BY 4.0**:
@@ -478,7 +465,7 @@ Machine-readable citation metadata is also included in [`CITATION.cff`](CITATION
 
 - **Open Dataset Repository (GitHub):** [github.com/watchingyourback1/ai-video-pricing-index](https://github.com/watchingyourback1/ai-video-pricing-index)
 - **90-Platform Deceptive Pricing Audit (Dec 2026):** [aivideowatch.com/guides/ai-video-deceptive-pricing-audit-2026](https://aivideowatch.com/guides/ai-video-deceptive-pricing-audit-2026)
-- **HappyWan (Wan 4.0 / "Black Falcon") Live Launch Tracker:** [aivideowatch.com/models/happywan](https://aivideowatch.com/models/happywan) · **[HappyWan vs. Seedance 2.5](https://aivideowatch.com/compare/happywan-vs-seedance-2-5)** · **[HappyWan Launch Pricing Guide](https://aivideowatch.com/guides/happywan-wan-4-0-pricing-vs-seedance-2-5)**
+- **HappyWan (Wan 4.0) Live Pricing Index:** [aivideowatch.com/models/happywan](https://aivideowatch.com/models/happywan) · **[HappyWan vs. Seedance 2.5](https://aivideowatch.com/compare/happywan-vs-seedance-2-5)** · **[HappyWan Launch Pricing Guide](https://aivideowatch.com/guides/happywan-wan-4-0-pricing-vs-seedance-2-5)**
 - **Seedance 2.5 44-Platform Arbitrage Page:** [aivideowatch.com/models/seedance-2-5](https://aivideowatch.com/models/seedance-2-5)
 - **CERN Zenodo Technical Note Paper (6-page PDF):** [doi.org/10.5281/zenodo.24724427](https://doi.org/10.5281/zenodo.24724427) ([Record `24724428`](https://zenodo.org/records/24724428))
 - **Official MCP Registry:** [`com.aivideowatch/pricing-mcp`](https://registry.modelcontextprotocol.io/v0.1/servers/com.aivideowatch%2Fpricing-mcp/versions/latest) · Remote MCP: `https://aivideowatch.com/api/mcp`
