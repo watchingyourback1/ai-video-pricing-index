@@ -5,14 +5,16 @@
     "license": "CC BY 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
     "attribution": "https://aivideowatch.com",
-    "lastVerifiedAt": "2026-12-08",
-    "modelCount": 32,
-    "generatedAt": "2026-12-08T07:02:06.482Z"
+    "lastVerifiedAt": "2026-12-09",
+    "modelCount": 33,
+    "generatedAt": "2026-12-09T07:33:13.391Z"
   },
   "models": [
     {
       "slug": "seedance-2-5",
       "name": "Seedance 2.5",
+      "mediaType": "video",
+      "billingUnit": "per_second",
       "modelNorm": "Seedance 2.5",
       "creatorCompany": "ByteDance",
       "family": "Seedance",
@@ -2192,6 +2194,8 @@
     {
       "slug": "wan-3-0",
       "name": "Wan 3.0",
+      "mediaType": "video",
+      "billingUnit": "per_second",
       "modelNorm": "Wan 3.0",
       "creatorCompany": "Alibaba (Tongyi)",
       "family": "Wan",
@@ -3842,6 +3846,8 @@
     {
       "slug": "kling-4-0",
       "name": "Kling 4.0",
+      "mediaType": "video",
+      "billingUnit": "per_second",
       "modelNorm": "Kling 4.0",
       "creatorCompany": "Kuaishou",
       "family": "Kling",
@@ -5252,6 +5258,8 @@
     {
       "slug": "gemini-omni-1-1",
       "name": "Gemini Omni 1.1",
+      "mediaType": "video",
+      "billingUnit": "per_second",
       "modelNorm": "Gemini Omni 1.1",
       "creatorCompany": "Google DeepMind",
       "family": "Gemini Omni",
@@ -6559,6 +6567,8 @@
     {
       "slug": "happywan",
       "name": "HappyWan (Wan 4.0)",
+      "mediaType": "video",
+      "billingUnit": "per_second",
       "modelNorm": "HappyWan (Wan 4.0)",
       "creatorCompany": "Alibaba",
       "family": "Wan",
@@ -7693,6 +7703,8 @@
     {
       "slug": "magi-2",
       "name": "Magi-2",
+      "mediaType": "video",
+      "billingUnit": "per_second",
       "modelNorm": "Magi-2",
       "creatorCompany": "Sand AI",
       "family": "Magi",
@@ -7887,8 +7899,487 @@
       ]
     },
     {
+      "slug": "nano-banana-3",
+      "name": "Nano Banana 3",
+      "mediaType": "image",
+      "billingUnit": "per_image",
+      "modelNorm": "Nano Banana 3 (gemini-nano-banana-3)",
+      "creatorCompany": "Google DeepMind",
+      "family": "Nano Banana",
+      "isKeyModel": true,
+      "status": "active",
+      "maxResolution": "8k",
+      "resolutions": [
+        "1k",
+        "2k",
+        "4k",
+        "8k"
+      ],
+      "maxDurationSec": null,
+      "nativeAudio": false,
+      "releaseYear": 2026,
+      "canonicalUrl": "https://aivideowatch.com/models/nano-banana-3",
+      "platformCount": 8,
+      "retailPlatformCount": 1,
+      "apiPlatformCount": 8,
+      "cheapestRetailPpsUsd": 0.0345,
+      "cheapestRetailPerMinUsd": 2.07,
+      "cheapestRetailToolSlug": "elyum",
+      "cheapestRetailToolName": "Elyum AI",
+      "medianRetailPpsUsd": 0.0862,
+      "maxRetailPpsUsd": 0.3519,
+      "cheapestApiPpsUsd": 0.02,
+      "cheapestApiPerMinUsd": 1.2,
+      "cheapestApiToolSlug": "kie",
+      "cheapestApiToolName": "Kie.ai",
+      "arbitrageSpreadMultiple": 1.98,
+      "spreadPct": 98,
+      "retailOffers": [
+        {
+          "toolSlug": "elyum",
+          "toolName": "Elyum AI",
+          "resolution": "1k",
+          "audio": "off",
+          "headlineTier": "Ultra (30,000 credits)",
+          "creditsPerSecond": 5,
+          "monthlyPriceUsd": 207,
+          "monthlyCredits": 30000,
+          "pricePerSecondUsd": 0.0345,
+          "pricePer10sUsd": 3.45,
+          "pricePerMinUsd": 34.5,
+          "markupVsCheapestPct": 0,
+          "isEntryTierLocked": false,
+          "lastVerifiedAt": "2026-12-08"
+        },
+        {
+          "toolSlug": "elyum",
+          "toolName": "Elyum AI",
+          "resolution": "2k",
+          "audio": "off",
+          "headlineTier": "Ultra (30,000 credits)",
+          "creditsPerSecond": 8,
+          "monthlyPriceUsd": 207,
+          "monthlyCredits": 30000,
+          "pricePerSecondUsd": 0.0552,
+          "pricePer10sUsd": 5.52,
+          "pricePerMinUsd": 55.2,
+          "markupVsCheapestPct": 60,
+          "isEntryTierLocked": false,
+          "lastVerifiedAt": "2026-12-08"
+        },
+        {
+          "toolSlug": "elyum",
+          "toolName": "Elyum AI",
+          "resolution": "4k",
+          "audio": "off",
+          "headlineTier": "Ultra (30,000 credits)",
+          "creditsPerSecond": 17,
+          "monthlyPriceUsd": 207,
+          "monthlyCredits": 30000,
+          "pricePerSecondUsd": 0.1173,
+          "pricePer10sUsd": 11.73,
+          "pricePerMinUsd": 117.3,
+          "markupVsCheapestPct": 240,
+          "isEntryTierLocked": false,
+          "lastVerifiedAt": "2026-12-08"
+        },
+        {
+          "toolSlug": "elyum",
+          "toolName": "Elyum AI",
+          "resolution": "8k",
+          "audio": "off",
+          "headlineTier": "Ultra (30,000 credits)",
+          "creditsPerSecond": 51,
+          "monthlyPriceUsd": 207,
+          "monthlyCredits": 30000,
+          "pricePerSecondUsd": 0.3519,
+          "pricePer10sUsd": 35.19,
+          "pricePerMinUsd": 351.9,
+          "markupVsCheapestPct": 920,
+          "isEntryTierLocked": false,
+          "lastVerifiedAt": "2026-12-08"
+        }
+      ],
+      "apiOffers": [
+        {
+          "toolSlug": "kie",
+          "toolName": "Kie.ai",
+          "resolution": "1k",
+          "audio": "off",
+          "costPerSecondUsd": 0.02,
+          "costPer10sUsd": 2,
+          "costPerMinUsd": 20,
+          "billingUnit": "per image (4 cr @ $0.005/cr, -40.5%)",
+          "markupVsCheapestPct": 0,
+          "lastVerifiedAt": "2026-12-08"
+        },
+        {
+          "toolSlug": "kie",
+          "toolName": "Kie.ai",
+          "resolution": "2k",
+          "audio": "off",
+          "costPerSecondUsd": 0.03,
+          "costPer10sUsd": 3,
+          "costPerMinUsd": 30,
+          "billingUnit": "per image (6 cr @ $0.005/cr, -40.5%)",
+          "markupVsCheapestPct": 50,
+          "lastVerifiedAt": "2026-12-08"
+        },
+        {
+          "toolSlug": "evolink",
+          "toolName": "EvoLink",
+          "resolution": "1k",
+          "audio": "off",
+          "costPerSecondUsd": 0.0306,
+          "costPer10sUsd": 3.06,
+          "costPerMinUsd": 30.6,
+          "billingUnit": "per image (2.08 cr, -10% vs official)",
+          "markupVsCheapestPct": 53,
+          "lastVerifiedAt": "2026-12-08"
+        },
+        {
+          "toolSlug": "elyum",
+          "toolName": "Elyum AI",
+          "resolution": "1k",
+          "audio": "off",
+          "costPerSecondUsd": 0.0332,
+          "costPer10sUsd": 3.32,
+          "costPerMinUsd": 33.2,
+          "billingUnit": "Elyum Open API per image (delivered file only)",
+          "markupVsCheapestPct": 66,
+          "lastVerifiedAt": "2026-12-08"
+        },
+        {
+          "toolSlug": "google-gemini-api",
+          "toolName": "Google Gemini API",
+          "resolution": "1k",
+          "audio": "off",
+          "costPerSecondUsd": 0.0336,
+          "costPer10sUsd": 3.36,
+          "costPerMinUsd": 33.6,
+          "billingUnit": "Official $30/1M tokens (1,120 tok; Batch $0.0168)",
+          "markupVsCheapestPct": 68,
+          "lastVerifiedAt": "2026-12-08"
+        },
+        {
+          "toolSlug": "replicate",
+          "toolName": "Replicate",
+          "resolution": "1k",
+          "audio": "off",
+          "costPerSecondUsd": 0.0336,
+          "costPer10sUsd": 3.36,
+          "costPerMinUsd": 33.6,
+          "billingUnit": "per output image (official parity)",
+          "markupVsCheapestPct": 68,
+          "lastVerifiedAt": "2026-12-08"
+        },
+        {
+          "toolSlug": "runware",
+          "toolName": "Runware",
+          "resolution": "1k",
+          "audio": "off",
+          "costPerSecondUsd": 0.0336,
+          "costPer10sUsd": 3.36,
+          "costPerMinUsd": 33.6,
+          "billingUnit": "per output image (google:gemini-nano-banana@3)",
+          "markupVsCheapestPct": 68,
+          "lastVerifiedAt": "2026-12-08"
+        },
+        {
+          "toolSlug": "pika-api",
+          "toolName": "Pika API Club",
+          "resolution": "1k",
+          "audio": "off",
+          "costPerSecondUsd": 0.0336,
+          "costPer10sUsd": 3.36,
+          "costPerMinUsd": 33.6,
+          "billingUnit": "per image ($30/1M image tokens, 1,120 tok)",
+          "markupVsCheapestPct": 68,
+          "lastVerifiedAt": "2026-12-08"
+        },
+        {
+          "toolSlug": "fal",
+          "toolName": "fal.ai",
+          "resolution": "1k",
+          "audio": "off",
+          "costPerSecondUsd": 0.0395,
+          "costPer10sUsd": 3.95,
+          "costPerMinUsd": 39.5,
+          "billingUnit": "per image ($35.294/1M tokens, +17.6% markup)",
+          "markupVsCheapestPct": 98,
+          "lastVerifiedAt": "2026-12-08"
+        },
+        {
+          "toolSlug": "kie",
+          "toolName": "Kie.ai",
+          "resolution": "4k",
+          "audio": "off",
+          "costPerSecondUsd": 0.045,
+          "costPer10sUsd": 4.5,
+          "costPerMinUsd": 45,
+          "billingUnit": "per image (9 cr @ $0.005/cr, -60.3%)",
+          "markupVsCheapestPct": 125,
+          "lastVerifiedAt": "2026-12-08"
+        },
+        {
+          "toolSlug": "evolink",
+          "toolName": "EvoLink",
+          "resolution": "2k",
+          "audio": "off",
+          "costPerSecondUsd": 0.047,
+          "costPer10sUsd": 4.7,
+          "costPerMinUsd": 47,
+          "billingUnit": "per image (3.19 cr, -10% vs official)",
+          "markupVsCheapestPct": 135,
+          "lastVerifiedAt": "2026-12-08"
+        },
+        {
+          "toolSlug": "elyum",
+          "toolName": "Elyum AI",
+          "resolution": "2k",
+          "audio": "off",
+          "costPerSecondUsd": 0.0498,
+          "costPer10sUsd": 4.98,
+          "costPerMinUsd": 49.8,
+          "billingUnit": "Elyum Open API per image (delivered file only)",
+          "markupVsCheapestPct": 149,
+          "lastVerifiedAt": "2026-12-08"
+        },
+        {
+          "toolSlug": "google-gemini-api",
+          "toolName": "Google Gemini API",
+          "resolution": "2k",
+          "audio": "off",
+          "costPerSecondUsd": 0.0504,
+          "costPer10sUsd": 5.04,
+          "costPerMinUsd": 50.4,
+          "billingUnit": "Official $30/1M tokens (1,680 tok; Batch $0.0252)",
+          "markupVsCheapestPct": 152,
+          "lastVerifiedAt": "2026-12-08"
+        },
+        {
+          "toolSlug": "replicate",
+          "toolName": "Replicate",
+          "resolution": "2k",
+          "audio": "off",
+          "costPerSecondUsd": 0.0504,
+          "costPer10sUsd": 5.04,
+          "costPerMinUsd": 50.4,
+          "billingUnit": "per output image (official parity)",
+          "markupVsCheapestPct": 152,
+          "lastVerifiedAt": "2026-12-08"
+        },
+        {
+          "toolSlug": "runware",
+          "toolName": "Runware",
+          "resolution": "2k",
+          "audio": "off",
+          "costPerSecondUsd": 0.0504,
+          "costPer10sUsd": 5.04,
+          "costPerMinUsd": 50.4,
+          "billingUnit": "per output image (google:gemini-nano-banana@3)",
+          "markupVsCheapestPct": 152,
+          "lastVerifiedAt": "2026-12-08"
+        },
+        {
+          "toolSlug": "pika-api",
+          "toolName": "Pika API Club",
+          "resolution": "2k",
+          "audio": "off",
+          "costPerSecondUsd": 0.0504,
+          "costPer10sUsd": 5.04,
+          "costPerMinUsd": 50.4,
+          "billingUnit": "per image ($30/1M image tokens, 1,680 tok)",
+          "markupVsCheapestPct": 152,
+          "lastVerifiedAt": "2026-12-08"
+        },
+        {
+          "toolSlug": "fal",
+          "toolName": "fal.ai",
+          "resolution": "2k",
+          "audio": "off",
+          "costPerSecondUsd": 0.0593,
+          "costPer10sUsd": 5.93,
+          "costPerMinUsd": 59.3,
+          "billingUnit": "per image ($35.294/1M tokens, +17.6% markup)",
+          "markupVsCheapestPct": 197,
+          "lastVerifiedAt": "2026-12-08"
+        },
+        {
+          "toolSlug": "kie",
+          "toolName": "Kie.ai",
+          "resolution": "8k",
+          "audio": "off",
+          "costPerSecondUsd": 0.09,
+          "costPer10sUsd": 9,
+          "costPerMinUsd": 90,
+          "billingUnit": "per image (18 cr @ $0.005/cr, -73.5%)",
+          "markupVsCheapestPct": 350,
+          "lastVerifiedAt": "2026-12-08"
+        },
+        {
+          "toolSlug": "evolink",
+          "toolName": "EvoLink",
+          "resolution": "4k",
+          "audio": "off",
+          "costPerSecondUsd": 0.103,
+          "costPer10sUsd": 10.3,
+          "costPerMinUsd": 103,
+          "billingUnit": "per image (6.94 cr, -10% vs official)",
+          "markupVsCheapestPct": 415,
+          "lastVerifiedAt": "2026-12-08"
+        },
+        {
+          "toolSlug": "elyum",
+          "toolName": "Elyum AI",
+          "resolution": "4k",
+          "audio": "off",
+          "costPerSecondUsd": 0.1122,
+          "costPer10sUsd": 11.22,
+          "costPerMinUsd": 112.2,
+          "billingUnit": "Elyum Open API per image (delivered file only)",
+          "markupVsCheapestPct": 461,
+          "lastVerifiedAt": "2026-12-08"
+        },
+        {
+          "toolSlug": "google-gemini-api",
+          "toolName": "Google Gemini API",
+          "resolution": "4k",
+          "audio": "off",
+          "costPerSecondUsd": 0.1134,
+          "costPer10sUsd": 11.34,
+          "costPerMinUsd": 113.4,
+          "billingUnit": "Official $30/1M tokens (3,780 tok; Batch $0.0567)",
+          "markupVsCheapestPct": 467,
+          "lastVerifiedAt": "2026-12-08"
+        },
+        {
+          "toolSlug": "replicate",
+          "toolName": "Replicate",
+          "resolution": "4k",
+          "audio": "off",
+          "costPerSecondUsd": 0.1134,
+          "costPer10sUsd": 11.34,
+          "costPerMinUsd": 113.4,
+          "billingUnit": "per output image (official parity)",
+          "markupVsCheapestPct": 467,
+          "lastVerifiedAt": "2026-12-08"
+        },
+        {
+          "toolSlug": "runware",
+          "toolName": "Runware",
+          "resolution": "4k",
+          "audio": "off",
+          "costPerSecondUsd": 0.1134,
+          "costPer10sUsd": 11.34,
+          "costPerMinUsd": 113.4,
+          "billingUnit": "per output image (google:gemini-nano-banana@3)",
+          "markupVsCheapestPct": 467,
+          "lastVerifiedAt": "2026-12-08"
+        },
+        {
+          "toolSlug": "pika-api",
+          "toolName": "Pika API Club",
+          "resolution": "4k",
+          "audio": "off",
+          "costPerSecondUsd": 0.1134,
+          "costPer10sUsd": 11.34,
+          "costPerMinUsd": 113.4,
+          "billingUnit": "per image ($30/1M image tokens, 3,780 tok)",
+          "markupVsCheapestPct": 467,
+          "lastVerifiedAt": "2026-12-08"
+        },
+        {
+          "toolSlug": "fal",
+          "toolName": "fal.ai",
+          "resolution": "4k",
+          "audio": "off",
+          "costPerSecondUsd": 0.1334,
+          "costPer10sUsd": 13.34,
+          "costPerMinUsd": 133.4,
+          "billingUnit": "per image ($35.294/1M tokens, +17.6% markup)",
+          "markupVsCheapestPct": 567,
+          "lastVerifiedAt": "2026-12-08"
+        },
+        {
+          "toolSlug": "elyum",
+          "toolName": "Elyum AI",
+          "resolution": "8k",
+          "audio": "off",
+          "costPerSecondUsd": 0.3367,
+          "costPer10sUsd": 33.67,
+          "costPerMinUsd": 336.7,
+          "billingUnit": "Elyum Open API per image (delivered file only)",
+          "markupVsCheapestPct": 1584,
+          "lastVerifiedAt": "2026-12-08"
+        },
+        {
+          "toolSlug": "google-gemini-api",
+          "toolName": "Google Gemini API",
+          "resolution": "8k",
+          "audio": "off",
+          "costPerSecondUsd": 0.3402,
+          "costPer10sUsd": 34.02,
+          "costPerMinUsd": 340.2,
+          "billingUnit": "Official $30/1M tokens (11,340 tok; Batch $0.1701)",
+          "markupVsCheapestPct": 1601,
+          "lastVerifiedAt": "2026-12-08"
+        },
+        {
+          "toolSlug": "replicate",
+          "toolName": "Replicate",
+          "resolution": "8k",
+          "audio": "off",
+          "costPerSecondUsd": 0.3402,
+          "costPer10sUsd": 34.02,
+          "costPerMinUsd": 340.2,
+          "billingUnit": "per output image (official parity)",
+          "markupVsCheapestPct": 1601,
+          "lastVerifiedAt": "2026-12-08"
+        },
+        {
+          "toolSlug": "runware",
+          "toolName": "Runware",
+          "resolution": "8k",
+          "audio": "off",
+          "costPerSecondUsd": 0.3402,
+          "costPer10sUsd": 34.02,
+          "costPerMinUsd": 340.2,
+          "billingUnit": "per output image (google:gemini-nano-banana@3)",
+          "markupVsCheapestPct": 1601,
+          "lastVerifiedAt": "2026-12-08"
+        },
+        {
+          "toolSlug": "pika-api",
+          "toolName": "Pika API Club",
+          "resolution": "8k",
+          "audio": "off",
+          "costPerSecondUsd": 0.3402,
+          "costPer10sUsd": 34.02,
+          "costPerMinUsd": 340.2,
+          "billingUnit": "per image ($30/1M image tokens, 11,340 tok)",
+          "markupVsCheapestPct": 1601,
+          "lastVerifiedAt": "2026-12-08"
+        },
+        {
+          "toolSlug": "fal",
+          "toolName": "fal.ai",
+          "resolution": "8k",
+          "audio": "off",
+          "costPerSecondUsd": 0.4002,
+          "costPer10sUsd": 40.02,
+          "costPerMinUsd": 400.2,
+          "billingUnit": "per image ($35.294/1M tokens, +17.6% markup)",
+          "markupVsCheapestPct": 1901,
+          "lastVerifiedAt": "2026-12-08"
+        }
+      ]
+    },
+    {
       "slug": "veo-3-1",
       "name": "Google Veo 3.1",
+      "mediaType": "video",
+      "billingUnit": "per_second",
       "modelNorm": "Veo 3.1",
       "creatorCompany": "Google DeepMind",
       "family": "Veo",
@@ -9191,6 +9682,8 @@
     {
       "slug": "kling-3-0",
       "name": "Kling 3.0",
+      "mediaType": "video",
+      "billingUnit": "per_second",
       "modelNorm": "Kling 3.0",
       "creatorCompany": "Kuaishou",
       "family": "Kling",
@@ -10357,6 +10850,8 @@
     {
       "slug": "seedance-2-0",
       "name": "Seedance 2.0",
+      "mediaType": "video",
+      "billingUnit": "per_second",
       "modelNorm": "Seedance 2.0",
       "creatorCompany": "ByteDance",
       "family": "Seedance",
@@ -12288,6 +12783,8 @@
     {
       "slug": "minimax-h3",
       "name": "MiniMax H3 (Hailuo 3.0)",
+      "mediaType": "video",
+      "billingUnit": "per_second",
       "modelNorm": "MiniMax H3",
       "creatorCompany": "MiniMax",
       "family": "MiniMax Hailuo",
@@ -12432,7 +12929,7 @@
           "pricePerMinUsd": 4.41,
           "markupVsCheapestPct": 335,
           "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-12-08"
+          "lastVerifiedAt": "2026-12-09"
         },
         {
           "toolSlug": "magichour",
@@ -12560,7 +13057,7 @@
           "pricePerMinUsd": 7.56,
           "markupVsCheapestPct": 646,
           "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-12-08"
+          "lastVerifiedAt": "2026-12-09"
         },
         {
           "toolSlug": "pika",
@@ -13453,6 +13950,8 @@
     {
       "slug": "veo-3-1-fast",
       "name": "Google Veo 3.1 Fast",
+      "mediaType": "video",
+      "billingUnit": "per_second",
       "modelNorm": "Veo 3.1 Fast",
       "creatorCompany": "Google DeepMind",
       "family": "Veo",
@@ -13498,7 +13997,7 @@
           "pricePerMinUsd": 4.73,
           "markupVsCheapestPct": 0,
           "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-12-08"
+          "lastVerifiedAt": "2026-12-09"
         },
         {
           "toolSlug": "picsart",
@@ -14571,6 +15070,8 @@
     {
       "slug": "kling-3-0-omni",
       "name": "Kling 3.0 Omni (O3)",
+      "mediaType": "video",
+      "billingUnit": "per_second",
       "modelNorm": "Kling 3.0 Omni / O3",
       "creatorCompany": "Kuaishou",
       "family": "Kling",
@@ -15497,6 +15998,8 @@
     {
       "slug": "seedance-2-0-mini",
       "name": "Seedance 2.0 Mini",
+      "mediaType": "video",
+      "billingUnit": "per_second",
       "modelNorm": "Seedance 2.0 Mini",
       "creatorCompany": "ByteDance",
       "family": "Seedance",
@@ -16309,6 +16812,8 @@
     {
       "slug": "seedance-2-0-fast",
       "name": "Seedance 2.0 Fast",
+      "mediaType": "video",
+      "billingUnit": "per_second",
       "modelNorm": "Seedance 2.0 Fast",
       "creatorCompany": "ByteDance",
       "family": "Seedance",
@@ -17177,6 +17682,8 @@
     {
       "slug": "wan-3-0-prime",
       "name": "Wan 3.0 Prime",
+      "mediaType": "video",
+      "billingUnit": "per_second",
       "modelNorm": "Wan 3.0 Prime",
       "creatorCompany": "Alibaba (Tongyi)",
       "family": "Wan",
@@ -18287,6 +18794,8 @@
     {
       "slug": "gemini-omni-1-2",
       "name": "Gemini Omni 1.2",
+      "mediaType": "video",
+      "billingUnit": "per_second",
       "modelNorm": "Gemini Omni 1.2",
       "creatorCompany": "Google DeepMind",
       "family": "Gemini Omni",
@@ -19482,6 +19991,8 @@
     {
       "slug": "hailuo-2-3",
       "name": "Hailuo 2.3 (Legacy)",
+      "mediaType": "video",
+      "billingUnit": "per_second",
       "modelNorm": "Hailuo 2.3 (legacy)",
       "creatorCompany": "MiniMax",
       "family": "MiniMax Hailuo",
@@ -20047,6 +20558,8 @@
     {
       "slug": "kling-4-0-flash",
       "name": "Kling 4.0 Flash",
+      "mediaType": "video",
+      "billingUnit": "per_second",
       "modelNorm": "Kling 4.0 Flash",
       "creatorCompany": "Kuaishou",
       "family": "Kling",
@@ -20419,6 +20932,8 @@
     {
       "slug": "veo-3-1-lite",
       "name": "Google Veo 3.1 Lite",
+      "mediaType": "video",
+      "billingUnit": "per_second",
       "modelNorm": "Veo 3.1 Lite",
       "creatorCompany": "Google DeepMind",
       "family": "Veo",
@@ -20981,6 +21496,8 @@
     {
       "slug": "minimax-h3-max",
       "name": "MiniMax H3 Max",
+      "mediaType": "video",
+      "billingUnit": "per_second",
       "modelNorm": "MiniMax H3 Max",
       "creatorCompany": "MiniMax",
       "family": "MiniMax Hailuo",
@@ -21042,7 +21559,7 @@
           "pricePerMinUsd": 2.52,
           "markupVsCheapestPct": 40,
           "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-12-08"
+          "lastVerifiedAt": "2026-12-09"
         },
         {
           "toolSlug": "luma",
@@ -21106,7 +21623,7 @@
           "pricePerMinUsd": 4.41,
           "markupVsCheapestPct": 145,
           "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-12-08"
+          "lastVerifiedAt": "2026-12-09"
         },
         {
           "toolSlug": "pixverse",
@@ -21667,6 +22184,8 @@
     {
       "slug": "grok-imagine-1-5",
       "name": "Grok Imagine 1.5",
+      "mediaType": "video",
+      "billingUnit": "per_second",
       "modelNorm": "Grok Imagine 1.5",
       "creatorCompany": "xAI",
       "family": "Grok Imagine",
@@ -22377,6 +22896,8 @@
     {
       "slug": "seedance-2-5-flash",
       "name": "Seedance 2.5 Flash",
+      "mediaType": "video",
+      "billingUnit": "per_second",
       "modelNorm": "Seedance 2.5 Flash",
       "creatorCompany": "ByteDance",
       "family": "Seedance",
@@ -22922,6 +23443,8 @@
     {
       "slug": "flux-3-video",
       "name": "Flux.3 Video",
+      "mediaType": "video",
+      "billingUnit": "per_second",
       "modelNorm": "Flux.3 Video",
       "creatorCompany": "Black Forest Labs",
       "family": "Flux",
@@ -23363,6 +23886,8 @@
     {
       "slug": "ltx-2-5",
       "name": "LTX-2.5",
+      "mediaType": "video",
+      "billingUnit": "per_second",
       "modelNorm": "LTX-2.5",
       "creatorCompany": "Lightricks",
       "family": "LTX",
@@ -23874,6 +24399,8 @@
     {
       "slug": "pixverse-v6",
       "name": "PixVerse V6",
+      "mediaType": "video",
+      "billingUnit": "per_second",
       "modelNorm": "PixVerse V6",
       "creatorCompany": "PixVerse (AISphere)",
       "family": "PixVerse",
@@ -24285,6 +24812,8 @@
     {
       "slug": "runway-gen-4-turbo",
       "name": "Runway Gen-4 Turbo",
+      "mediaType": "video",
+      "billingUnit": "per_second",
       "modelNorm": "Runway Gen-4 Turbo",
       "creatorCompany": "Runway",
       "family": "Runway Gen",
@@ -24441,6 +24970,8 @@
     {
       "slug": "luma-ray-3-2",
       "name": "Luma Ray 3.2",
+      "mediaType": "video",
+      "billingUnit": "per_second",
       "modelNorm": "Luma Ray 3.2",
       "creatorCompany": "Luma AI",
       "family": "Luma Ray",
@@ -24727,6 +25258,8 @@
     {
       "slug": "kling-4-0-omni",
       "name": "Kling 4.0 Omni",
+      "mediaType": "video",
+      "billingUnit": "per_second",
       "modelNorm": "Kling 4.0 Omni",
       "creatorCompany": "Kuaishou",
       "family": "Kling",
@@ -24868,6 +25401,8 @@
     {
       "slug": "sora-2",
       "name": "OpenAI Sora 2 (Discontinued)",
+      "mediaType": "video",
+      "billingUnit": "per_second",
       "modelNorm": "Sora 2",
       "creatorCompany": "OpenAI",
       "family": "Sora",
@@ -24927,7 +25462,7 @@
           "pricePerMinUsd": 6.3,
           "markupVsCheapestPct": 5,
           "isEntryTierLocked": false,
-          "lastVerifiedAt": "2026-12-08"
+          "lastVerifiedAt": "2026-12-09"
         },
         {
           "toolSlug": "easemate",
@@ -24964,6 +25499,8 @@
     {
       "slug": "runway-gen-4-5",
       "name": "Runway Gen-4.5",
+      "mediaType": "video",
+      "billingUnit": "per_second",
       "modelNorm": "Runway Gen-4.5",
       "creatorCompany": "Runway",
       "family": "Runway Gen",
@@ -25096,6 +25633,8 @@
     {
       "slug": "vidu-q4",
       "name": "Vidu Q4",
+      "mediaType": "video",
+      "billingUnit": "per_second",
       "modelNorm": "Vidu Q4",
       "creatorCompany": "ShengShu Technology",
       "family": "Vidu",
@@ -25126,8 +25665,8 @@
       "cheapestApiPerMinUsd": 1.93,
       "cheapestApiToolSlug": "atlascloud",
       "cheapestApiToolName": "Atlas Cloud",
-      "arbitrageSpreadMultiple": null,
-      "spreadPct": null,
+      "arbitrageSpreadMultiple": 1.4,
+      "spreadPct": 40,
       "retailOffers": [],
       "apiOffers": [
         {
@@ -25327,6 +25866,8 @@
     {
       "slug": "pika-2-5",
       "name": "Pika 2.5",
+      "mediaType": "video",
+      "billingUnit": "per_second",
       "modelNorm": "Pika 2.5",
       "creatorCompany": "Pika Labs",
       "family": "Pika",
@@ -25354,8 +25895,8 @@
       "cheapestApiPerMinUsd": 1.2,
       "cheapestApiToolSlug": "pika-api",
       "cheapestApiToolName": "Pika API Club",
-      "arbitrageSpreadMultiple": null,
-      "spreadPct": 125,
+      "arbitrageSpreadMultiple": 2.5,
+      "spreadPct": 150,
       "retailOffers": [
         {
           "toolSlug": "pika",

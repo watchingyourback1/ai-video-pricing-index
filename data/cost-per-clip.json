@@ -3,8 +3,8 @@
     "site": "https://aivideowatch.com",
     "calculatorUrl": "https://aivideowatch.com/cost-per-clip-calculator",
     "license": "CC-BY-4.0",
-    "attribution": "AIVideoWatch.com (verified 2026-12-08)",
-    "verifiedAt": "2026-12-08",
+    "attribution": "AIVideoWatch.com (verified 2026-12-09)",
+    "verifiedAt": "2026-12-09",
     "formula": {
       "singleTryUsd": "usdPerSec * durationSec",
       "usable2_5xUsd": "singleTryUsd * 2.5",
@@ -2220,7 +2220,7 @@
       "platformCount": 4,
       "maxResolution": "4k",
       "nativeAudio": true,
-      "arbitrageSpreadMultiple": null,
+      "arbitrageSpreadMultiple": 1.4,
       "cheapestRetail": null,
       "cheapestApi": {
         "toolSlug": "atlascloud",
@@ -2286,7 +2286,7 @@
       "platformCount": 2,
       "maxResolution": "1080p",
       "nativeAudio": false,
-      "arbitrageSpreadMultiple": null,
+      "arbitrageSpreadMultiple": 2.5,
       "cheapestRetail": {
         "toolSlug": "pika",
         "toolName": "Pika",
@@ -3159,7 +3159,7 @@
         "clip30sUsable3TriesUsd": 10.8,
         "usable10sClipsPerEntryPlan3Tries": 2
       },
-      "verifiedAt": "2026-12-07"
+      "verifiedAt": "2026-12-09"
     },
     {
       "slug": "vidu",
@@ -3402,7 +3402,7 @@
         "clip30sUsable3TriesUsd": 14.62,
         "usable10sClipsPerEntryPlan3Tries": 1
       },
-      "verifiedAt": "2026-12-08"
+      "verifiedAt": "2026-12-09"
     },
     {
       "slug": "picsart",
@@ -3456,7 +3456,7 @@
         "clip30sUsable3TriesUsd": 14.9,
         "usable10sClipsPerEntryPlan3Tries": 1
       },
-      "verifiedAt": "2026-12-08"
+      "verifiedAt": "2026-12-09"
     },
     {
       "slug": "invideo",
@@ -3618,7 +3618,7 @@
         "clip30sUsable3TriesUsd": 17.1,
         "usable10sClipsPerEntryPlan3Tries": null
       },
-      "verifiedAt": "2026-12-07"
+      "verifiedAt": "2026-12-09"
     },
     {
       "slug": "freemaker",
@@ -3915,7 +3915,7 @@
         "clip30sUsable3TriesUsd": 20.84,
         "usable10sClipsPerEntryPlan3Tries": 1
       },
-      "verifiedAt": "2026-12-07"
+      "verifiedAt": "2026-12-09"
     },
     {
       "slug": "replicate",
@@ -4104,7 +4104,7 @@
         "clip30sUsable3TriesUsd": 27.41,
         "usable10sClipsPerEntryPlan3Tries": 0
       },
-      "verifiedAt": "2026-12-08"
+      "verifiedAt": "2026-12-09"
     },
     {
       "slug": "dreamina",
@@ -4509,7 +4509,7 @@
         "clip30sUsable3TriesUsd": 50.98,
         "usable10sClipsPerEntryPlan3Tries": 0
       },
-      "verifiedAt": "2026-12-08"
+      "verifiedAt": "2026-12-09"
     },
     {
       "slug": "byteplus-modelark",

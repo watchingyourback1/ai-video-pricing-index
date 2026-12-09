@@ -20,7 +20,7 @@ A standalone, zero-dependency **Model Context Protocol (MCP) stdio server** ([`m
 Every rate is normalized from platform credit packs, subscription tiers, and pay-per-second APIs into comparable **`$/second`**, **`$/10s clip`**, **`$/30s clip`**, and **real-world usable clip costs** (accounting for the industry-standard **2.5× to 3× retry tax** required to land one production-ready take).
 
 <!-- SYNC:STATS_START -->
-> **Last Verified:** `2026-12-08` · **Platforms:** `95` (`94` active, `1` discontinued archived) · **Canonical Models:** `32` · **Subscription Tiers:** `386` · **Verified Calculator Rates:** `2,088` (`1,706` canonical model offers)
+> **Last Verified:** `2026-12-09` · **Platforms:** `95` (`94` active, `1` discontinued archived) · **Canonical Models:** `33` · **Subscription Tiers:** `386` · **Verified Calculator Rates:** `2,088` (`1,741` canonical model offers)
 >
 > **Market Medians (1080p):** `$11.36/min` subscription · `$8.13/min` direct API · **Peak Same-Model Arbitrage Spread:** `19.0× (Google Veo 3.1 720p)` · **License:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 <!-- SYNC:STATS_END -->
@@ -319,13 +319,14 @@ Explore custom clip lengths, retry multipliers, and resolution overrides on the 
 | [LTX-2.5](https://aivideowatch.com/models/ltx-2-5) | Lightricks | 1080p · 10s | 11 | Magic Hour ($0.115/s) | Kie.ai ($0.078/s) | $1.15 / $3.45 | 1.9× |
 | [PixVerse V6](https://aivideowatch.com/models/pixverse-v6) | PixVerse (AISphere) | 1080p · 15s | 11 | PixVerse ($0.080/s) | fal.ai ($0.090/s) | $0.80 / $2.40 | 1.3× |
 | [Magi-2](https://aivideowatch.com/models/magi-2) | Sand AI | 1080p · 30s | 10 | Elyum AI ($0.076/s) | Elyum AI ($0.079/s) | $0.76 / $2.28 | 3.3× |
+| [Nano Banana 3](https://aivideowatch.com/models/nano-banana-3) | Google DeepMind | 8k · nulls | 8 | — | — | — | 2.0× |
 | [Runway Gen-4 Turbo](https://aivideowatch.com/models/runway-gen-4-turbo) | Runway | 720p · 10s | 8 | Runway ($0.120/s) | CometAPI ($0.040/s) | $1.20 / $3.60 | 2.5× |
 | [Luma Ray 3.2](https://aivideowatch.com/models/luma-ray-3-2) | Luma AI | 1080p · 10s | 5 | Luma Dream Machine ($0.258/s) | Luma Dream Machine ($0.240/s) | $2.58 / $7.74 | — |
 | [Kling 4.0 Omni](https://aivideowatch.com/models/kling-4-0-omni) | Kuaishou | 1080p · 15s | 4 | Luma Dream Machine ($0.237/s) | Pika API Club ($0.235/s) | $2.37 / $7.11 | 2.3× |
 | [OpenAI Sora 2 (Discontinued)](https://aivideowatch.com/models/sora-2) | OpenAI | 1080p · 20s | 4 | PixVerse ($0.100/s) | Krea ($0.100/s) | $1.00 / $3.00 | 1.7× |
 | [Runway Gen-4.5](https://aivideowatch.com/models/runway-gen-4-5) | Runway | 1080p · 10s | 4 | Picsart ($0.120/s) | Runway ($0.120/s) | $1.20 / $3.60 | 2.4× |
-| [Vidu Q4](https://aivideowatch.com/models/vidu-q4) | ShengShu Technology | 4K · 16s | 4 | — | Atlas Cloud ($0.086/s) | $0.86 / $2.58 | — |
-| [Pika 2.5](https://aivideowatch.com/models/pika-2-5) | Pika Labs | 1080p · 10s | 2 | Pika ($0.150/s) | Pika API Club ($0.060/s) | $1.50 / $4.50 | — |
+| [Vidu Q4](https://aivideowatch.com/models/vidu-q4) | ShengShu Technology | 4K · 16s | 4 | — | Atlas Cloud ($0.086/s) | $0.86 / $2.58 | 1.4× |
+| [Pika 2.5](https://aivideowatch.com/models/pika-2-5) | Pika Labs | 1080p · 10s | 2 | Pika ($0.150/s) | Pika API Club ($0.060/s) | $1.50 / $4.50 | 2.5× |
 <!-- SYNC:ALL_MODELS_TABLE_END -->
 
 *\*Seedance 2.5 Flash maxes out at 720p (`$0.0665/s` 480p API / `$0.0759/s` 480p sub; `$0.1496/s` 720p API / `$0.1518/s` 720p sub on Elyum AI).*
