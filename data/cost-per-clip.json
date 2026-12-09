@@ -14,7 +14,7 @@
       "models": 32,
       "activePlatforms": 94,
       "totalPublishedPlatforms": 95,
-      "verifiedRates": 2088
+      "verifiedRates": 2090
     },
     "marketMedians": {
       "res720p": {
@@ -132,7 +132,7 @@
       "platformCount": 36,
       "maxResolution": "1080p",
       "nativeAudio": true,
-      "arbitrageSpreadMultiple": 4.83,
+      "arbitrageSpreadMultiple": 5.03,
       "cheapestRetail": {
         "toolSlug": "elyum",
         "toolName": "Elyum AI",
@@ -268,6 +268,78 @@
       ]
     },
     {
+      "slug": "happywan",
+      "name": "HappyWan (Wan 4.0)",
+      "creatorCompany": "Alibaba",
+      "url": "https://aivideowatch.com/models/happywan",
+      "calculatorUrl": "https://aivideowatch.com/cost-per-clip-calculator?model=happywan",
+      "platformCount": 25,
+      "maxResolution": "1080p",
+      "nativeAudio": true,
+      "arbitrageSpreadMultiple": 9.32,
+      "cheapestRetail": {
+        "toolSlug": "elyum",
+        "toolName": "Elyum AI",
+        "usdPerSec": 0.0966,
+        "clip10sRawUsd": 0.97,
+        "clip10sUsable3TriesUsd": 2.9
+      },
+      "cheapestApi": {
+        "toolSlug": "poyo",
+        "toolName": "PoYo AI",
+        "usdPerSec": 0.16,
+        "clip10sRawUsd": 1.6,
+        "clip10sUsable3TriesUsd": 4.8
+      },
+      "clipExamples": [
+        {
+          "durationSec": 5,
+          "resolution": "720p",
+          "singleTryUsd": 0.24,
+          "usable2_5xUsd": 0.6,
+          "usable3TriesUsd": 0.72,
+          "basisHostSlug": "elyum",
+          "basisHostName": "Elyum AI"
+        },
+        {
+          "durationSec": 10,
+          "resolution": "1080p",
+          "singleTryUsd": 0.97,
+          "usable2_5xUsd": 2.42,
+          "usable3TriesUsd": 2.91,
+          "basisHostSlug": "elyum",
+          "basisHostName": "Elyum AI"
+        },
+        {
+          "durationSec": 30,
+          "resolution": "1080p",
+          "singleTryUsd": 2.9,
+          "usable2_5xUsd": 7.25,
+          "usable3TriesUsd": 8.7,
+          "basisHostSlug": "elyum",
+          "basisHostName": "Elyum AI"
+        },
+        {
+          "durationSec": 60,
+          "resolution": "1080p",
+          "singleTryUsd": 5.8,
+          "usable2_5xUsd": 14.5,
+          "usable3TriesUsd": 17.4,
+          "basisHostSlug": "elyum",
+          "basisHostName": "Elyum AI"
+        },
+        {
+          "durationSec": 10,
+          "resolution": "1080p-api",
+          "singleTryUsd": 1.6,
+          "usable2_5xUsd": 4,
+          "usable3TriesUsd": 4.8,
+          "basisHostSlug": "poyo",
+          "basisHostName": "PoYo AI"
+        }
+      ]
+    },
+    {
       "slug": "gemini-omni-1-1",
       "name": "Gemini Omni 1.1",
       "creatorCompany": "Google DeepMind",
@@ -336,78 +408,6 @@
           "usable3TriesUsd": 4.32,
           "basisHostSlug": "atlascloud",
           "basisHostName": "Atlas Cloud"
-        }
-      ]
-    },
-    {
-      "slug": "happywan",
-      "name": "HappyWan (Wan 4.0)",
-      "creatorCompany": "Alibaba",
-      "url": "https://aivideowatch.com/models/happywan",
-      "calculatorUrl": "https://aivideowatch.com/cost-per-clip-calculator?model=happywan",
-      "platformCount": 24,
-      "maxResolution": "1080p",
-      "nativeAudio": true,
-      "arbitrageSpreadMultiple": 5.93,
-      "cheapestRetail": {
-        "toolSlug": "elyum",
-        "toolName": "Elyum AI",
-        "usdPerSec": 0.1518,
-        "clip10sRawUsd": 1.52,
-        "clip10sUsable3TriesUsd": 4.55
-      },
-      "cheapestApi": {
-        "toolSlug": "elyum",
-        "toolName": "Elyum AI",
-        "usdPerSec": 0.165,
-        "clip10sRawUsd": 1.65,
-        "clip10sUsable3TriesUsd": 4.95
-      },
-      "clipExamples": [
-        {
-          "durationSec": 5,
-          "resolution": "720p",
-          "singleTryUsd": 0.38,
-          "usable2_5xUsd": 0.95,
-          "usable3TriesUsd": 1.14,
-          "basisHostSlug": "elyum",
-          "basisHostName": "Elyum AI"
-        },
-        {
-          "durationSec": 10,
-          "resolution": "1080p",
-          "singleTryUsd": 1.52,
-          "usable2_5xUsd": 3.8,
-          "usable3TriesUsd": 4.56,
-          "basisHostSlug": "elyum",
-          "basisHostName": "Elyum AI"
-        },
-        {
-          "durationSec": 30,
-          "resolution": "1080p",
-          "singleTryUsd": 4.55,
-          "usable2_5xUsd": 11.38,
-          "usable3TriesUsd": 13.65,
-          "basisHostSlug": "elyum",
-          "basisHostName": "Elyum AI"
-        },
-        {
-          "durationSec": 60,
-          "resolution": "1080p",
-          "singleTryUsd": 9.11,
-          "usable2_5xUsd": 22.78,
-          "usable3TriesUsd": 27.33,
-          "basisHostSlug": "elyum",
-          "basisHostName": "Elyum AI"
-        },
-        {
-          "durationSec": 10,
-          "resolution": "1080p-api",
-          "singleTryUsd": 1.65,
-          "usable2_5xUsd": 4.13,
-          "usable3TriesUsd": 4.95,
-          "basisHostSlug": "elyum",
-          "basisHostName": "Elyum AI"
         }
       ]
     },

@@ -10,7 +10,7 @@
     "llmsTxtUrl": "https://aivideowatch.com/llms.txt",
     "lastVerifiedAt": "2026-12-09",
     "lastSyncedAt": "2026-12-09T06:16:25.535Z",
-    "generatedAt": "2026-12-09T07:33:12.798Z",
+    "generatedAt": "2026-12-09T19:34:01.610Z",
     "toolCount": 95,
     "activeToolCount": 94,
     "modelCount": 33,
@@ -73,7 +73,7 @@
       "entryPaidTierName": "Plus",
       "entryPaidMonthlyUsd": 9,
       "entryPaidAnnualEquivUsd": 5.4,
-      "maxAnnualDiscountPct": 46.7,
+      "maxAnnualDiscountPct": 50,
       "hasEntryTierLock": false,
       "entryTierLockSummary": null,
       "effectiveCostPerSec720pUsd": 0.1139,
@@ -145,8 +145,8 @@
           "watermarkFree": true,
           "commercialRights": true,
           "modelAccessNote": "\"Every video + image model\"",
-          "promoNote": null,
-          "lastVerifiedAt": "2026-12-08"
+          "promoNote": "Dec 12 yearly sale (-40% first year + 100% Seedance 2.5 cashback through Dec 31); renews at $90/yr ($7.50/mo).",
+          "lastVerifiedAt": "2026-12-09"
         },
         {
           "planSlug": "plus-1-500-credits",
@@ -154,20 +154,20 @@
           "isFree": false,
           "isEntryPaid": false,
           "monthlyPriceUsd": 14,
-          "annualMonthlyEquivUsd": 11.67,
-          "annualUpfrontUsd": 140,
-          "annualDiscountPct": 16.6,
+          "annualMonthlyEquivUsd": 8.28,
+          "annualUpfrontUsd": 99.41,
+          "annualDiscountPct": 40.9,
           "monthlyCredits": 1500,
           "usdPerCreditMonthly": 0.0093,
-          "usdPerCreditAnnual": 0.0078,
+          "usdPerCreditAnnual": 0.0055,
           "est1080pSecondsPerMonth": 84,
           "est10sClipsPerMonth": 8,
           "estMinutesPerMonth": 1.4,
           "watermarkFree": true,
           "commercialRights": true,
           "modelAccessNote": null,
-          "promoNote": null,
-          "lastVerifiedAt": "2026-11-30"
+          "promoNote": "Dec 12 yearly sale (-41% first year + 100% Seedance 2.5 cashback through Dec 31); renews at $140/yr ($11.67/mo).",
+          "lastVerifiedAt": "2026-12-09"
         },
         {
           "planSlug": "plus-2-000-credits",
@@ -175,20 +175,20 @@
           "isFree": false,
           "isEntryPaid": false,
           "monthlyPriceUsd": 18,
-          "annualMonthlyEquivUsd": 15,
-          "annualUpfrontUsd": 180,
-          "annualDiscountPct": 16.7,
+          "annualMonthlyEquivUsd": 10.5,
+          "annualUpfrontUsd": 125.99,
+          "annualDiscountPct": 41.7,
           "monthlyCredits": 2000,
           "usdPerCreditMonthly": 0.009,
-          "usdPerCreditAnnual": 0.0075,
+          "usdPerCreditAnnual": 0.0053,
           "est1080pSecondsPerMonth": 108,
           "est10sClipsPerMonth": 10,
           "estMinutesPerMonth": 1.8,
           "watermarkFree": true,
           "commercialRights": true,
           "modelAccessNote": null,
-          "promoNote": null,
-          "lastVerifiedAt": "2026-11-30"
+          "promoNote": "Dec 12 yearly sale (-42% first year + 100% Seedance 2.5 cashback through Dec 31); renews at $180/yr ($15.00/mo).",
+          "lastVerifiedAt": "2026-12-09"
         },
         {
           "planSlug": "plus-3-000-credits",
@@ -196,20 +196,20 @@
           "isFree": false,
           "isEntryPaid": false,
           "monthlyPriceUsd": 26,
-          "annualMonthlyEquivUsd": 21.67,
-          "annualUpfrontUsd": 260,
-          "annualDiscountPct": 16.7,
+          "annualMonthlyEquivUsd": 14.95,
+          "annualUpfrontUsd": 179.4,
+          "annualDiscountPct": 42.5,
           "monthlyCredits": 3000,
           "usdPerCreditMonthly": 0.0087,
-          "usdPerCreditAnnual": 0.0072,
+          "usdPerCreditAnnual": 0.005,
           "est1080pSecondsPerMonth": 157,
           "est10sClipsPerMonth": 15,
           "estMinutesPerMonth": 2.62,
           "watermarkFree": true,
           "commercialRights": true,
           "modelAccessNote": null,
-          "promoNote": null,
-          "lastVerifiedAt": "2026-11-30"
+          "promoNote": "Dec 12 yearly sale (-42% first year + 100% Seedance 2.5 cashback through Dec 31); renews at $260/yr ($21.67/mo).",
+          "lastVerifiedAt": "2026-12-09"
         },
         {
           "planSlug": "pro",
@@ -229,8 +229,8 @@
           "watermarkFree": true,
           "commercialRights": true,
           "modelAccessNote": "Everything in the lower plan + unlimited images on listed models",
-          "promoNote": null,
-          "lastVerifiedAt": "2026-12-08"
+          "promoNote": "Dec 12 yearly sale (-43% first year + 100% Seedance 2.5 cashback through Dec 31); renews at $290/yr ($24.17/mo).",
+          "lastVerifiedAt": "2026-12-09"
         },
         {
           "planSlug": "pro-5-000-credits",
@@ -238,20 +238,20 @@
           "isFree": false,
           "isEntryPaid": false,
           "monthlyPriceUsd": 40,
-          "annualMonthlyEquivUsd": 33.33,
-          "annualUpfrontUsd": 400,
-          "annualDiscountPct": 16.7,
+          "annualMonthlyEquivUsd": 22.33,
+          "annualUpfrontUsd": 267.98,
+          "annualDiscountPct": 44.2,
           "monthlyCredits": 5000,
           "usdPerCreditMonthly": 0.008,
-          "usdPerCreditAnnual": 0.0067,
+          "usdPerCreditAnnual": 0.0045,
           "est1080pSecondsPerMonth": 241,
           "est10sClipsPerMonth": 24,
           "estMinutesPerMonth": 4.02,
           "watermarkFree": true,
           "commercialRights": true,
           "modelAccessNote": null,
-          "promoNote": null,
-          "lastVerifiedAt": "2026-11-30"
+          "promoNote": "Dec 12 yearly sale (-44% first year + 100% Seedance 2.5 cashback through Dec 31); renews at $400/yr ($33.33/mo).",
+          "lastVerifiedAt": "2026-12-09"
         },
         {
           "planSlug": "pro-7-000-credits",
@@ -259,20 +259,20 @@
           "isFree": false,
           "isEntryPaid": false,
           "monthlyPriceUsd": 55,
-          "annualMonthlyEquivUsd": 45.83,
-          "annualUpfrontUsd": 550,
-          "annualDiscountPct": 16.7,
+          "annualMonthlyEquivUsd": 30.25,
+          "annualUpfrontUsd": 363,
+          "annualDiscountPct": 45,
           "monthlyCredits": 7000,
           "usdPerCreditMonthly": 0.0079,
-          "usdPerCreditAnnual": 0.0065,
+          "usdPerCreditAnnual": 0.0043,
           "est1080pSecondsPerMonth": 332,
           "est10sClipsPerMonth": 33,
           "estMinutesPerMonth": 5.53,
           "watermarkFree": true,
           "commercialRights": true,
           "modelAccessNote": null,
-          "promoNote": null,
-          "lastVerifiedAt": "2026-11-30"
+          "promoNote": "Dec 12 yearly sale (-45% first year + 100% Seedance 2.5 cashback through Dec 31); renews at $550/yr ($45.83/mo).",
+          "lastVerifiedAt": "2026-12-09"
         },
         {
           "planSlug": "ultra",
@@ -292,8 +292,8 @@
           "watermarkFree": true,
           "commercialRights": true,
           "modelAccessNote": "Everything in the lower plan + unlimited images on listed models",
-          "promoNote": null,
-          "lastVerifiedAt": "2026-12-08"
+          "promoNote": "Dec 12 yearly sale (-47% first year + 100% Seedance 2.5 cashback through Dec 31); renews at $690/yr ($57.50/mo).",
+          "lastVerifiedAt": "2026-12-09"
         },
         {
           "planSlug": "pro-10-000-credits",
@@ -301,20 +301,20 @@
           "isFree": false,
           "isEntryPaid": false,
           "monthlyPriceUsd": 77,
-          "annualMonthlyEquivUsd": 64.17,
-          "annualUpfrontUsd": 770,
-          "annualDiscountPct": 16.7,
+          "annualMonthlyEquivUsd": 41.71,
+          "annualUpfrontUsd": 500.53,
+          "annualDiscountPct": 45.8,
           "monthlyCredits": 10000,
           "usdPerCreditMonthly": 0.0077,
-          "usdPerCreditAnnual": 0.0064,
+          "usdPerCreditAnnual": 0.0042,
           "est1080pSecondsPerMonth": 464,
           "est10sClipsPerMonth": 46,
           "estMinutesPerMonth": 7.73,
           "watermarkFree": true,
           "commercialRights": true,
           "modelAccessNote": null,
-          "promoNote": null,
-          "lastVerifiedAt": "2026-11-30"
+          "promoNote": "Dec 12 yearly sale (-46% first year + 100% Seedance 2.5 cashback through Dec 31); renews at $770/yr ($64.17/mo).",
+          "lastVerifiedAt": "2026-12-09"
         },
         {
           "planSlug": "ultra-12-000-credits",
@@ -322,20 +322,20 @@
           "isFree": false,
           "isEntryPaid": false,
           "monthlyPriceUsd": 90,
-          "annualMonthlyEquivUsd": 75,
-          "annualUpfrontUsd": 900,
-          "annualDiscountPct": 16.7,
+          "annualMonthlyEquivUsd": 47.25,
+          "annualUpfrontUsd": 567,
+          "annualDiscountPct": 47.5,
           "monthlyCredits": 12000,
           "usdPerCreditMonthly": 0.0075,
-          "usdPerCreditAnnual": 0.0063,
+          "usdPerCreditAnnual": 0.0039,
           "est1080pSecondsPerMonth": 543,
           "est10sClipsPerMonth": 54,
           "estMinutesPerMonth": 9.05,
           "watermarkFree": true,
           "commercialRights": true,
           "modelAccessNote": null,
-          "promoNote": null,
-          "lastVerifiedAt": "2026-11-30"
+          "promoNote": "Dec 12 yearly sale (-48% first year + 100% Seedance 2.5 cashback through Dec 31); renews at $900/yr ($75.00/mo).",
+          "lastVerifiedAt": "2026-12-09"
         },
         {
           "planSlug": "ultra-15-000-credits",
@@ -343,20 +343,20 @@
           "isFree": false,
           "isEntryPaid": false,
           "monthlyPriceUsd": 110,
-          "annualMonthlyEquivUsd": 93,
-          "annualUpfrontUsd": 1116,
-          "annualDiscountPct": 15.5,
+          "annualMonthlyEquivUsd": 56.84,
+          "annualUpfrontUsd": 682.04,
+          "annualDiscountPct": 48.3,
           "monthlyCredits": 15000,
           "usdPerCreditMonthly": 0.0073,
-          "usdPerCreditAnnual": 0.0062,
+          "usdPerCreditAnnual": 0.0038,
           "est1080pSecondsPerMonth": 664,
           "est10sClipsPerMonth": 66,
           "estMinutesPerMonth": 11.07,
           "watermarkFree": true,
           "commercialRights": true,
           "modelAccessNote": null,
-          "promoNote": null,
-          "lastVerifiedAt": "2026-11-30"
+          "promoNote": "Dec 12 yearly sale (-48% first year + 100% Seedance 2.5 cashback through Dec 31); renews at $1,116/yr ($93.00/mo).",
+          "lastVerifiedAt": "2026-12-09"
         },
         {
           "planSlug": "ultra-20-000-credits",
@@ -364,20 +364,20 @@
           "isFree": false,
           "isEntryPaid": false,
           "monthlyPriceUsd": 143,
-          "annualMonthlyEquivUsd": 123,
-          "annualUpfrontUsd": 1476,
-          "annualDiscountPct": 14,
+          "annualMonthlyEquivUsd": 72.69,
+          "annualUpfrontUsd": 872.24,
+          "annualDiscountPct": 49.2,
           "monthlyCredits": 20000,
           "usdPerCreditMonthly": 0.0072,
-          "usdPerCreditAnnual": 0.0062,
+          "usdPerCreditAnnual": 0.0036,
           "est1080pSecondsPerMonth": 863,
           "est10sClipsPerMonth": 86,
           "estMinutesPerMonth": 14.38,
           "watermarkFree": true,
           "commercialRights": true,
           "modelAccessNote": null,
-          "promoNote": null,
-          "lastVerifiedAt": "2026-11-30"
+          "promoNote": "Dec 12 yearly sale (-49% first year + 100% Seedance 2.5 cashback through Dec 31); renews at $1,476/yr ($123.00/mo).",
+          "lastVerifiedAt": "2026-12-09"
         },
         {
           "planSlug": "ultra-30-000-credits",
@@ -385,20 +385,20 @@
           "isFree": false,
           "isEntryPaid": false,
           "monthlyPriceUsd": 207,
-          "annualMonthlyEquivUsd": 183,
-          "annualUpfrontUsd": 2196,
-          "annualDiscountPct": 11.6,
+          "annualMonthlyEquivUsd": 103.5,
+          "annualUpfrontUsd": 1242,
+          "annualDiscountPct": 50,
           "monthlyCredits": 30000,
           "usdPerCreditMonthly": 0.0069,
-          "usdPerCreditAnnual": 0.0061,
+          "usdPerCreditAnnual": 0.0034,
           "est1080pSecondsPerMonth": 1250,
           "est10sClipsPerMonth": 125,
           "estMinutesPerMonth": 20.83,
           "watermarkFree": true,
           "commercialRights": true,
           "modelAccessNote": null,
-          "promoNote": null,
-          "lastVerifiedAt": "2026-11-30"
+          "promoNote": "Dec 12 yearly sale (-50% first year + 100% Seedance 2.5 cashback through Dec 31); renews at $2,196/yr ($183.00/mo = $0.0061/cr).",
+          "lastVerifiedAt": "2026-12-09"
         },
         {
           "planSlug": "free",
@@ -709,7 +709,7 @@
         "multi_model_aggregator": true,
         "upscaling_4k": true
       },
-      "modelsHostedCount": 29,
+      "modelsHostedCount": 30,
       "verdictBluf": "Higgsfield starts at $9.00/mo on Basic (120 cr, $75.00/1k cr). Verified model rates: Seedance 2.5 1080p ($0.784/s on Plus), Kling 4.0 1080p ($0.184/s on Plus), Wan 3.0 1080p ($0.270/s on Plus). API endpoints include Seedance 2.5 ($0.206/s), Kling 4.0 ($0.094/s). Best for multi-model power creators; watch out for entry-tier lockout: Basic ($9/mo) only accesses Seedance 2.0 Fast & Mini—Plus ($49/mo) is the real frontier entry tier.",
       "plans": [
         {
@@ -5194,7 +5194,7 @@
         "multi_model_aggregator": true,
         "upscaling_4k": true
       },
-      "modelsHostedCount": 12,
+      "modelsHostedCount": 13,
       "verdictBluf": "WaveSpeed operates on $0/mo base fee (strictly pay-per-second) across 10 verified video API endpoints (floor $0.020/s). Verified flagship rates: Seedance 2.5 480p ($0.180/s), Kling 4.0 720p ($0.157/s), Wan 3.0 ($0.045/s). Ideal for low-latency video inference.",
       "plans": []
     },
@@ -9447,7 +9447,7 @@
         "multi_model_aggregator": true,
         "upscaling_4k": true
       },
-      "modelsHostedCount": 35,
+      "modelsHostedCount": 36,
       "verdictBluf": "AI/ML API operates with $0/mo base subscription (pure pay-per-second USD API) across 86 verified live video API rate(s) ($0.012/s–$1.27/s), including Flux.3 Video 720p ($0.060/s), Flux.3 Video 1080p ($0.290/s), Gemini Omni 1.1 720p ($0.101/s). Verified directly on 2026-12-04.",
       "plans": []
     },
@@ -9748,7 +9748,7 @@
         "multi_model_aggregator": true,
         "upscaling_4k": true
       },
-      "modelsHostedCount": 28,
+      "modelsHostedCount": 30,
       "verdictBluf": "Segmind operates with Optional subscriptions start at $39/mo across 83 verified live video API rate(s) ($0.013/s–$2.03/s), including Flux.3 Video 720p ($0.086/s), Flux.3 Video 1080p ($0.415/s), Gemini Omni 1.1 360p ($0.042/s). Verified directly on 2026-12-04.",
       "plans": [
         {
@@ -10529,7 +10529,7 @@
         "multi_model_aggregator": true,
         "upscaling_4k": false
       },
-      "modelsHostedCount": 1,
+      "modelsHostedCount": 2,
       "verdictBluf": "RunComfy operates as a pay-per-second video API ($0/mo base subscription) hosting Alibaba HappyWan (Wan 4.0) at $0.0450/s (480p), $0.0900/s (720p), and $0.1800/s (1080p) with native audio and up to 45s single-pass clips. Verified live on 2026-12-07.",
       "plans": []
     },
@@ -10741,7 +10741,7 @@
         "multi_model_aggregator": true,
         "upscaling_4k": false
       },
-      "modelsHostedCount": 1,
+      "modelsHostedCount": 2,
       "verdictBluf": "Eachlabs operates as a pay-per-second video API ($0/mo base subscription) hosting Alibaba HappyWan (Wan 4.0) at $0.0500/s (480p), $0.1000/s (720p), and $0.2000/s (1080p) with native audio and up to 45s single-pass clips. Verified live on 2026-12-07.",
       "plans": []
     },
@@ -10968,7 +10968,7 @@
         "multi_model_aggregator": true,
         "upscaling_4k": false
       },
-      "modelsHostedCount": 1,
+      "modelsHostedCount": 2,
       "verdictBluf": "PoYo AI operates as a pay-per-second video API ($0/mo base subscription) hosting Alibaba HappyWan (Wan 4.0) at $0.0500/s (480p), $0.1000/s (720p), and $0.2000/s (1080p) with native audio and up to 45s single-pass clips. Verified live on 2026-12-07.",
       "plans": []
     },
