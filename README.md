@@ -26,32 +26,32 @@ Every rate is normalized from platform credit packs, subscription tiers, and pay
 > **Market Medians (1080p):** `$11.36/min` subscription · `$8.13/min` direct API · **Peak Same-Model Arbitrage Spread:** `19.0× (Google Veo 3.1 720p)` · **License:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 <!-- SYNC:STATS_END -->
 
-## HappyWan (Wan 4.0) Live Pricing Index — 25 Verified Hosts (Dec 9, 2026)
+## HappyWan (Wan 4.0) Live Pricing Index — 26 Verified Hosts (Dec 10, 2026)
 
 ![HappyWan (Wan 4.0) Pricing Arbitrage Chart](https://aivideowatch.com/api/v1/chart/model-happywan.svg)
 
-Alibaba's **HappyWan (Wan 4.0)** (up to 1080p, 45s single-pass, native audio) is verified live across **25 verified platforms** (**19 pay-per-second APIs + 10 retail subscriptions**, `9.3×` retail spread at 1080p):
+Alibaba's **HappyWan (Wan 4.0)** (up to 1080p, 45s single-pass, native audio) is verified live across **26 verified platforms** (**20 pay-per-second APIs + 10 retail subscriptions**, `9.3×` retail spread at 1080p):
 
 - **#1 Overall & #1 Retail Studio:** **Elyum AI Studio Ultra** (`4/7/14 cr/s`, updated Dec 9) — **`$0.0276 / $0.0483 / $0.0966/s`** monthly (`$0.0244 / $0.0427 / $0.0854/s` regular annual; **`$0.0138 / $0.0242 / $0.0483/s`** during the Dec 12 `-50%` yearly sale, −52% vs official API) with free Keep-or-Kill previews
-- **#1 Direct Pay-Per-Second API (−20%):** **PoYo AI** — **`$0.0400 / $0.0800 / $0.1600/s`**
-- **#2 Direct API (−17.5%):** **Elyum Open API** — **`$0.0412 / $0.0825 / $0.1650/s`** (delivered files only)
+- **#1 Direct Pay-Per-Second API (−22%):** **Elyum Open API** — **`$0.0391 / $0.0783 / $0.1567/s`** (updated Dec 10; delivered files only — also cut Wan 3.0 to `$0.0376/$0.0752/$0.1504/s` and Wan 3.0 Prime to `$0.0574/$0.1184/$0.2369/s`)
+- **#2 Direct API (−20%):** **PoYo AI** — **`$0.0400 / $0.0800 / $0.1600/s`**
 - **#3 Direct API (−15.8%):** **Segmind** — **`$0.0421 / $0.0842 / $0.1684/s`**
 - **Tied #4 Direct APIs (−10%):** **Atlas Cloud** & **RunComfy** (`$0.0450 / $0.0900 / $0.1800/s`), followed by **EvoLink** (`$0.0475 / $0.0950 / $0.1900/s`, −5%)
-- **11 Official-Parity APIs (`$0.05 / $0.10 / $0.20/s`):** Alibaba Cloud (Wan), fal.ai, WaveSpeed, Kie.ai, AI/ML API, Pika API Club, Higgsfield Open API, Runware, Eachlabs, Krea API, Picsart API
+- **12 Official-Parity APIs (`$0.05 / $0.10 / $0.20/s`):** Alibaba Cloud (Wan), fal.ai, WaveSpeed, Kie.ai, AI/ML API, Pika API Club, Higgsfield Open API, Runware, Eachlabs, Krea API, Picsart API, and **MuAPI** *(onboarded across 27 models; #1 cheapest Google Veo 3.1 Fast API at `$0.075/s` 720p / `$0.0975/s` 1080p)*
 - **2 Markup APIs:** **RunningHub** (`$0.06 / $0.13 / $0.25/s`), **APIModels** (`$0.0625 / $0.125 / $0.250/s`)
 - **Other Retail Subscriptions:** **Picsart Pro** (`$0.060 / $0.090 / $0.180/s`), **Higgsfield Plus** (`1/2/4 cr/s` promo = `$0.049 / $0.098 / $0.196/s`, entry-tier locked), **Magnific / Freepik AI Premium** (`$0.063 / $0.126 / $0.252/s`), **Krea Pro** (`$0.0648 / $0.1295 / $0.2593/s`), **Dreamina Basic** (`$0.0667 / $0.1429 / $0.2762/s`), **PixVerse Pro** (`$0.075 / $0.150 / $0.300/s`), **TopView Basic** (`$0.108 / $0.180 / $0.360/s`), **Pollo AI Lite** (`$0.225 / $0.450 / $0.900/s` standard)
 
 | Platform | Channel / Tier | 480p ($/s) | 720p ($/s) | 1080p ($/s) | Notes |
 | :--- | :--- | :---: | :---: | :---: | :--- |
 | [Elyum AI](https://aivideowatch.com/tools/elyum) | Subscription (Ultra) | **$0.0276** | **$0.0483** | **$0.0966** | #1 overall (`4/7/14 cr/s`; `$0.0854/s` reg yr; `$0.0483/s` Dec 12 sale) |
-| [PoYo AI](https://aivideowatch.com/tools/poyo) | Direct API | **$0.0400** | **$0.0800** | **$0.1600** | #1 direct API (−20% vs Alibaba official) |
-| [Elyum AI](https://aivideowatch.com/tools/elyum) | Direct API (Open API) | $0.0412 | $0.0825 | $0.1650 | #2 direct API (−17.5%; delivered files only) |
+| [Elyum AI](https://aivideowatch.com/tools/elyum) | Direct API (Open API) | **$0.0391** | **$0.0783** | **$0.1567** | #1 direct API (−22%; delivered files only) |
+| [PoYo AI](https://aivideowatch.com/tools/poyo) | Direct API | $0.0400 | $0.0800 | $0.1600 | #2 direct API (−20% vs Alibaba official) |
 | [Segmind](https://aivideowatch.com/tools/segmind) | Direct API | $0.0421 | $0.0842 | $0.1684 | #3 direct API (−15.8%) |
 | [Atlas Cloud](https://aivideowatch.com/tools/atlascloud) | Direct API | $0.0450 | $0.0900 | $0.1800 | Tied #4 direct API (−10%) |
 | [RunComfy](https://aivideowatch.com/tools/runcomfy) | Direct API | $0.0450 | $0.0900 | $0.1800 | Tied #4 direct API (−10%) |
 | [EvoLink](https://aivideowatch.com/tools/evolink) | Direct API | $0.0475 | $0.0950 | $0.1900 | #6 direct API (−5%) |
 | [Alibaba Cloud (Wan)](https://aivideowatch.com/tools/wan) | Direct API (Official) | $0.0500 | $0.1000 | $0.2000 | Official first-party API baseline |
-| [fal.ai](https://aivideowatch.com/tools/fal) / [WaveSpeed](https://aivideowatch.com/tools/wavespeed) / [Kie.ai](https://aivideowatch.com/tools/kie) / +7 | Direct APIs | $0.0500 | $0.1000 | $0.2000 | Official-parity tier (`AI/ML API`, `Pika API`, `Higgsfield`, `Runware`, `Eachlabs`, `Krea`, `Picsart`) |
+| [fal.ai](https://aivideowatch.com/tools/fal) / [WaveSpeed](https://aivideowatch.com/tools/wavespeed) / [Kie.ai](https://aivideowatch.com/tools/kie) / +8 | Direct APIs | $0.0500 | $0.1000 | $0.2000 | Official-parity tier (`AI/ML API`, `Pika API`, `Higgsfield`, `Runware`, `Eachlabs`, `Krea`, `Picsart`, `MuAPI`) |
 | [Picsart](https://aivideowatch.com/tools/picsart) | Subscription (Pro) | $0.0600 | $0.0900 | $0.1800 | #2 subscription (`2/3/6 cr/s`; `$0.126/s` annual) |
 | [Higgsfield](https://aivideowatch.com/tools/higgsfield) | Subscription (Plus) | $0.0490 | $0.0980 | $0.1960 | Promo (`1/2/4 cr/s`; entry-tier locked) |
 | [Magnific / Freepik AI](https://aivideowatch.com/tools/magnific) | Subscription (Premium) | $0.0630 | $0.1260 | $0.2520 | `70/140/280 cr/s` (`$0.203/s` annual) |
