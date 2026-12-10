@@ -5,23 +5,23 @@
     "license": "CC BY 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
     "attribution": "https://aivideowatch.com",
-    "attributionText": "Source: AIVideoWatch.com (verified 2026-12-09)",
+    "attributionText": "Source: AIVideoWatch.com (verified 2026-12-10)",
     "methodologyUrl": "https://aivideowatch.com/methodology",
     "llmsTxtUrl": "https://aivideowatch.com/llms.txt",
-    "lastVerifiedAt": "2026-12-09",
-    "lastSyncedAt": "2026-12-09T06:16:25.535Z",
-    "generatedAt": "2026-12-09T19:34:01.610Z",
-    "toolCount": 95,
-    "activeToolCount": 94,
+    "lastVerifiedAt": "2026-12-10",
+    "lastSyncedAt": "2026-12-09T20:48:27.483Z",
+    "generatedAt": "2026-12-10T01:33:35.677Z",
+    "toolCount": 96,
+    "activeToolCount": 95,
     "modelCount": 33,
     "planCount": 386
   },
   "marketSummary": {
-    "median1080pPerSecUsd": 0.1893,
-    "median1080pPerMinUsd": 11.36,
+    "median1080pPerSecUsd": 0.175,
+    "median1080pPerMinUsd": 10.5,
     "median720pPerMinUsd": 7.2,
-    "medianApi1080pPerSecUsd": 0.1355,
-    "medianApi1080pPerMinUsd": 8.13,
+    "medianApi1080pPerSecUsd": 0.14,
+    "medianApi1080pPerMinUsd": 8.4,
     "cheapest1080p": {
       "slug": "anam",
       "name": "Anam",
@@ -65,7 +65,7 @@
       "canonicalUrl": "https://aivideowatch.com/tools/elyum",
       "websiteUrl": "https://elyum.ai",
       "pricingUrl": "https://elyum.ai/pricing",
-      "verifiedAt": "2026-12-09",
+      "verifiedAt": "2026-12-10",
       "currencyNative": "USD",
       "billingModel": "hybrid_sub_and_api",
       "hasFreeTier": false,
@@ -125,7 +125,7 @@
         "upscaling_4k": true
       },
       "modelsHostedCount": 26,
-      "verdictBluf": "Elyum AI unlocks all 88 models from $9.00/mo on Plus (900 cr, $10.00/1k cr; $7.50/mo annual), scaling down to $6.90/1k cr monthly ($6.10/1k cr annual) on Ultra 30K, plus a $0/mo zero-markup Open API. Flagship 1080p rates: Seedance 2.5 from $0.400/s sub ($0.562/s API), Kling 4.0 from $0.173/s sub ($0.126/s API), Wan 3.0 from $0.124/s sub ($0.158/s API), and Magi-2 from $0.076/s sub ($0.079/s API), with Keep-or-Kill 100% credit refunds on killed Studio takes.",
+      "verdictBluf": "Elyum AI unlocks all 94 models from $9.00/mo on Plus (900 cr, $10.00/1k cr; $7.50/mo regular annual; $5.40/mo Dec 12 sale), scaling down to $6.90/1k cr monthly ($6.10/1k cr regular annual; $3.45/1k cr Dec 12 sale) on Ultra 30K, plus a $0/mo zero-markup Open API. Flagship 1080p rates: HappyWan (Wan 4.0) #1 in both Studio ($0.0966/s monthly, 4/7/14 cr/s) and direct API ($0.1567/s, -22% vs Alibaba), Seedance 2.5 from $0.400/s sub ($0.5623/s API), Kling 4.0 from $0.1725/s sub ($0.2103/s T2V API), Wan 3.0 from $0.1242/s sub ($0.1504/s API, -25%), and Magi-2 from $0.0759/s sub ($0.079/s API), with Keep-or-Kill 100% credit refunds on killed Studio takes.",
       "plans": [
         {
           "planSlug": "plus",
@@ -419,7 +419,7 @@
           "commercialRights": false,
           "modelAccessNote": "Free generation is paused for now because of supplier costs.",
           "promoNote": null,
-          "lastVerifiedAt": "2026-12-08"
+          "lastVerifiedAt": "2026-12-09"
         }
       ]
     },
@@ -1228,9 +1228,9 @@
       "apiAvailable": true,
       "apiMinCostPerSecUsd": 0.05,
       "api1080pCostPerSecUsd": 0.2175,
-      "valueScore": 71.7,
+      "valueScore": 71.5,
       "valueScoreBreakdown": {
-        "price_efficiency_score": 23.2,
+        "price_efficiency_score": 23,
         "capability_score": 21.5,
         "flexibility_score": 12,
         "transparency_score": 15
@@ -1374,21 +1374,21 @@
           "name": "Max",
           "isFree": false,
           "isEntryPaid": false,
-          "monthlyPriceUsd": 140,
+          "monthlyPriceUsd": 105,
           "annualMonthlyEquivUsd": 42,
           "annualUpfrontUsd": 504,
-          "annualDiscountPct": 70,
+          "annualDiscountPct": 60,
           "monthlyCredits": 60000,
-          "usdPerCreditMonthly": 0.0023,
+          "usdPerCreditMonthly": 0.0018,
           "usdPerCreditAnnual": 0.0007,
-          "est1080pSecondsPerMonth": 459,
-          "est10sClipsPerMonth": 45,
-          "estMinutesPerMonth": 7.65,
+          "est1080pSecondsPerMonth": 344,
+          "est10sClipsPerMonth": 34,
+          "estMinutesPerMonth": 5.73,
           "watermarkFree": true,
           "commercialRights": true,
           "modelAccessNote": "All video models; slider 40k-100k (60k isolated today; 40k shown at $70/month)",
           "promoNote": "in-app Monthly card sale (Black Friday “UP TO 75% OFF” banner); card does not say “renews at” list; recurring list used as base; sale price is secondary; Yearly 70% off is not the monthly rate; 25% off; 105",
-          "lastVerifiedAt": "2026-11-30"
+          "lastVerifiedAt": "2026-12-09"
         },
         {
           "planSlug": "business",
@@ -1989,9 +1989,9 @@
       "apiAvailable": true,
       "apiMinCostPerSecUsd": 0.034,
       "api1080pCostPerSecUsd": 0.2575,
-      "valueScore": 77.8,
+      "valueScore": 77.5,
       "valueScoreBreakdown": {
-        "price_efficiency_score": 29.3,
+        "price_efficiency_score": 29,
         "capability_score": 21.5,
         "flexibility_score": 12,
         "transparency_score": 15
@@ -2785,7 +2785,7 @@
           "commercialRights": true,
           "modelAccessNote": null,
           "promoNote": "discounted monthly price shown; first-month-only vs recurring NOT stated -> promo; list price used as base; 10.5",
-          "lastVerifiedAt": "2026-12-08"
+          "lastVerifiedAt": "2026-12-09"
         },
         {
           "planSlug": "pro",
@@ -2806,7 +2806,7 @@
           "commercialRights": true,
           "modelAccessNote": null,
           "promoNote": "discounted monthly price shown; first-month-only vs recurring NOT stated -> promo; list price used as base; 38.0",
-          "lastVerifiedAt": "2026-12-08"
+          "lastVerifiedAt": "2026-12-09"
         },
         {
           "planSlug": "master",
@@ -2890,7 +2890,7 @@
           "commercialRights": true,
           "modelAccessNote": "Audio points per month: 100,000",
           "promoNote": "3-month Subscription (10% off): $13.5, Yearly Subscription (20% off): $48",
-          "lastVerifiedAt": "2026-12-08"
+          "lastVerifiedAt": "2026-12-09"
         },
         {
           "planSlug": "scale",
@@ -2911,7 +2911,7 @@
           "commercialRights": true,
           "modelAccessNote": "Audio points per month: 3,300,000",
           "promoNote": "3-month Subscription (10% off): $672, Yearly Subscription (20% off): $2,390",
-          "lastVerifiedAt": "2026-12-08"
+          "lastVerifiedAt": "2026-12-09"
         },
         {
           "planSlug": "business",
@@ -2932,7 +2932,7 @@
           "commercialRights": true,
           "modelAccessNote": "Audio points per month: 20,000,000",
           "promoNote": "3-month Subscription (10% off): $2,697, Yearly Subscription (20% off): $9,590",
-          "lastVerifiedAt": "2026-12-08"
+          "lastVerifiedAt": "2026-12-09"
         }
       ]
     },
@@ -3103,7 +3103,7 @@
       "canonicalUrl": "https://aivideowatch.com/tools/pika-api",
       "websiteUrl": "https://api.dev.pika.art",
       "pricingUrl": "https://api.dev.pika.art/catalog/apis",
-      "verifiedAt": "2026-12-07",
+      "verifiedAt": "2026-12-09",
       "currencyNative": "USD",
       "billingModel": "pay_as_you_go_api",
       "hasFreeTier": false,
@@ -3126,9 +3126,9 @@
       "apiAvailable": true,
       "apiMinCostPerSecUsd": 0.02,
       "api1080pCostPerSecUsd": 0.13,
-      "valueScore": 83,
+      "valueScore": 81.9,
       "valueScoreBreakdown": {
-        "price_efficiency_score": 35,
+        "price_efficiency_score": 33.9,
         "capability_score": 23,
         "flexibility_score": 13,
         "transparency_score": 12
@@ -3159,7 +3159,7 @@
         "multi_model_aggregator": true,
         "upscaling_4k": true
       },
-      "modelsHostedCount": 20,
+      "modelsHostedCount": 21,
       "verdictBluf": "Pika API Club operates on $10.00/mo membership + pay-per-second usage across 55 verified video API endpoints (floor $0.030/s). Verified flagship rates: Kling 4.0 1080p ($0.235/s), Wan 3.0 1080p ($0.130/s), Veo 3.1 1080p ($0.200/s). Ideal for multi-model SaaS developers.",
       "plans": [
         {
@@ -6293,6 +6293,80 @@
       ]
     },
     {
+      "slug": "muapi",
+      "name": "MuAPI",
+      "company": "Vadoo Internet Services Private Limited",
+      "categorySlug": "ai-video-apis",
+      "categoryName": "Pay-Per-Second AI Video APIs",
+      "status": "active",
+      "discontinuedAt": null,
+      "canonicalUrl": "https://aivideowatch.com/tools/muapi",
+      "websiteUrl": "https://muapi.ai/",
+      "pricingUrl": "https://muapi.ai/pricing",
+      "verifiedAt": "2026-12-09",
+      "currencyNative": "USD",
+      "billingModel": "api_payg",
+      "hasFreeTier": false,
+      "freeTierSummary": "Pure pay-as-you-go prepaid USD wallet ($0/mo recurring subscription); credits never expire.",
+      "entryPaidTierName": null,
+      "entryPaidMonthlyUsd": null,
+      "entryPaidAnnualEquivUsd": null,
+      "maxAnnualDiscountPct": null,
+      "hasEntryTierLock": false,
+      "entryTierLockSummary": null,
+      "effectiveCostPerSec720pUsd": 0.116,
+      "effectiveCostPerSec1080pUsd": 0.155,
+      "effectiveCostPerSec4kUsd": 0.4457,
+      "effectiveCostPer10s720pUsd": 1.16,
+      "effectiveCostPer10s1080pUsd": 1.55,
+      "effectiveCostPer10s4kUsd": 4.46,
+      "effectiveCostPerMin720pUsd": 6.96,
+      "effectiveCostPerMin1080pUsd": 9.3,
+      "effectiveCostPerMin4kUsd": 26.74,
+      "apiAvailable": true,
+      "apiMinCostPerSecUsd": 0.023,
+      "api1080pCostPerSecUsd": 0.155,
+      "valueScore": 84.5,
+      "valueScoreBreakdown": {
+        "price_efficiency_score": 28.5,
+        "capability_score": 25,
+        "flexibility_score": 16,
+        "transparency_score": 15
+      },
+      "watermarkFreeTier": "n_a",
+      "watermarkPaidTier": "no",
+      "commercialRightsFree": false,
+      "commercialRightsPaid": true,
+      "creditRolloverPolicy": "payg_wallet",
+      "capabilities": {
+        "max_resolution": "4k",
+        "resolutions_supported": [
+          "360p",
+          "480p",
+          "540p",
+          "720p",
+          "768p",
+          "1080p",
+          "4k"
+        ],
+        "max_clip_duration_sec": 45,
+        "native_audio": true,
+        "lip_sync": true,
+        "text_to_video": true,
+        "image_to_video": true,
+        "video_to_video": true,
+        "camera_control": true,
+        "character_consistency": true,
+        "motion_control": true,
+        "avatars_ugc": true,
+        "multi_model_aggregator": true,
+        "upscaling_4k": true
+      },
+      "modelsHostedCount": 27,
+      "verdictBluf": "MuAPI is a pure pay-as-you-go API gateway ($0/mo base subscription, non-expiring Stripe wallet credits) covering 26 canonical AI video models. Standout value includes Google Veo 3.1 Lite ($0.0375/s 720p, $0.0488/s 1080p), Veo 3.1 Fast ($0.075/s 720p, $0.0975/s 1080p), Gemini Omni 1.2 ($0.023–$0.105/s), and official-parity HappyWan & Wan 3.0 ($0.05/$0.10/$0.20/s), with transparent per-request X-MuAPI-Cost-USD headers and a public /api/v1/models pricing endpoint.",
+      "plans": []
+    },
+    {
       "slug": "deevid",
       "name": "DeeVid AI",
       "company": "DeeVid AI",
@@ -8206,7 +8280,7 @@
       "canonicalUrl": "https://aivideowatch.com/tools/wan",
       "websiteUrl": "https://wan.video",
       "pricingUrl": "https://www.alibabacloud.com/help/en/model-studio/billing",
-      "verifiedAt": "2026-12-08",
+      "verifiedAt": "2026-12-09",
       "currencyNative": "USD",
       "billingModel": "hybrid_sub_and_api",
       "hasFreeTier": true,
@@ -10913,7 +10987,7 @@
       "canonicalUrl": "https://aivideowatch.com/tools/poyo",
       "websiteUrl": "https://poyo.ai/",
       "pricingUrl": "https://poyo.ai/pricing",
-      "verifiedAt": "2026-12-07",
+      "verifiedAt": "2026-12-09",
       "currencyNative": "USD",
       "billingModel": "api_payg",
       "hasFreeTier": false,
@@ -10924,22 +10998,22 @@
       "maxAnnualDiscountPct": null,
       "hasEntryTierLock": false,
       "entryTierLockSummary": null,
-      "effectiveCostPerSec720pUsd": 0.1,
-      "effectiveCostPerSec1080pUsd": 0.2,
-      "effectiveCostPerSec4kUsd": null,
-      "effectiveCostPer10s720pUsd": 1,
-      "effectiveCostPer10s1080pUsd": 2,
-      "effectiveCostPer10s4kUsd": null,
-      "effectiveCostPerMin720pUsd": 6,
-      "effectiveCostPerMin1080pUsd": 12,
-      "effectiveCostPerMin4kUsd": null,
+      "effectiveCostPerSec720pUsd": 0.095,
+      "effectiveCostPerSec1080pUsd": 0.16,
+      "effectiveCostPerSec4kUsd": 0.4425,
+      "effectiveCostPer10s720pUsd": 0.95,
+      "effectiveCostPer10s1080pUsd": 1.6,
+      "effectiveCostPer10s4kUsd": 4.43,
+      "effectiveCostPerMin720pUsd": 5.7,
+      "effectiveCostPerMin1080pUsd": 9.6,
+      "effectiveCostPerMin4kUsd": 26.55,
       "apiAvailable": true,
-      "apiMinCostPerSecUsd": 0.05,
-      "api1080pCostPerSecUsd": 0.2,
-      "valueScore": 82,
+      "apiMinCostPerSecUsd": 0.04,
+      "api1080pCostPerSecUsd": 0.16,
+      "valueScore": 81.7,
       "valueScoreBreakdown": {
-        "price_efficiency_score": 30,
-        "capability_score": 24,
+        "price_efficiency_score": 30.2,
+        "capability_score": 21.5,
         "flexibility_score": 15,
         "transparency_score": 15
       },
@@ -10968,7 +11042,7 @@
         "multi_model_aggregator": true,
         "upscaling_4k": false
       },
-      "modelsHostedCount": 2,
+      "modelsHostedCount": 9,
       "verdictBluf": "PoYo AI operates as a pay-per-second video API ($0/mo base subscription) hosting Alibaba HappyWan (Wan 4.0) at $0.0500/s (480p), $0.1000/s (720p), and $0.2000/s (1080p) with native audio and up to 45s single-pass clips. Verified live on 2026-12-07.",
       "plans": []
     },
