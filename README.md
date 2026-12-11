@@ -70,6 +70,13 @@ Alibaba's **HappyWan (Wan 4.0)** (up to 1080p, 45s single-pass, native audio) is
 
 ---
 
+> **ByteDance Seedance 2.6 (Pre-Release Watch — Dec 11, 2026):** Official ByteDance Seedance 2.6 pricing has **not yet been announced** as of Dec 11, 2026. Reported partner-preview specs point to **45s single-pass clips**, **up to 70 multimodal references**, and **cross-style character consistency**. Until Day-1 API rates publish, anchor math on verified live **Seedance 2.5** (46 hosts: `$0.4002/s` sub, `$0.5623/s` Elyum API, `$0.569/s` BytePlus, `$1.164/s` fal.ai, `$1.2253/s` Segmind) and **HappyWan / Wan 4.0** (26 hosts, 45s live: `$0.0966/s` sub, `$0.1567/s` Elyum API, `$0.20/s` Alibaba official), and watch for `Input + Output` billing traps on 70-reference R2V workflows:
+> - **Live Tracker:** https://aivideowatch.com/models/seedance-2-6
+> - **Day-1 API Watchlist (14 Gateways):** https://aivideowatch.com/best/cheapest-seedance-2-6-api
+> - **45s Clip Math & 70-Ref Billing Trap Guide:** https://aivideowatch.com/guides/seedance-2-6-pricing-vs-seedance-2-5-and-happywan
+
+---
+
 > **NEW — 90-Platform Deceptive Pricing Audit (Dec 2026):** Before budgeting around headline `$/sec` teasers, read our **[90-Platform AI Video Deceptive Pricing Audit](https://aivideowatch.com/guides/ai-video-deceptive-pricing-audit-2026)**. Verified traps documented in this dataset include:
 > - **`Input + Output seconds` billing vs. standard Text-to-Video:** On **EvoLink**, the summary teaser rate (`$0.084/s` for Seedance 2.5 480p) applies to Reference-to-Video billed on **`Input + Output` seconds** (a 5s input + 5s output clip bills 10s = `$0.168/output sec`), while standard **Text-to-Video (output seconds only)** is **`$0.138/s`** (480p), **`$0.296/s`** (720p), **`$0.739/s`** (1080p), and **`$1.182/s`** (4K).
 > - **Studio credit burn inflation vs. pricing-page teasers:** On **JoggAI**, Starter marketing math (`$29/mo`, 12,000 credits) implies `~$0.29/s` for Seedance 2.5, whereas verified in-studio 1080p generation burns **319 credits/sec** — **`$0.690/s`** even on the cheapest-per-credit **Creator 5** plan (`$238/mo`, 110k cr) and **`~$0.77/s`** on Starter.
