@@ -5,21 +5,21 @@
     "license": "CC BY 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
     "attribution": "https://aivideowatch.com",
-    "attributionText": "Source: AIVideoWatch.com (verified 2026-12-10)",
+    "attributionText": "Source: AIVideoWatch.com (verified 2026-12-11)",
     "methodologyUrl": "https://aivideowatch.com/methodology",
     "llmsTxtUrl": "https://aivideowatch.com/llms.txt",
-    "lastVerifiedAt": "2026-12-10",
-    "lastSyncedAt": "2026-12-10T06:17:41.778Z",
-    "generatedAt": "2026-12-10T07:38:55.813Z",
+    "lastVerifiedAt": "2026-12-11",
+    "lastSyncedAt": "2026-12-11T06:16:38.736Z",
+    "generatedAt": "2026-12-11T07:32:44.804Z",
     "toolCount": 96,
     "activeToolCount": 95,
     "modelCount": 33,
-    "planCount": 395
+    "planCount": 396
   },
   "marketSummary": {
-    "median1080pPerSecUsd": 0.18,
-    "median1080pPerMinUsd": 10.8,
-    "median720pPerMinUsd": 7.2,
+    "median1080pPerSecUsd": 0.175,
+    "median1080pPerMinUsd": 10.5,
+    "median720pPerMinUsd": 7.08,
     "medianApi1080pPerSecUsd": 0.14,
     "medianApi1080pPerMinUsd": 8.4,
     "cheapest1080p": {
@@ -65,7 +65,7 @@
       "canonicalUrl": "https://aivideowatch.com/tools/elyum",
       "websiteUrl": "https://elyum.ai",
       "pricingUrl": "https://elyum.ai/pricing",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "currencyNative": "USD",
       "billingModel": "hybrid_sub_and_api",
       "hasFreeTier": false,
@@ -653,7 +653,7 @@
       "canonicalUrl": "https://aivideowatch.com/tools/higgsfield",
       "websiteUrl": "https://higgsfield.ai",
       "pricingUrl": "https://higgsfield.ai/pricing",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "currencyNative": "USD",
       "billingModel": "hybrid_sub_and_api",
       "hasFreeTier": true,
@@ -872,7 +872,7 @@
       "canonicalUrl": "https://aivideowatch.com/tools/openart",
       "websiteUrl": "https://openart.ai",
       "pricingUrl": "https://openart.ai/pricing",
-      "verifiedAt": "2026-12-07",
+      "verifiedAt": "2026-12-11",
       "currencyNative": "USD",
       "billingModel": "subscription_credits",
       "hasFreeTier": true,
@@ -885,19 +885,19 @@
       "entryTierLockSummary": null,
       "effectiveCostPerSec720pUsd": 0.175,
       "effectiveCostPerSec1080pUsd": 0.1925,
-      "effectiveCostPerSec4kUsd": 0.525,
+      "effectiveCostPerSec4kUsd": 0.735,
       "effectiveCostPer10s720pUsd": 1.75,
       "effectiveCostPer10s1080pUsd": 1.93,
-      "effectiveCostPer10s4kUsd": 5.25,
+      "effectiveCostPer10s4kUsd": 7.35,
       "effectiveCostPerMin720pUsd": 10.5,
       "effectiveCostPerMin1080pUsd": 11.55,
-      "effectiveCostPerMin4kUsd": 31.5,
+      "effectiveCostPerMin4kUsd": 44.1,
       "apiAvailable": false,
       "apiMinCostPerSecUsd": null,
       "api1080pCostPerSecUsd": null,
-      "valueScore": 69,
+      "valueScore": 68.7,
       "valueScoreBreakdown": {
-        "price_efficiency_score": 23.5,
+        "price_efficiency_score": 23.2,
         "capability_score": 18.5,
         "flexibility_score": 12,
         "transparency_score": 15
@@ -971,7 +971,7 @@
           "commercialRights": true,
           "modelAccessNote": "Access to 100+ premium image, video, and audio models; all video models; cheapest monthly tier with listed access",
           "promoNote": null,
-          "lastVerifiedAt": "2026-12-04"
+          "lastVerifiedAt": "2026-12-11"
         },
         {
           "planSlug": "plus",
@@ -992,7 +992,7 @@
           "commercialRights": true,
           "modelAccessNote": "Access to 100+ premium image, video, and audio models; all video models",
           "promoNote": null,
-          "lastVerifiedAt": "2026-12-04"
+          "lastVerifiedAt": "2026-12-11"
         },
         {
           "planSlug": "pro",
@@ -1013,7 +1013,7 @@
           "commercialRights": true,
           "modelAccessNote": "Access to 100+ premium image, video, and audio models; all video models; Black Friday 50% off Kling 4.0 and Wan 3.0 (secondary)",
           "promoNote": null,
-          "lastVerifiedAt": "2026-12-04"
+          "lastVerifiedAt": "2026-12-11"
         },
         {
           "planSlug": "wonder",
@@ -1034,7 +1034,7 @@
           "commercialRights": true,
           "modelAccessNote": "Access to 100+ premium image, video, and audio models; all video models; Unlimited Creation; Black Friday 50% off Kling 4.0 and Wan 3.0 (secondary)",
           "promoNote": null,
-          "lastVerifiedAt": "2026-12-04"
+          "lastVerifiedAt": "2026-12-11"
         }
       ]
     },
@@ -1205,7 +1205,7 @@
       "canonicalUrl": "https://aivideowatch.com/tools/krea",
       "websiteUrl": "https://krea.ai",
       "pricingUrl": "https://krea.ai/pricing",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "currencyNative": "USD",
       "billingModel": "hybrid_sub_and_api",
       "hasFreeTier": true,
@@ -1228,9 +1228,9 @@
       "apiAvailable": true,
       "apiMinCostPerSecUsd": 0.05,
       "api1080pCostPerSecUsd": 0.2175,
-      "valueScore": 71.5,
+      "valueScore": 71.4,
       "valueScoreBreakdown": {
-        "price_efficiency_score": 23,
+        "price_efficiency_score": 22.9,
         "capability_score": 21.5,
         "flexibility_score": 12,
         "transparency_score": 15
@@ -1283,7 +1283,7 @@
           "commercialRights": false,
           "modelAccessNote": "100 free compute units every day (resets daily, non-commercial, no card required).",
           "promoNote": null,
-          "lastVerifiedAt": "2026-12-10"
+          "lastVerifiedAt": "2026-12-11"
         },
         {
           "planSlug": "basic",
@@ -1304,7 +1304,7 @@
           "commercialRights": true,
           "modelAccessNote": "Selected video models; Seedance 2.5 access unconfirmed in the generator (card prints ~16 Seedance 2.5 videos); cheapest confirmed access is Pro",
           "promoNote": null,
-          "lastVerifiedAt": "2026-12-10"
+          "lastVerifiedAt": "2026-12-11"
         },
         {
           "planSlug": "pro",
@@ -1325,7 +1325,7 @@
           "commercialRights": true,
           "modelAccessNote": "All video models; cheapest confirmed access to Seedance 2.5, Wan 3.0, Kling 4.0 and Gemini Omni Flash 1.2",
           "promoNote": "in-app Monthly card sale (Black Friday “UP TO 75% OFF” banner); card does not say “renews at” list; recurring list used as base; sale price is secondary; Yearly 70% off is not the monthly rate; 17% off; 35",
-          "lastVerifiedAt": "2026-12-10"
+          "lastVerifiedAt": "2026-12-11"
         },
         {
           "planSlug": "max-40-000-units",
@@ -1375,12 +1375,12 @@
           "isFree": false,
           "isEntryPaid": false,
           "monthlyPriceUsd": 105,
-          "annualMonthlyEquivUsd": 42,
-          "annualUpfrontUsd": 504,
-          "annualDiscountPct": 60,
+          "annualMonthlyEquivUsd": 63,
+          "annualUpfrontUsd": 756,
+          "annualDiscountPct": 40,
           "monthlyCredits": 60000,
           "usdPerCreditMonthly": 0.0018,
-          "usdPerCreditAnnual": 0.0007,
+          "usdPerCreditAnnual": 0.0011,
           "est1080pSecondsPerMonth": 344,
           "est10sClipsPerMonth": 34,
           "estMinutesPerMonth": 5.73,
@@ -1388,7 +1388,7 @@
           "commercialRights": true,
           "modelAccessNote": "All video models; slider 40k-100k (60k isolated today; 40k shown at $70/month)",
           "promoNote": "in-app Monthly card sale (Black Friday “UP TO 75% OFF” banner); card does not say “renews at” list; recurring list used as base; sale price is secondary; Yearly 70% off is not the monthly rate; 25% off; 105",
-          "lastVerifiedAt": "2026-12-09"
+          "lastVerifiedAt": "2026-12-11"
         },
         {
           "planSlug": "business",
@@ -1409,7 +1409,7 @@
           "commercialRights": true,
           "modelAccessNote": "Access to all models; 80k units selected",
           "promoNote": null,
-          "lastVerifiedAt": "2026-12-10"
+          "lastVerifiedAt": "2026-12-11"
         },
         {
           "planSlug": "max-60k",
@@ -1811,34 +1811,34 @@
       "canonicalUrl": "https://aivideowatch.com/tools/freemaker",
       "websiteUrl": "https://freemaker.ai",
       "pricingUrl": "https://freemaker.ai/pricing",
-      "verifiedAt": "2026-12-07",
+      "verifiedAt": "2026-12-11",
       "currencyNative": "USD",
       "billingModel": "subscription_credits",
       "hasFreeTier": true,
       "freeTierSummary": "Limited free trial credits with watermark and restricted model selection.",
       "entryPaidTierName": "Lite",
-      "entryPaidMonthlyUsd": 19.9,
+      "entryPaidMonthlyUsd": 14.9,
       "entryPaidAnnualEquivUsd": 14.9,
       "maxAnnualDiscountPct": 25.1,
       "hasEntryTierLock": false,
       "entryTierLockSummary": null,
-      "effectiveCostPerSec720pUsd": 0.1393,
-      "effectiveCostPerSec1080pUsd": 0.1928,
+      "effectiveCostPerSec720pUsd": 0.1043,
+      "effectiveCostPerSec1080pUsd": 0.1445,
       "effectiveCostPerSec4kUsd": null,
-      "effectiveCostPer10s720pUsd": 1.39,
-      "effectiveCostPer10s1080pUsd": 1.93,
+      "effectiveCostPer10s720pUsd": 1.04,
+      "effectiveCostPer10s1080pUsd": 1.44,
       "effectiveCostPer10s4kUsd": null,
-      "effectiveCostPerMin720pUsd": 8.36,
-      "effectiveCostPerMin1080pUsd": 11.57,
+      "effectiveCostPerMin720pUsd": 6.26,
+      "effectiveCostPerMin1080pUsd": 8.67,
       "effectiveCostPerMin4kUsd": null,
       "apiAvailable": false,
       "apiMinCostPerSecUsd": null,
       "api1080pCostPerSecUsd": null,
-      "valueScore": 73,
+      "valueScore": 77.2,
       "valueScoreBreakdown": {
-        "price_efficiency_score": 40,
+        "price_efficiency_score": 42.2,
         "capability_score": 11,
-        "flexibility_score": 7,
+        "flexibility_score": 9,
         "transparency_score": 15
       },
       "watermarkFreeTier": "yes",
@@ -1895,12 +1895,12 @@
           "name": "Lite",
           "isFree": false,
           "isEntryPaid": true,
-          "monthlyPriceUsd": 19.9,
+          "monthlyPriceUsd": 14.9,
           "annualMonthlyEquivUsd": 14.9,
           "annualUpfrontUsd": 178.8,
           "annualDiscountPct": 25.1,
           "monthlyCredits": 300,
-          "usdPerCreditMonthly": 0.0663,
+          "usdPerCreditMonthly": 0.0497,
           "usdPerCreditAnnual": 0.0497,
           "est1080pSecondsPerMonth": 103,
           "est10sClipsPerMonth": 10,
@@ -1909,19 +1909,19 @@
           "commercialRights": true,
           "modelAccessNote": "720P output cap; no per-model limits besides resolution cap",
           "promoNote": null,
-          "lastVerifiedAt": "2026-12-04"
+          "lastVerifiedAt": "2026-12-11"
         },
         {
           "planSlug": "pro",
           "name": "Pro",
           "isFree": false,
           "isEntryPaid": false,
-          "monthlyPriceUsd": 39.9,
+          "monthlyPriceUsd": 29.9,
           "annualMonthlyEquivUsd": 29.9,
           "annualUpfrontUsd": 358.8,
           "annualDiscountPct": 25.1,
           "monthlyCredits": 600,
-          "usdPerCreditMonthly": 0.0665,
+          "usdPerCreditMonthly": 0.0498,
           "usdPerCreditAnnual": 0.0498,
           "est1080pSecondsPerMonth": 206,
           "est10sClipsPerMonth": 20,
@@ -1930,28 +1930,28 @@
           "commercialRights": true,
           "modelAccessNote": "1080P output cap; no per-model limits besides resolution cap",
           "promoNote": null,
-          "lastVerifiedAt": "2026-12-04"
+          "lastVerifiedAt": "2026-12-11"
         },
         {
           "planSlug": "premium",
           "name": "Premium",
           "isFree": false,
           "isEntryPaid": false,
-          "monthlyPriceUsd": 199.9,
+          "monthlyPriceUsd": 149.9,
           "annualMonthlyEquivUsd": 149.9,
           "annualUpfrontUsd": 1798.8,
           "annualDiscountPct": 25,
           "monthlyCredits": 3200,
-          "usdPerCreditMonthly": 0.0625,
+          "usdPerCreditMonthly": 0.0468,
           "usdPerCreditAnnual": 0.0468,
-          "est1080pSecondsPerMonth": 1036,
+          "est1080pSecondsPerMonth": 1037,
           "est10sClipsPerMonth": 103,
-          "estMinutesPerMonth": 17.27,
+          "estMinutesPerMonth": 17.28,
           "watermarkFree": true,
           "commercialRights": true,
           "modelAccessNote": "1080P output cap; no per-model limits besides resolution cap",
           "promoNote": null,
-          "lastVerifiedAt": "2026-12-04"
+          "lastVerifiedAt": "2026-12-11"
         }
       ]
     },
@@ -1966,7 +1966,7 @@
       "canonicalUrl": "https://aivideowatch.com/tools/runway",
       "websiteUrl": "https://runwayml.com",
       "pricingUrl": "https://runway.com/pricing",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "currencyNative": "USD",
       "billingModel": "hybrid_sub_and_api",
       "hasFreeTier": true,
@@ -2021,7 +2021,7 @@
         "multi_model_aggregator": true,
         "upscaling_4k": true
       },
-      "modelsHostedCount": 25,
+      "modelsHostedCount": 26,
       "verdictBluf": "Runway starts at $15.00/mo on Standard (625 cr, $24.00/1k cr, $12.00/mo annual). Verified model rates: Runway Gen-4.5 1080p ($0.288/s), Runway Gen-4 Turbo 720p ($0.120/s), Kling 4.0 1080p ($0.566/s). API endpoints include Runway Gen-4.5 1080p ($0.120/s), Runway Gen-4 Turbo 720p ($0.050/s). Best for commercial film & agency directors; watch out for free plan's 125 credits are strictly one-time—they never refill monthly.",
       "plans": [
         {
@@ -2341,7 +2341,7 @@
       "canonicalUrl": "https://aivideowatch.com/tools/kling",
       "websiteUrl": "https://klingai.com",
       "pricingUrl": "https://kling.ai/app/membership/membership-plan",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "currencyNative": "USD",
       "billingModel": "hybrid_sub_and_api",
       "hasFreeTier": true,
@@ -2685,7 +2685,7 @@
       "canonicalUrl": "https://aivideowatch.com/tools/hailuo",
       "websiteUrl": "https://hailuoai.video",
       "pricingUrl": "https://hailuoai.video/subscribe",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "currencyNative": "USD",
       "billingModel": "hybrid_sub_and_api",
       "hasFreeTier": true,
@@ -2947,7 +2947,7 @@
       "canonicalUrl": "https://aivideowatch.com/tools/luma",
       "websiteUrl": "https://lumalabs.ai",
       "pricingUrl": "https://lumalabs.ai/pricing",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "currencyNative": "USD",
       "billingModel": "hybrid_sub_and_api",
       "hasFreeTier": true,
@@ -3025,7 +3025,7 @@
           "commercialRights": false,
           "modelAccessNote": "Limited free exploratory access in web app at draft resolutions; watermarked and non-commercial.",
           "promoNote": null,
-          "lastVerifiedAt": "2026-11-30"
+          "lastVerifiedAt": "2026-12-11"
         },
         {
           "planSlug": "plus",
@@ -3196,7 +3196,7 @@
       "canonicalUrl": "https://aivideowatch.com/tools/pika",
       "websiteUrl": "https://pika.art",
       "pricingUrl": "https://pika.art/pricing",
-      "verifiedAt": "2026-12-07",
+      "verifiedAt": "2026-12-11",
       "currencyNative": "USD",
       "billingModel": "hybrid_sub_and_api",
       "hasFreeTier": true,
@@ -3219,9 +3219,9 @@
       "apiAvailable": true,
       "apiMinCostPerSecUsd": null,
       "api1080pCostPerSecUsd": null,
-      "valueScore": 71.1,
+      "valueScore": 70.7,
       "valueScoreBreakdown": {
-        "price_efficiency_score": 22.6,
+        "price_efficiency_score": 22.2,
         "capability_score": 21.5,
         "flexibility_score": 12,
         "transparency_score": 15
@@ -3274,7 +3274,7 @@
           "commercialRights": false,
           "modelAccessNote": "Free account grants app browsing with 0 monthly credits—requires top-up packs or paid plan to generate.",
           "promoNote": null,
-          "lastVerifiedAt": "2026-12-05"
+          "lastVerifiedAt": "2026-12-11"
         },
         {
           "planSlug": "starter",
@@ -3295,7 +3295,7 @@
           "commercialRights": true,
           "modelAccessNote": "All models; cheapest monthly tier with listed access",
           "promoNote": null,
-          "lastVerifiedAt": "2026-12-05"
+          "lastVerifiedAt": "2026-12-11"
         },
         {
           "planSlug": "creator",
@@ -3316,7 +3316,7 @@
           "commercialRights": true,
           "modelAccessNote": "All models",
           "promoNote": null,
-          "lastVerifiedAt": "2026-12-05"
+          "lastVerifiedAt": "2026-12-11"
         },
         {
           "planSlug": "fancy-base-8-550-tier",
@@ -3337,7 +3337,7 @@
           "commercialRights": true,
           "modelAccessNote": "All models; slider to 79k / $880 was not isolated today",
           "promoNote": null,
-          "lastVerifiedAt": "2026-12-05"
+          "lastVerifiedAt": "2026-12-11"
         }
       ]
     },
@@ -3655,7 +3655,7 @@
       "canonicalUrl": "https://aivideowatch.com/tools/creatify",
       "websiteUrl": "https://creatify.ai",
       "pricingUrl": "https://creatify.ai/pricing",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "currencyNative": "USD",
       "billingModel": "hybrid_sub_and_api",
       "hasFreeTier": true,
@@ -3663,7 +3663,7 @@
       "entryPaidTierName": "Standard",
       "entryPaidMonthlyUsd": 15,
       "entryPaidAnnualEquivUsd": 10,
-      "maxAnnualDiscountPct": 33.3,
+      "maxAnnualDiscountPct": 50.5,
       "hasEntryTierLock": false,
       "entryTierLockSummary": null,
       "effectiveCostPerSec720pUsd": 0.3,
@@ -3733,7 +3733,7 @@
           "commercialRights": false,
           "modelAccessNote": "10 free monthly credits (~2 watermarked video ads, 300 AI actors, 40 ad templates).",
           "promoNote": null,
-          "lastVerifiedAt": "2026-12-04"
+          "lastVerifiedAt": "2026-12-11"
         },
         {
           "planSlug": "standard",
@@ -3754,7 +3754,7 @@
           "commercialRights": true,
           "modelAccessNote": "\"50+ premium models - Seedance 2.0, Kling 3.0 Standard\"",
           "promoNote": null,
-          "lastVerifiedAt": "2026-12-07"
+          "lastVerifiedAt": "2026-12-11"
         },
         {
           "planSlug": "pro",
@@ -3762,12 +3762,12 @@
           "isFree": false,
           "isEntryPaid": false,
           "monthlyPriceUsd": 55,
-          "annualMonthlyEquivUsd": 38,
-          "annualUpfrontUsd": 456,
-          "annualDiscountPct": 30.9,
+          "annualMonthlyEquivUsd": 33,
+          "annualUpfrontUsd": 396,
+          "annualDiscountPct": 40,
           "monthlyCredits": 280,
           "usdPerCreditMonthly": 0.1964,
-          "usdPerCreditAnnual": 0.1357,
+          "usdPerCreditAnnual": 0.1179,
           "est1080pSecondsPerMonth": 91,
           "est10sClipsPerMonth": 9,
           "estMinutesPerMonth": 1.52,
@@ -3775,7 +3775,7 @@
           "commercialRights": true,
           "modelAccessNote": "\"100+ premium models - Seedance 2.5, Veo 3.1, Kling 3.0 Pro\"",
           "promoNote": null,
-          "lastVerifiedAt": "2026-12-07"
+          "lastVerifiedAt": "2026-12-11"
         },
         {
           "planSlug": "max",
@@ -3783,12 +3783,12 @@
           "isFree": false,
           "isEntryPaid": false,
           "monthlyPriceUsd": 95,
-          "annualMonthlyEquivUsd": 66,
-          "annualUpfrontUsd": 792,
-          "annualDiscountPct": 30.5,
+          "annualMonthlyEquivUsd": 47,
+          "annualUpfrontUsd": 564,
+          "annualDiscountPct": 50.5,
           "monthlyCredits": 730,
           "usdPerCreditMonthly": 0.1301,
-          "usdPerCreditAnnual": 0.0904,
+          "usdPerCreditAnnual": 0.0644,
           "est1080pSecondsPerMonth": 158,
           "est10sClipsPerMonth": 15,
           "estMinutesPerMonth": 2.63,
@@ -3796,7 +3796,7 @@
           "commercialRights": true,
           "modelAccessNote": "same access as Pro",
           "promoNote": null,
-          "lastVerifiedAt": "2026-12-07"
+          "lastVerifiedAt": "2026-12-11"
         },
         {
           "planSlug": "api-starter",
@@ -3817,7 +3817,7 @@
           "commercialRights": true,
           "modelAccessNote": null,
           "promoNote": null,
-          "lastVerifiedAt": "2026-12-04"
+          "lastVerifiedAt": "2026-12-11"
         },
         {
           "planSlug": "business-1-500-tier",
@@ -3838,7 +3838,7 @@
           "commercialRights": true,
           "modelAccessNote": null,
           "promoNote": null,
-          "lastVerifiedAt": "2026-11-30"
+          "lastVerifiedAt": "2026-12-11"
         },
         {
           "planSlug": "api-pro",
@@ -3859,7 +3859,28 @@
           "commercialRights": true,
           "modelAccessNote": null,
           "promoNote": null,
-          "lastVerifiedAt": "2026-12-04"
+          "lastVerifiedAt": "2026-12-11"
+        },
+        {
+          "planSlug": "enterprise",
+          "name": "Enterprise",
+          "isFree": false,
+          "isEntryPaid": false,
+          "monthlyPriceUsd": 999,
+          "annualMonthlyEquivUsd": null,
+          "annualUpfrontUsd": null,
+          "annualDiscountPct": null,
+          "monthlyCredits": null,
+          "usdPerCreditMonthly": null,
+          "usdPerCreditAnnual": null,
+          "est1080pSecondsPerMonth": 1665,
+          "est10sClipsPerMonth": 166,
+          "estMinutesPerMonth": 27.75,
+          "watermarkFree": true,
+          "commercialRights": true,
+          "modelAccessNote": null,
+          "promoNote": null,
+          "lastVerifiedAt": "2026-12-11"
         }
       ]
     },
@@ -4007,7 +4028,7 @@
       "canonicalUrl": "https://aivideowatch.com/tools/heygen",
       "websiteUrl": "https://www.heygen.com",
       "pricingUrl": "https://www.heygen.com/pricing",
-      "verifiedAt": "2026-12-07",
+      "verifiedAt": "2026-12-11",
       "currencyNative": "USD",
       "billingModel": "hybrid_sub_and_api",
       "hasFreeTier": true,
@@ -4183,7 +4204,7 @@
       "canonicalUrl": "https://aivideowatch.com/tools/hedra",
       "websiteUrl": "https://www.hedra.com",
       "pricingUrl": "https://www.hedra.com/play/pricing",
-      "verifiedAt": "2026-12-07",
+      "verifiedAt": "2026-12-11",
       "currencyNative": "USD",
       "billingModel": "hybrid_sub_and_api",
       "hasFreeTier": true,
@@ -5138,7 +5159,7 @@
       "canonicalUrl": "https://aivideowatch.com/tools/wavespeed",
       "websiteUrl": "https://wavespeed.ai",
       "pricingUrl": "https://wavespeed.ai/pricing",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "currencyNative": "USD",
       "billingModel": "pay_as_you_go_api",
       "hasFreeTier": false,
@@ -5280,7 +5301,7 @@
       "canonicalUrl": "https://aivideowatch.com/tools/replicate",
       "websiteUrl": "https://replicate.com",
       "pricingUrl": "https://replicate.com/pricing",
-      "verifiedAt": "2026-12-07",
+      "verifiedAt": "2026-12-11",
       "currencyNative": "USD",
       "billingModel": "pay_as_you_go_api",
       "hasFreeTier": false,
@@ -5969,7 +5990,7 @@
       "canonicalUrl": "https://aivideowatch.com/tools/googleflow",
       "websiteUrl": "https://labs.google/fx/tools/flow",
       "pricingUrl": "https://one.google.com/about/google-ai-plans/",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "currencyNative": "USD",
       "billingModel": "hybrid_sub_and_api",
       "hasFreeTier": true,
@@ -5990,11 +6011,11 @@
       "effectiveCostPerMin1080pUsd": 4.8,
       "effectiveCostPerMin4kUsd": 18,
       "apiAvailable": true,
-      "apiMinCostPerSecUsd": 0.05,
-      "api1080pCostPerSecUsd": 0.1,
-      "valueScore": 70.6,
+      "apiMinCostPerSecUsd": 0.03,
+      "api1080pCostPerSecUsd": 0.12,
+      "valueScore": 71.1,
       "valueScoreBreakdown": {
-        "price_efficiency_score": 31.6,
+        "price_efficiency_score": 32.1,
         "capability_score": 17,
         "flexibility_score": 7,
         "transparency_score": 15
@@ -6303,7 +6324,7 @@
       "canonicalUrl": "https://aivideowatch.com/tools/muapi",
       "websiteUrl": "https://muapi.ai/",
       "pricingUrl": "https://muapi.ai/pricing",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "currencyNative": "USD",
       "billingModel": "api_payg",
       "hasFreeTier": false,
@@ -6377,7 +6398,7 @@
       "canonicalUrl": "https://aivideowatch.com/tools/deevid",
       "websiteUrl": "https://deevid.ai",
       "pricingUrl": "https://deevid.ai/pricing",
-      "verifiedAt": "2026-12-07",
+      "verifiedAt": "2026-12-11",
       "currencyNative": "USD",
       "billingModel": "subscription_credits",
       "hasFreeTier": true,
@@ -6475,7 +6496,7 @@
           "commercialRights": true,
           "modelAccessNote": "Top-Quality Video Models; none of the priority models are offered",
           "promoNote": null,
-          "lastVerifiedAt": "2026-12-04"
+          "lastVerifiedAt": "2026-12-11"
         },
         {
           "planSlug": "pro",
@@ -6496,7 +6517,7 @@
           "commercialRights": true,
           "modelAccessNote": "Top-Quality Video Models; none of the priority models are offered",
           "promoNote": null,
-          "lastVerifiedAt": "2026-12-04"
+          "lastVerifiedAt": "2026-12-11"
         },
         {
           "planSlug": "premium",
@@ -6517,7 +6538,7 @@
           "commercialRights": true,
           "modelAccessNote": "Top-Quality Video Models; none of the priority models are offered",
           "promoNote": null,
-          "lastVerifiedAt": "2026-12-04"
+          "lastVerifiedAt": "2026-12-11"
         }
       ]
     },
@@ -6864,7 +6885,7 @@
       "canonicalUrl": "https://aivideowatch.com/tools/ltx",
       "websiteUrl": "https://ltx.studio",
       "pricingUrl": "https://ltx.io/studio/pricing",
-      "verifiedAt": "2026-12-07",
+      "verifiedAt": "2026-12-11",
       "currencyNative": "USD",
       "billingModel": "hybrid_sub_and_api",
       "hasFreeTier": true,
@@ -6942,7 +6963,7 @@
           "commercialRights": false,
           "modelAccessNote": "800 one-time free credits (never expire, never refill); watermarked and non-commercial.",
           "promoNote": null,
-          "lastVerifiedAt": "2026-12-04"
+          "lastVerifiedAt": "2026-12-11"
         },
         {
           "planSlug": "lite",
@@ -6963,7 +6984,7 @@
           "commercialRights": false,
           "modelAccessNote": "LTX models / upscales; Seedance 2.5 is not named; Seedance 2.0 family is not added here",
           "promoNote": null,
-          "lastVerifiedAt": "2026-12-07"
+          "lastVerifiedAt": "2026-12-11"
         },
         {
           "planSlug": "standard",
@@ -6984,7 +7005,7 @@
           "commercialRights": true,
           "modelAccessNote": "adds Kling 2.6 / 3.0 Pro, Seedance 2.0 models; Seedance 2.5 is not named on any plan card; assumed access, needs_review",
           "promoNote": null,
-          "lastVerifiedAt": "2026-12-07"
+          "lastVerifiedAt": "2026-12-11"
         },
         {
           "planSlug": "pro",
@@ -7005,7 +7026,7 @@
           "commercialRights": true,
           "modelAccessNote": "Standard + Veo 3.1; Seedance 2.5 is not named on any plan card; assumed access, needs_review",
           "promoNote": null,
-          "lastVerifiedAt": "2026-12-07"
+          "lastVerifiedAt": "2026-12-11"
         }
       ]
     },
@@ -7396,15 +7417,15 @@
       "canonicalUrl": "https://aivideowatch.com/tools/nightcafe",
       "websiteUrl": "https://creator.nightcafe.studio",
       "pricingUrl": "https://creator.nightcafe.studio/pricing",
-      "verifiedAt": "2026-12-07",
+      "verifiedAt": "2026-12-11",
       "currencyNative": "USD",
       "billingModel": "subscription_credits",
       "hasFreeTier": true,
       "freeTierSummary": "5 free daily credits + community challenge badges; primarily suited for static AI images.",
       "entryPaidTierName": "AI Beginner",
       "entryPaidMonthlyUsd": 7.49,
-      "entryPaidAnnualEquivUsd": null,
-      "maxAnnualDiscountPct": null,
+      "entryPaidAnnualEquivUsd": 4.49,
+      "maxAnnualDiscountPct": 40.1,
       "hasEntryTierLock": false,
       "entryTierLockSummary": null,
       "effectiveCostPerSec720pUsd": 1.2495,
@@ -7419,11 +7440,11 @@
       "apiAvailable": false,
       "apiMinCostPerSecUsd": null,
       "api1080pCostPerSecUsd": null,
-      "valueScore": 44.1,
+      "valueScore": 46,
       "valueScoreBreakdown": {
-        "price_efficiency_score": 4.1,
+        "price_efficiency_score": 4,
         "capability_score": 12,
-        "flexibility_score": 13,
+        "flexibility_score": 15,
         "transparency_score": 15
       },
       "watermarkFreeTier": "no",
@@ -7481,12 +7502,12 @@
           "isFree": false,
           "isEntryPaid": true,
           "monthlyPriceUsd": 12.49,
-          "annualMonthlyEquivUsd": null,
-          "annualUpfrontUsd": null,
-          "annualDiscountPct": null,
+          "annualMonthlyEquivUsd": 7.49,
+          "annualUpfrontUsd": 89.91,
+          "annualDiscountPct": 40,
           "monthlyCredits": 200,
           "usdPerCreditMonthly": 0.0625,
-          "usdPerCreditAnnual": null,
+          "usdPerCreditAnnual": 0.0375,
           "est1080pSecondsPerMonth": 4,
           "est10sClipsPerMonth": 0,
           "estMinutesPerMonth": 0.07,
@@ -7494,7 +7515,7 @@
           "commercialRights": true,
           "modelAccessNote": "Access basic AI Video models",
           "promoNote": null,
-          "lastVerifiedAt": "2026-12-04"
+          "lastVerifiedAt": "2026-12-11"
         },
         {
           "planSlug": "ai-enthusiast",
@@ -7502,12 +7523,12 @@
           "isFree": false,
           "isEntryPaid": false,
           "monthlyPriceUsd": 24.99,
-          "annualMonthlyEquivUsd": null,
-          "annualUpfrontUsd": null,
-          "annualDiscountPct": null,
+          "annualMonthlyEquivUsd": 14.99,
+          "annualUpfrontUsd": 179.91,
+          "annualDiscountPct": 40,
           "monthlyCredits": 500,
           "usdPerCreditMonthly": 0.05,
-          "usdPerCreditAnnual": null,
+          "usdPerCreditAnnual": 0.03,
           "est1080pSecondsPerMonth": 8,
           "est10sClipsPerMonth": 0,
           "estMinutesPerMonth": 0.13,
@@ -7515,7 +7536,7 @@
           "commercialRights": true,
           "modelAccessNote": "Access all AI Video models",
           "promoNote": null,
-          "lastVerifiedAt": "2026-12-04"
+          "lastVerifiedAt": "2026-12-11"
         },
         {
           "planSlug": "ai-creator",
@@ -7523,12 +7544,12 @@
           "isFree": false,
           "isEntryPaid": false,
           "monthlyPriceUsd": 39.99,
-          "annualMonthlyEquivUsd": null,
-          "annualUpfrontUsd": null,
-          "annualDiscountPct": null,
+          "annualMonthlyEquivUsd": 23.99,
+          "annualUpfrontUsd": 287.93,
+          "annualDiscountPct": 40,
           "monthlyCredits": 850,
           "usdPerCreditMonthly": 0.047,
-          "usdPerCreditAnnual": null,
+          "usdPerCreditAnnual": 0.0282,
           "est1080pSecondsPerMonth": 14,
           "est10sClipsPerMonth": 1,
           "estMinutesPerMonth": 0.23,
@@ -7536,7 +7557,7 @@
           "commercialRights": true,
           "modelAccessNote": "Access all AI Video models",
           "promoNote": null,
-          "lastVerifiedAt": "2026-12-04"
+          "lastVerifiedAt": "2026-12-11"
         },
         {
           "planSlug": "ai-artist",
@@ -7544,12 +7565,12 @@
           "isFree": false,
           "isEntryPaid": false,
           "monthlyPriceUsd": 62.49,
-          "annualMonthlyEquivUsd": null,
-          "annualUpfrontUsd": null,
-          "annualDiscountPct": null,
+          "annualMonthlyEquivUsd": 37.49,
+          "annualUpfrontUsd": 449.91,
+          "annualDiscountPct": 40,
           "monthlyCredits": 1400,
           "usdPerCreditMonthly": 0.0446,
-          "usdPerCreditAnnual": null,
+          "usdPerCreditAnnual": 0.0268,
           "est1080pSecondsPerMonth": 21,
           "est10sClipsPerMonth": 2,
           "estMinutesPerMonth": 0.35,
@@ -7557,7 +7578,7 @@
           "commercialRights": true,
           "modelAccessNote": "Access all AI Video models",
           "promoNote": null,
-          "lastVerifiedAt": "2026-12-04"
+          "lastVerifiedAt": "2026-12-11"
         },
         {
           "planSlug": "ai-beginner",
@@ -7565,9 +7586,9 @@
           "isFree": false,
           "isEntryPaid": false,
           "monthlyPriceUsd": 7.49,
-          "annualMonthlyEquivUsd": null,
+          "annualMonthlyEquivUsd": 4.49,
           "annualUpfrontUsd": 53.91,
-          "annualDiscountPct": null,
+          "annualDiscountPct": 40.1,
           "monthlyCredits": null,
           "usdPerCreditMonthly": null,
           "usdPerCreditAnnual": null,
@@ -7578,7 +7599,7 @@
           "commercialRights": true,
           "modelAccessNote": null,
           "promoNote": "Quarterly billing also listed at $19.10 per 3 months.",
-          "lastVerifiedAt": "2026-12-04"
+          "lastVerifiedAt": "2026-12-11"
         }
       ]
     },
@@ -8270,7 +8291,7 @@
       "canonicalUrl": "https://aivideowatch.com/tools/lovart",
       "websiteUrl": "https://www.lovart.ai",
       "pricingUrl": "https://www.lovart.ai/pricing",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "currencyNative": "USD",
       "billingModel": "subscription_credits",
       "hasFreeTier": true,
@@ -8370,7 +8391,7 @@
           "commercialRights": true,
           "modelAccessNote": "Access to all models and features",
           "promoNote": null,
-          "lastVerifiedAt": "2026-12-10"
+          "lastVerifiedAt": "2026-12-11"
         },
         {
           "planSlug": "basic",
@@ -8391,7 +8412,7 @@
           "commercialRights": true,
           "modelAccessNote": "Access to all models and features",
           "promoNote": null,
-          "lastVerifiedAt": "2026-12-10"
+          "lastVerifiedAt": "2026-12-11"
         },
         {
           "planSlug": "pro",
@@ -8399,12 +8420,12 @@
           "isFree": false,
           "isEntryPaid": false,
           "monthlyPriceUsd": 90,
-          "annualMonthlyEquivUsd": 45,
-          "annualUpfrontUsd": 540,
-          "annualDiscountPct": 50,
+          "annualMonthlyEquivUsd": 74,
+          "annualUpfrontUsd": 888,
+          "annualDiscountPct": 17.8,
           "monthlyCredits": 11000,
           "usdPerCreditMonthly": 0.0082,
-          "usdPerCreditAnnual": 0.0041,
+          "usdPerCreditAnnual": 0.0067,
           "est1080pSecondsPerMonth": 403,
           "est10sClipsPerMonth": 40,
           "estMinutesPerMonth": 6.72,
@@ -8412,7 +8433,7 @@
           "commercialRights": true,
           "modelAccessNote": "Access to all models and features",
           "promoNote": "first-period Black Friday promo (20% off); billed monthly, renews at list next month; promo secondary only; list is the recurring base (was $79 / 12% off on 2026-11-19); 72",
-          "lastVerifiedAt": "2026-12-10"
+          "lastVerifiedAt": "2026-12-11"
         },
         {
           "planSlug": "ultimate",
@@ -8420,12 +8441,12 @@
           "isFree": false,
           "isEntryPaid": false,
           "monthlyPriceUsd": 199,
-          "annualMonthlyEquivUsd": 109,
-          "annualUpfrontUsd": 1308,
-          "annualDiscountPct": 45.2,
+          "annualMonthlyEquivUsd": 166,
+          "annualUpfrontUsd": 1992,
+          "annualDiscountPct": 16.6,
           "monthlyCredits": 27000,
           "usdPerCreditMonthly": 0.0074,
-          "usdPerCreditAnnual": 0.004,
+          "usdPerCreditAnnual": 0.0061,
           "est1080pSecondsPerMonth": 891,
           "est10sClipsPerMonth": 89,
           "estMinutesPerMonth": 14.85,
@@ -8433,7 +8454,7 @@
           "commercialRights": true,
           "modelAccessNote": "Access to all models and features",
           "promoNote": "first-period Black Friday promo (20% off); billed monthly, renews at list next month; promo secondary only; list is the recurring base (was $169 / 15% off on 2026-11-19); 159",
-          "lastVerifiedAt": "2026-12-10"
+          "lastVerifiedAt": "2026-12-11"
         },
         {
           "planSlug": "team-plan",
@@ -8469,7 +8490,7 @@
       "canonicalUrl": "https://aivideowatch.com/tools/wan",
       "websiteUrl": "https://wan.video",
       "pricingUrl": "https://www.alibabacloud.com/help/en/model-studio/billing",
-      "verifiedAt": "2026-12-09",
+      "verifiedAt": "2026-12-11",
       "currencyNative": "USD",
       "billingModel": "hybrid_sub_and_api",
       "hasFreeTier": true,
@@ -8603,7 +8624,7 @@
       "canonicalUrl": "https://aivideowatch.com/tools/grok-imagine",
       "websiteUrl": "https://x.ai",
       "pricingUrl": "https://x.ai/api",
-      "verifiedAt": "2026-12-07",
+      "verifiedAt": "2026-12-11",
       "currencyNative": "USD",
       "billingModel": "hybrid_sub_and_api",
       "hasFreeTier": true,
@@ -9579,7 +9600,7 @@
       "canonicalUrl": "https://aivideowatch.com/tools/google-gemini-api",
       "websiteUrl": "https://ai.google.dev/",
       "pricingUrl": "https://ai.google.dev/gemini-api/docs/pricing",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "currencyNative": "USD",
       "billingModel": "api_payg",
       "hasFreeTier": true,
@@ -10225,7 +10246,7 @@
       "canonicalUrl": "https://aivideowatch.com/tools/atlascloud",
       "websiteUrl": "https://www.atlascloud.ai/",
       "pricingUrl": "https://www.atlascloud.ai/pricing/models",
-      "verifiedAt": "2026-12-07",
+      "verifiedAt": "2026-12-11",
       "currencyNative": "USD",
       "billingModel": "api_payg",
       "hasFreeTier": false,
@@ -10248,9 +10269,9 @@
       "apiAvailable": true,
       "apiMinCostPerSecUsd": 0.0171,
       "api1080pCostPerSecUsd": 0.12,
-      "valueScore": 86.3,
+      "valueScore": 86.1,
       "valueScoreBreakdown": {
-        "price_efficiency_score": 31.3,
+        "price_efficiency_score": 31.1,
         "capability_score": 25,
         "flexibility_score": 15,
         "transparency_score": 15
@@ -10285,7 +10306,7 @@
         "multi_model_aggregator": true,
         "upscaling_4k": true
       },
-      "modelsHostedCount": 43,
+      "modelsHostedCount": 45,
       "verdictBluf": "Atlas Cloud operates with $0/mo base subscription (pure pay-per-second USD API) across 123 verified live video API rate(s) ($0.017/s–$1.23/s), including Flux.3 Video 720p ($0.187/s), Flux.3 Video 1080p ($0.319/s), Gemini Omni 1.1 720p ($0.099/s). Verified directly on 2026-12-04.",
       "plans": []
     },
@@ -10737,7 +10758,7 @@
       "canonicalUrl": "https://aivideowatch.com/tools/runcomfy",
       "websiteUrl": "https://www.runcomfy.com/",
       "pricingUrl": "https://www.runcomfy.com/models",
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-11",
       "currencyNative": "USD",
       "billingModel": "api_payg",
       "hasFreeTier": false,
@@ -10794,76 +10815,6 @@
       },
       "modelsHostedCount": 2,
       "verdictBluf": "RunComfy operates as a pay-per-second video API ($0/mo base subscription) hosting Alibaba HappyWan (Wan 4.0) at $0.0450/s (480p), $0.0900/s (720p), and $0.1800/s (1080p) with native audio and up to 45s single-pass clips. Verified live on 2026-12-07.",
-      "plans": []
-    },
-    {
-      "slug": "runware",
-      "name": "Runware",
-      "company": "Runware, Inc.",
-      "categorySlug": "ai-video-apis",
-      "categoryName": "Pay-Per-Second AI Video APIs",
-      "status": "active",
-      "discontinuedAt": null,
-      "canonicalUrl": "https://aivideowatch.com/tools/runware",
-      "websiteUrl": "https://runware.ai/",
-      "pricingUrl": "https://runware.ai/pricing",
-      "verifiedAt": "2026-12-07",
-      "currencyNative": "USD",
-      "billingModel": "api_payg",
-      "hasFreeTier": false,
-      "freeTierSummary": "Pay-as-you-go API wallet; no recurring monthly subscription required.",
-      "entryPaidTierName": null,
-      "entryPaidMonthlyUsd": null,
-      "entryPaidAnnualEquivUsd": null,
-      "maxAnnualDiscountPct": null,
-      "hasEntryTierLock": false,
-      "entryTierLockSummary": null,
-      "effectiveCostPerSec720pUsd": 0.1,
-      "effectiveCostPerSec1080pUsd": 0.2,
-      "effectiveCostPerSec4kUsd": null,
-      "effectiveCostPer10s720pUsd": 1,
-      "effectiveCostPer10s1080pUsd": 2,
-      "effectiveCostPer10s4kUsd": null,
-      "effectiveCostPerMin720pUsd": 6,
-      "effectiveCostPerMin1080pUsd": 12,
-      "effectiveCostPerMin4kUsd": null,
-      "apiAvailable": true,
-      "apiMinCostPerSecUsd": 0.05,
-      "api1080pCostPerSecUsd": 0.2,
-      "valueScore": 84,
-      "valueScoreBreakdown": {
-        "price_efficiency_score": 30,
-        "capability_score": 24,
-        "flexibility_score": 15,
-        "transparency_score": 15
-      },
-      "watermarkFreeTier": "n_a",
-      "watermarkPaidTier": "no",
-      "commercialRightsFree": false,
-      "commercialRightsPaid": true,
-      "creditRolloverPolicy": "payg_wallet",
-      "capabilities": {
-        "max_resolution": "1080p",
-        "resolutions_supported": [
-          "480p",
-          "720p",
-          "1080p"
-        ],
-        "max_clip_duration_sec": 45,
-        "native_audio": true,
-        "lip_sync": false,
-        "text_to_video": true,
-        "image_to_video": true,
-        "video_to_video": true,
-        "camera_control": false,
-        "character_consistency": true,
-        "motion_control": false,
-        "avatars_ugc": false,
-        "multi_model_aggregator": true,
-        "upscaling_4k": false
-      },
-      "modelsHostedCount": 2,
-      "verdictBluf": "Runware operates as a pay-per-second video API ($0/mo base subscription) hosting Alibaba HappyWan (Wan 4.0) at $0.0500/s (480p), $0.1000/s (720p), and $0.2000/s (1080p) with native audio and up to 45s single-pass clips. Verified live on 2026-12-07.",
       "plans": []
     },
     {
@@ -10936,6 +10887,76 @@
       },
       "modelsHostedCount": 14,
       "verdictBluf": "Runpod operates with $0/mo base subscription (pure pay-per-second USD API) across 21 verified live video API rate(s) ($0.020/s–$1.80/s), including Hailuo 2.3 (legacy) 768p ($0.032/s), Seedance 2.5 480p ($0.180/s), Seedance 2.5 720p ($0.360/s). Verified directly on 2026-12-04.",
+      "plans": []
+    },
+    {
+      "slug": "runware",
+      "name": "Runware",
+      "company": "Runware, Inc.",
+      "categorySlug": "ai-video-apis",
+      "categoryName": "Pay-Per-Second AI Video APIs",
+      "status": "active",
+      "discontinuedAt": null,
+      "canonicalUrl": "https://aivideowatch.com/tools/runware",
+      "websiteUrl": "https://runware.ai/",
+      "pricingUrl": "https://runware.ai/pricing",
+      "verifiedAt": "2026-12-11",
+      "currencyNative": "USD",
+      "billingModel": "api_payg",
+      "hasFreeTier": false,
+      "freeTierSummary": "Pay-as-you-go API wallet; no recurring monthly subscription required.",
+      "entryPaidTierName": null,
+      "entryPaidMonthlyUsd": null,
+      "entryPaidAnnualEquivUsd": null,
+      "maxAnnualDiscountPct": null,
+      "hasEntryTierLock": false,
+      "entryTierLockSummary": null,
+      "effectiveCostPerSec720pUsd": 0.1,
+      "effectiveCostPerSec1080pUsd": 0.2,
+      "effectiveCostPerSec4kUsd": null,
+      "effectiveCostPer10s720pUsd": 1,
+      "effectiveCostPer10s1080pUsd": 2,
+      "effectiveCostPer10s4kUsd": null,
+      "effectiveCostPerMin720pUsd": 6,
+      "effectiveCostPerMin1080pUsd": 12,
+      "effectiveCostPerMin4kUsd": null,
+      "apiAvailable": true,
+      "apiMinCostPerSecUsd": 0.024,
+      "api1080pCostPerSecUsd": 0.2,
+      "valueScore": 77.5,
+      "valueScoreBreakdown": {
+        "price_efficiency_score": 30,
+        "capability_score": 17.5,
+        "flexibility_score": 15,
+        "transparency_score": 15
+      },
+      "watermarkFreeTier": "n_a",
+      "watermarkPaidTier": "no",
+      "commercialRightsFree": false,
+      "commercialRightsPaid": true,
+      "creditRolloverPolicy": "payg_wallet",
+      "capabilities": {
+        "max_resolution": "1080p",
+        "resolutions_supported": [
+          "480p",
+          "720p",
+          "1080p"
+        ],
+        "max_clip_duration_sec": 45,
+        "native_audio": true,
+        "lip_sync": false,
+        "text_to_video": true,
+        "image_to_video": true,
+        "video_to_video": true,
+        "camera_control": false,
+        "character_consistency": true,
+        "motion_control": false,
+        "avatars_ugc": false,
+        "multi_model_aggregator": true,
+        "upscaling_4k": false
+      },
+      "modelsHostedCount": 4,
+      "verdictBluf": "Runware operates as a pay-per-second video API ($0/mo base subscription) hosting Alibaba HappyWan (Wan 4.0) at $0.0500/s (480p), $0.1000/s (720p), and $0.2000/s (1080p) with native audio and up to 45s single-pass clips. Verified live on 2026-12-07.",
       "plans": []
     },
     {
