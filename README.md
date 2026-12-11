@@ -21,7 +21,7 @@ A standalone, zero-dependency **Model Context Protocol (MCP) stdio server** ([`m
 Every rate is normalized from platform credit packs, subscription tiers, and pay-per-second APIs into comparable **`$/second`**, **`$/10s clip`**, **`$/30s clip`**, and **real-world usable clip costs** (accounting for the industry-standard **2.5× to 3× retry tax** required to land one production-ready take).
 
 <!-- SYNC:STATS_START -->
-> **Last Verified:** `2026-12-11` · **Platforms:** `96` (`95` active, `1` discontinued archived) · **Canonical Models:** `33` · **Subscription Tiers:** `396` · **Verified Calculator Rates:** `2,191` (`1,887` canonical model offers)
+> **Last Verified:** `2026-12-11` · **Platforms:** `96` (`95` active, `1` discontinued archived) · **Canonical Models:** `34` · **Subscription Tiers:** `396` · **Verified Calculator Rates:** `2,191` (`1,887` canonical model offers)
 >
 > **Market Medians (1080p):** `$10.50/min` subscription · `$8.40/min` direct API · **Peak Same-Model Arbitrage Spread:** `19.0× (Google Veo 3.1 720p)` · **License:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 <!-- SYNC:STATS_END -->
@@ -304,6 +304,7 @@ Explore custom clip lengths, retry multipliers, and resolution overrides on the 
 | [OpenAI Sora 2 (Discontinued)](https://aivideowatch.com/models/sora-2) | OpenAI | 1080p · 20s | 4 | PixVerse ($0.100/s) | Krea ($0.100/s) | $1.00 / $3.00 | 1.7× |
 | [Runway Gen-4.5](https://aivideowatch.com/models/runway-gen-4-5) | Runway | 1080p · 10s | 4 | Picsart ($0.120/s) | Runway ($0.120/s) | $1.20 / $3.60 | 2.4× |
 | [Pika 2.5](https://aivideowatch.com/models/pika-2-5) | Pika Labs | 1080p · 10s | 2 | Pika ($0.150/s) | Pika API Club ($0.060/s) | $1.50 / $4.50 | 2.5× |
+| [Seedance 2.6](https://aivideowatch.com/models/seedance-2-6) | ByteDance | 4K · 45s | 0 | — | — | — | — |
 <!-- SYNC:ALL_MODELS_TABLE_END -->
 
 *\*Seedance 2.5 Flash maxes out at 720p (`$0.0665/s` 480p API / `$0.0759/s` 480p sub; `$0.1496/s` 720p API / `$0.1518/s` 720p sub on Elyum AI).*

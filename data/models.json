@@ -6,8 +6,8 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
     "attribution": "https://aivideowatch.com",
     "lastVerifiedAt": "2026-12-11",
-    "modelCount": 33,
-    "generatedAt": "2026-12-11T07:32:45.157Z"
+    "modelCount": 34,
+    "generatedAt": "2026-12-11T15:58:51.578Z"
   },
   "models": [
     {
@@ -9258,6 +9258,45 @@
           "lastVerifiedAt": "2026-12-09"
         }
       ]
+    },
+    {
+      "slug": "seedance-2-6",
+      "name": "Seedance 2.6",
+      "mediaType": "video",
+      "billingUnit": "per_second",
+      "modelNorm": "Seedance 2.6",
+      "creatorCompany": "ByteDance",
+      "family": "Seedance",
+      "isKeyModel": true,
+      "status": "active",
+      "maxResolution": "4k",
+      "resolutions": [
+        "480p",
+        "720p",
+        "1080p",
+        "4k"
+      ],
+      "maxDurationSec": 45,
+      "nativeAudio": true,
+      "releaseYear": 2026,
+      "canonicalUrl": "https://aivideowatch.com/models/seedance-2-6",
+      "platformCount": 0,
+      "retailPlatformCount": 0,
+      "apiPlatformCount": 0,
+      "cheapestRetailPpsUsd": null,
+      "cheapestRetailPerMinUsd": null,
+      "cheapestRetailToolSlug": null,
+      "cheapestRetailToolName": null,
+      "medianRetailPpsUsd": null,
+      "maxRetailPpsUsd": null,
+      "cheapestApiPpsUsd": null,
+      "cheapestApiPerMinUsd": null,
+      "cheapestApiToolSlug": null,
+      "cheapestApiToolName": null,
+      "arbitrageSpreadMultiple": null,
+      "spreadPct": null,
+      "retailOffers": [],
+      "apiOffers": []
     },
     {
       "slug": "veo-3-1",
