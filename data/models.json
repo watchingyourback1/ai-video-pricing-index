@@ -16,7 +16,7 @@
       "recentPercent": 64.2
     },
     "modelCount": 35,
-    "generatedAt": "2026-12-12T06:28:13.202Z"
+    "generatedAt": "2026-12-12T06:36:04.157Z"
   },
   "models": [
     {
@@ -13474,8 +13474,10 @@
           "toolSlug": "picsart",
           "priceEvidence": {
             "urls": [
-              "https://picsart.com/api-platform/models/kling-v4"
-            ]
+              "https://api.picsart.com/pricing-management/model-pricing"
+            ],
+            "checked": "2026-12-12T06:33:08.510Z",
+            "conflict": false
           },
           "toolName": "Picsart",
           "resolution": "720p",
@@ -13897,8 +13899,10 @@
           "toolSlug": "picsart",
           "priceEvidence": {
             "urls": [
-              "https://picsart.com/api-platform/models/kling-v4"
-            ]
+              "https://api.picsart.com/pricing-management/model-pricing"
+            ],
+            "checked": "2026-12-12T06:33:08.510Z",
+            "conflict": false
           },
           "toolName": "Picsart",
           "resolution": "1080p",
@@ -14099,7 +14103,9 @@
           "priceEvidence": {
             "urls": [
               "https://kling.ai/document-api/pricing/base/video.md"
-            ]
+            ],
+            "checked": "2026-12-12T06:33:07.732Z",
+            "conflict": false
           },
           "toolName": "Kling AI",
           "resolution": "4k",
@@ -14134,8 +14140,10 @@
           "toolSlug": "fal",
           "priceEvidence": {
             "urls": [
-              "https://fal.run/kling/v4/text-to-video"
-            ]
+              "https://fal.ai/api/models"
+            ],
+            "checked": "2026-12-12T06:33:08.384Z",
+            "conflict": false
           },
           "toolName": "fal.ai",
           "resolution": "4k",
@@ -20252,8 +20260,10 @@
           "toolSlug": "fal",
           "priceEvidence": {
             "urls": [
-              "https://fal.run/alibaba/wan-3.0/text-to-video"
-            ]
+              "https://fal.ai/api/models"
+            ],
+            "checked": "2026-12-12T06:33:08.384Z",
+            "conflict": false
           },
           "toolName": "fal.ai",
           "resolution": "480p",
@@ -20542,8 +20552,10 @@
           "toolSlug": "fal",
           "priceEvidence": {
             "urls": [
-              "https://fal.run/alibaba/wan-3.0/text-to-video"
-            ]
+              "https://fal.ai/api/models"
+            ],
+            "checked": "2026-12-12T06:33:08.384Z",
+            "conflict": false
           },
           "toolName": "fal.ai",
           "resolution": "720p",
@@ -20926,8 +20938,10 @@
           "toolSlug": "fal",
           "priceEvidence": {
             "urls": [
-              "https://fal.run/alibaba/wan-3.0/text-to-video"
-            ]
+              "https://fal.ai/api/models"
+            ],
+            "checked": "2026-12-12T06:33:08.384Z",
+            "conflict": false
           },
           "toolName": "fal.ai",
           "resolution": "1080p",
@@ -33839,8 +33853,10 @@
           "toolSlug": "fal",
           "priceEvidence": {
             "urls": [
-              "https://fal.ai/models/minimax/h3/text-to-video"
-            ]
+              "https://fal.ai/api/models"
+            ],
+            "checked": "2026-12-12T06:33:08.384Z",
+            "conflict": false
           },
           "toolName": "fal.ai",
           "resolution": "480p",
@@ -33913,8 +33929,10 @@
           "toolSlug": "fal",
           "priceEvidence": {
             "urls": [
-              "https://fal.ai/models/minimax/h3/text-to-video"
-            ]
+              "https://fal.ai/api/models"
+            ],
+            "checked": "2026-12-12T06:33:08.384Z",
+            "conflict": false
           },
           "toolName": "fal.ai",
           "resolution": "768p",
@@ -34351,8 +34369,10 @@
           "toolSlug": "fal",
           "priceEvidence": {
             "urls": [
-              "https://fal.ai/models/minimax/h3/text-to-video"
-            ]
+              "https://fal.ai/api/models"
+            ],
+            "checked": "2026-12-12T06:33:08.384Z",
+            "conflict": false
           },
           "toolName": "fal.ai",
           "resolution": "2k",
@@ -34537,8 +34557,10 @@
           "toolSlug": "fal",
           "priceEvidence": {
             "urls": [
-              "https://fal.ai/models/minimax/h3/text-to-video"
-            ]
+              "https://fal.ai/api/models"
+            ],
+            "checked": "2026-12-12T06:33:08.384Z",
+            "conflict": false
           },
           "toolName": "fal.ai",
           "resolution": "4k",
@@ -36311,7 +36333,9 @@
           "priceEvidence": {
             "urls": [
               "https://kling.ai/document-api/pricing/base/video.md"
-            ]
+            ],
+            "checked": "2026-12-12T06:33:07.732Z",
+            "conflict": false
           },
           "toolName": "Kling AI",
           "resolution": "720p",
@@ -36605,7 +36629,9 @@
           "priceEvidence": {
             "urls": [
               "https://kling.ai/document-api/pricing/base/video.md"
-            ]
+            ],
+            "checked": "2026-12-12T06:33:07.732Z",
+            "conflict": false
           },
           "toolName": "Kling AI",
           "resolution": "1080p",
@@ -36713,7 +36739,9 @@
           "priceEvidence": {
             "urls": [
               "https://kling.ai/document-api/pricing/base/video.md"
-            ]
+            ],
+            "checked": "2026-12-12T06:33:07.732Z",
+            "conflict": false
           },
           "toolName": "Kling AI",
           "resolution": "720p",
@@ -36897,7 +36925,9 @@
           "priceEvidence": {
             "urls": [
               "https://kling.ai/document-api/pricing/base/video.md"
-            ]
+            ],
+            "checked": "2026-12-12T06:33:07.732Z",
+            "conflict": false
           },
           "toolName": "Kling AI",
           "resolution": "1080p",
@@ -37115,7 +37145,9 @@
           "priceEvidence": {
             "urls": [
               "https://kling.ai/document-api/pricing/base/video.md"
-            ]
+            ],
+            "checked": "2026-12-12T06:33:07.732Z",
+            "conflict": false
           },
           "toolName": "Kling AI",
           "resolution": "4k",
@@ -37133,7 +37165,9 @@
           "priceEvidence": {
             "urls": [
               "https://kling.ai/document-api/pricing/base/video.md"
-            ]
+            ],
+            "checked": "2026-12-12T06:33:07.732Z",
+            "conflict": false
           },
           "toolName": "Kling AI",
           "resolution": "4k",
@@ -41394,7 +41428,9 @@
           "priceEvidence": {
             "urls": [
               "https://runware.ai/pricing"
-            ]
+            ],
+            "checked": "2026-12-12T06:33:08.618Z",
+            "conflict": false
           },
           "toolName": "Runware",
           "resolution": "360p",
@@ -44138,8 +44174,10 @@
           "toolSlug": "fal",
           "priceEvidence": {
             "urls": [
-              "https://fal.ai/models/fal-ai/veo3.1"
-            ]
+              "https://fal.ai/api/models"
+            ],
+            "checked": "2026-12-12T06:33:08.384Z",
+            "conflict": false
           },
           "toolName": "fal.ai",
           "resolution": "720p",
@@ -44192,8 +44230,10 @@
           "toolSlug": "fal",
           "priceEvidence": {
             "urls": [
-              "https://fal.run/fal-ai/veo3.1"
-            ]
+              "https://fal.ai/api/models"
+            ],
+            "checked": "2026-12-12T06:33:08.384Z",
+            "conflict": false
           },
           "toolName": "fal.ai",
           "resolution": "1080p",
@@ -44588,8 +44628,10 @@
           "toolSlug": "fal",
           "priceEvidence": {
             "urls": [
-              "https://fal.ai/models/fal-ai/veo3.1"
-            ]
+              "https://fal.ai/api/models"
+            ],
+            "checked": "2026-12-12T06:33:08.384Z",
+            "conflict": false
           },
           "toolName": "fal.ai",
           "resolution": "4k",
@@ -44606,8 +44648,10 @@
           "toolSlug": "fal",
           "priceEvidence": {
             "urls": [
-              "https://fal.ai/models/fal-ai/veo3.1"
-            ]
+              "https://fal.ai/api/models"
+            ],
+            "checked": "2026-12-12T06:33:08.384Z",
+            "conflict": false
           },
           "toolName": "fal.ai",
           "resolution": "720p",
@@ -44662,8 +44706,10 @@
           "toolSlug": "fal",
           "priceEvidence": {
             "urls": [
-              "https://fal.run/fal-ai/veo3.1"
-            ]
+              "https://fal.ai/api/models"
+            ],
+            "checked": "2026-12-12T06:33:08.384Z",
+            "conflict": false
           },
           "toolName": "fal.ai",
           "resolution": "1080p",
@@ -45032,8 +45078,10 @@
           "toolSlug": "fal",
           "priceEvidence": {
             "urls": [
-              "https://fal.ai/models/fal-ai/veo3.1"
-            ]
+              "https://fal.ai/api/models"
+            ],
+            "checked": "2026-12-12T06:33:08.384Z",
+            "conflict": false
           },
           "toolName": "fal.ai",
           "resolution": "4k",
@@ -47506,8 +47554,10 @@
           "toolSlug": "fal",
           "priceEvidence": {
             "urls": [
-              "https://fal.run/fal-ai/veo3.1/fast"
-            ]
+              "https://fal.ai/api/models"
+            ],
+            "checked": "2026-12-12T06:33:08.384Z",
+            "conflict": false
           },
           "toolName": "fal.ai",
           "resolution": "720p",
@@ -47524,8 +47574,10 @@
           "toolSlug": "fal",
           "priceEvidence": {
             "urls": [
-              "https://fal.run/fal-ai/veo3.1/fast"
-            ]
+              "https://fal.ai/api/models"
+            ],
+            "checked": "2026-12-12T06:33:08.384Z",
+            "conflict": false
           },
           "toolName": "fal.ai",
           "resolution": "1080p",
@@ -47878,8 +47930,10 @@
           "toolSlug": "fal",
           "priceEvidence": {
             "urls": [
-              "https://fal.run/fal-ai/veo3.1/fast"
-            ]
+              "https://fal.ai/api/models"
+            ],
+            "checked": "2026-12-12T06:33:08.384Z",
+            "conflict": false
           },
           "toolName": "fal.ai",
           "resolution": "720p",
@@ -47896,8 +47950,10 @@
           "toolSlug": "fal",
           "priceEvidence": {
             "urls": [
-              "https://fal.run/fal-ai/veo3.1/fast"
-            ]
+              "https://fal.ai/api/models"
+            ],
+            "checked": "2026-12-12T06:33:08.384Z",
+            "conflict": false
           },
           "toolName": "fal.ai",
           "resolution": "1080p",
@@ -48194,8 +48250,10 @@
           "toolSlug": "fal",
           "priceEvidence": {
             "urls": [
-              "https://fal.run/fal-ai/veo3.1/fast"
-            ]
+              "https://fal.ai/api/models"
+            ],
+            "checked": "2026-12-12T06:33:08.384Z",
+            "conflict": false
           },
           "toolName": "fal.ai",
           "resolution": "4k",
@@ -48266,8 +48324,10 @@
           "toolSlug": "fal",
           "priceEvidence": {
             "urls": [
-              "https://fal.run/fal-ai/veo3.1/fast"
-            ]
+              "https://fal.ai/api/models"
+            ],
+            "checked": "2026-12-12T06:33:08.384Z",
+            "conflict": false
           },
           "toolName": "fal.ai",
           "resolution": "4k",
@@ -49265,7 +49325,9 @@
           "priceEvidence": {
             "urls": [
               "https://kling.ai/document-api/pricing/base/video.md"
-            ]
+            ],
+            "checked": "2026-12-12T06:33:07.732Z",
+            "conflict": false
           },
           "toolName": "Kling AI",
           "resolution": "720p",
@@ -49609,7 +49671,9 @@
           "priceEvidence": {
             "urls": [
               "https://kling.ai/document-api/pricing/base/video.md"
-            ]
+            ],
+            "checked": "2026-12-12T06:33:07.732Z",
+            "conflict": false
           },
           "toolName": "Kling AI",
           "resolution": "1080p",
@@ -49627,7 +49691,9 @@
           "priceEvidence": {
             "urls": [
               "https://kling.ai/document-api/pricing/base/video.md"
-            ]
+            ],
+            "checked": "2026-12-12T06:33:07.732Z",
+            "conflict": false
           },
           "toolName": "Kling AI",
           "resolution": "720p",
@@ -49883,7 +49949,9 @@
           "priceEvidence": {
             "urls": [
               "https://kling.ai/document-api/pricing/base/video.md"
-            ]
+            ],
+            "checked": "2026-12-12T06:33:07.732Z",
+            "conflict": false
           },
           "toolName": "Kling AI",
           "resolution": "1080p",
@@ -50245,7 +50313,9 @@
           "priceEvidence": {
             "urls": [
               "https://kling.ai/document-api/pricing/base/video.md"
-            ]
+            ],
+            "checked": "2026-12-12T06:33:07.732Z",
+            "conflict": false
           },
           "toolName": "Kling AI",
           "resolution": "4k",
@@ -50263,7 +50333,9 @@
           "priceEvidence": {
             "urls": [
               "https://kling.ai/document-api/pricing/base/video.md"
-            ]
+            ],
+            "checked": "2026-12-12T06:33:07.732Z",
+            "conflict": false
           },
           "toolName": "Kling AI",
           "resolution": "4k",
@@ -57545,8 +57617,10 @@
           "toolSlug": "fal",
           "priceEvidence": {
             "urls": [
-              "https://fal.ai/models/alibaba/wan-3.0-prime/text-to-video"
-            ]
+              "https://fal.ai/api/models"
+            ],
+            "checked": "2026-12-12T06:33:08.384Z",
+            "conflict": false
           },
           "toolName": "fal.ai",
           "resolution": "480p",
@@ -57781,8 +57855,10 @@
           "toolSlug": "fal",
           "priceEvidence": {
             "urls": [
-              "https://fal.ai/models/alibaba/wan-3.0-prime/text-to-video"
-            ]
+              "https://fal.ai/api/models"
+            ],
+            "checked": "2026-12-12T06:33:08.384Z",
+            "conflict": false
           },
           "toolName": "fal.ai",
           "resolution": "720p",
@@ -58039,8 +58115,10 @@
           "toolSlug": "fal",
           "priceEvidence": {
             "urls": [
-              "https://fal.ai/models/alibaba/wan-3.0-prime/text-to-video"
-            ]
+              "https://fal.ai/api/models"
+            ],
+            "checked": "2026-12-12T06:33:08.384Z",
+            "conflict": false
           },
           "toolName": "fal.ai",
           "resolution": "1080p",
@@ -58679,8 +58757,10 @@
           "toolSlug": "fal",
           "priceEvidence": {
             "urls": [
-              "https://fal.run/kling/v4/flash/text-to-video"
-            ]
+              "https://fal.ai/api/models"
+            ],
+            "checked": "2026-12-12T06:33:08.384Z",
+            "conflict": false
           },
           "toolName": "fal.ai",
           "resolution": "720p",
@@ -60765,8 +60845,10 @@
           "toolSlug": "fal",
           "priceEvidence": {
             "urls": [
-              "https://fal.run/minimax/h3-max/text-to-video"
-            ]
+              "https://fal.ai/api/models"
+            ],
+            "checked": "2026-12-12T06:33:08.384Z",
+            "conflict": false
           },
           "toolName": "fal.ai",
           "resolution": "480p",
@@ -61020,8 +61102,10 @@
           "toolSlug": "fal",
           "priceEvidence": {
             "urls": [
-              "https://fal.run/minimax/h3-max/text-to-video"
-            ]
+              "https://fal.ai/api/models"
+            ],
+            "checked": "2026-12-12T06:33:08.384Z",
+            "conflict": false
           },
           "toolName": "fal.ai",
           "resolution": "768p",
@@ -61225,8 +61309,10 @@
           "toolSlug": "fal",
           "priceEvidence": {
             "urls": [
-              "https://fal.run/minimax/h3-max/text-to-video"
-            ]
+              "https://fal.ai/api/models"
+            ],
+            "checked": "2026-12-12T06:33:08.384Z",
+            "conflict": false
           },
           "toolName": "fal.ai",
           "resolution": "1080p",
@@ -62165,8 +62251,10 @@
           "toolSlug": "fal",
           "priceEvidence": {
             "urls": [
-              "https://fal.ai/models/xai/grok-imagine-video/v1.5/image-to-video"
-            ]
+              "https://fal.ai/api/models"
+            ],
+            "checked": "2026-12-12T06:33:08.384Z",
+            "conflict": false
           },
           "toolName": "fal.ai",
           "resolution": "480p",
@@ -62471,8 +62559,10 @@
           "toolSlug": "fal",
           "priceEvidence": {
             "urls": [
-              "https://fal.ai/models/xai/grok-imagine-video/v1.5/image-to-video"
-            ]
+              "https://fal.ai/api/models"
+            ],
+            "checked": "2026-12-12T06:33:08.384Z",
+            "conflict": false
           },
           "toolName": "fal.ai",
           "resolution": "720p",
@@ -62669,8 +62759,10 @@
           "toolSlug": "fal",
           "priceEvidence": {
             "urls": [
-              "https://fal.ai/models/xai/grok-imagine-video/v1.5/image-to-video"
-            ]
+              "https://fal.ai/api/models"
+            ],
+            "checked": "2026-12-12T06:33:08.384Z",
+            "conflict": false
           },
           "toolName": "fal.ai",
           "resolution": "1080p",
@@ -72763,8 +72855,10 @@
           "toolSlug": "fal",
           "priceEvidence": {
             "urls": [
-              "https://fal.run/fal-ai/pixverse/v6/text-to-video"
-            ]
+              "https://fal.ai/api/models"
+            ],
+            "checked": "2026-12-12T06:33:08.384Z",
+            "conflict": false
           },
           "toolName": "fal.ai",
           "resolution": "360p",
@@ -72855,8 +72949,10 @@
           "toolSlug": "fal",
           "priceEvidence": {
             "urls": [
-              "https://fal.run/fal-ai/pixverse/v6/text-to-video"
-            ]
+              "https://fal.ai/api/models"
+            ],
+            "checked": "2026-12-12T06:33:08.384Z",
+            "conflict": false
           },
           "toolName": "fal.ai",
           "resolution": "360p",
@@ -72873,8 +72969,10 @@
           "toolSlug": "fal",
           "priceEvidence": {
             "urls": [
-              "https://fal.run/fal-ai/pixverse/v6/text-to-video"
-            ]
+              "https://fal.ai/api/models"
+            ],
+            "checked": "2026-12-12T06:33:08.384Z",
+            "conflict": false
           },
           "toolName": "fal.ai",
           "resolution": "540p",
@@ -73039,8 +73137,10 @@
           "toolSlug": "fal",
           "priceEvidence": {
             "urls": [
-              "https://fal.run/fal-ai/pixverse/v6/text-to-video"
-            ]
+              "https://fal.ai/api/models"
+            ],
+            "checked": "2026-12-12T06:33:08.384Z",
+            "conflict": false
           },
           "toolName": "fal.ai",
           "resolution": "540p",
@@ -73057,8 +73157,10 @@
           "toolSlug": "fal",
           "priceEvidence": {
             "urls": [
-              "https://fal.run/fal-ai/pixverse/v6/text-to-video"
-            ]
+              "https://fal.ai/api/models"
+            ],
+            "checked": "2026-12-12T06:33:08.384Z",
+            "conflict": false
           },
           "toolName": "fal.ai",
           "resolution": "720p",
@@ -73299,8 +73401,10 @@
           "toolSlug": "fal",
           "priceEvidence": {
             "urls": [
-              "https://fal.run/fal-ai/pixverse/v6/text-to-video"
-            ]
+              "https://fal.ai/api/models"
+            ],
+            "checked": "2026-12-12T06:33:08.384Z",
+            "conflict": false
           },
           "toolName": "fal.ai",
           "resolution": "720p",
@@ -73427,8 +73531,10 @@
           "toolSlug": "fal",
           "priceEvidence": {
             "urls": [
-              "https://fal.run/fal-ai/pixverse/v6/text-to-video"
-            ]
+              "https://fal.ai/api/models"
+            ],
+            "checked": "2026-12-12T06:33:08.384Z",
+            "conflict": false
           },
           "toolName": "fal.ai",
           "resolution": "1080p",
@@ -73573,8 +73679,10 @@
           "toolSlug": "fal",
           "priceEvidence": {
             "urls": [
-              "https://fal.run/fal-ai/pixverse/v6/text-to-video"
-            ]
+              "https://fal.ai/api/models"
+            ],
+            "checked": "2026-12-12T06:33:08.384Z",
+            "conflict": false
           },
           "toolName": "fal.ai",
           "resolution": "1080p",
@@ -74549,8 +74657,10 @@
           "toolSlug": "fal",
           "priceEvidence": {
             "urls": [
-              "https://fal.run/fal-ai/veo3.1/lite"
-            ]
+              "https://fal.ai/api/models"
+            ],
+            "checked": "2026-12-12T06:33:08.384Z",
+            "conflict": false
           },
           "toolName": "fal.ai",
           "resolution": "720p",
@@ -74721,8 +74831,10 @@
           "toolSlug": "fal",
           "priceEvidence": {
             "urls": [
-              "https://fal.run/fal-ai/veo3.1/lite"
-            ]
+              "https://fal.ai/api/models"
+            ],
+            "checked": "2026-12-12T06:33:08.384Z",
+            "conflict": false
           },
           "toolName": "fal.ai",
           "resolution": "720p",
@@ -74739,8 +74851,10 @@
           "toolSlug": "fal",
           "priceEvidence": {
             "urls": [
-              "https://fal.run/fal-ai/veo3.1/lite"
-            ]
+              "https://fal.ai/api/models"
+            ],
+            "checked": "2026-12-12T06:33:08.384Z",
+            "conflict": false
           },
           "toolName": "fal.ai",
           "resolution": "1080p",
@@ -74889,8 +75003,10 @@
           "toolSlug": "fal",
           "priceEvidence": {
             "urls": [
-              "https://fal.run/fal-ai/veo3.1/lite"
-            ]
+              "https://fal.ai/api/models"
+            ],
+            "checked": "2026-12-12T06:33:08.384Z",
+            "conflict": false
           },
           "toolName": "fal.ai",
           "resolution": "1080p",
