@@ -12,7 +12,7 @@ const SERVER_INFO = {
   name: "aivideowatch-pricing-mcp",
   title: "AIVideoWatch AI Video Pricing & Cost-Per-Clip MCP",
   description:
-    "Live AI video generation pricing index, 299 direct pay-per-second API rates, and retry-adjusted cost-per-clip arbitrage across 53 platforms and 31 canonical models.",
+    "Compare AI video prices by model, platform, plan, duration and resolution. Estimate clip costs with retries.",
   version: "1.0.1",
 };
 
@@ -100,7 +100,7 @@ const MCP_TOOLS = [
       properties: {
         limit: {
           type: "number",
-          description: "Number of platforms to return (1-53, default 10).",
+          description: "Number of active platforms to return. Defaults to 10.",
           default: 10,
         },
         sort_by: {
@@ -134,11 +134,38 @@ function findModelLocal(models, query) {
   );
 }
 
+function bundledRate(m,sec,resolution){
+ const display=[];
+ if(!m||m.mediaType!=="video"||!Number.isInteger(sec)||sec<1||(m.maxDurationSec&&sec>m.maxDurationSec))return display;
+ for(const api of [false,true])for(const r of api?m.apiOffers:m.retailOffers){
+  if(resolution&&r.resolution?.toLowerCase()!==String(resolution).toLowerCase())continue;
+  const info=r.priceEvidence||{};
+  let usd;
+  if(api)usd=(info.durationRates?.[sec]??r.costPerSecondUsd)*sec;
+  else{
+   const debit=info.quotes?info.quotes[sec]:info.clips?({5:info.clips.five,10:info.clips.ten})[sec]:r.creditsPerSecond*sec;
+   if((info.quotes||info.clips)&&!debit)continue;
+   if(r.monthlyCredits!=null&&debit>r.monthlyCredits+1e-8)continue;
+   usd=info.quotes||info.clips?debit*r.monthlyPriceUsd/r.monthlyCredits:r.pricePerSecondUsd*sec;
+  }
+  if(usd>0&&Number.isFinite(usd))display.push({api,rate:r,usd});
+ }
+ return display.sort((a,b)=>a.usd-b.usd);
+}
+
 function executeLocalFallback(name, args = {}) {
   const { cpc, pricing } = loadBundledDataset();
   const models = cpc.models || [];
+  const full = JSON.parse(fs.readFileSync(path.join(DATA_DIR, "models.json"), "utf8")).models;
+  const resolution = args.resolution || null;
+  function snapshot(model,seconds=10,size=resolution){
+    if(!model)return null;
+    const rates=bundledRate(full.find(m=>m.slug===model.slug),seconds,size);
+    const pack=x=>x?{toolSlug:x.rate.toolSlug,toolName:x.rate.toolName,tier:x.rate.headlineTier,resolution:x.rate.resolution,usdPerSec:x.usd/seconds,clip10sRawUsd:seconds===10?+x.usd.toFixed(2):null,clip10sUsable3TriesUsd:seconds===10?+(x.usd*3).toFixed(2):null}:null;
+    return {...model,durationSec:seconds,rawClipUsd:rates.length?+rates[0].usd.toFixed(2):null,cheapestRetail:pack(rates.find(x=>!x.api)),cheapestApi:pack(rates.find(x=>x.api))};
+  }
   if (name === "cheapest_video_model") {
-    const m = findModelLocal(models, args.model);
+    const m = snapshot(findModelLocal(models,args.model));
     if (!m) return { error: `Model '${args.model}' not found.` };
     return {
       source: "AIVideoWatch.com (CC BY 4.0)",
@@ -153,13 +180,17 @@ function executeLocalFallback(name, args = {}) {
   if (name === "calculate_cost_per_clip") {
     const m = findModelLocal(models, args.model);
     if (!m) return { error: `Model '${args.model}' not found.` };
-    const sec = Number(args.duration_sec) || 10;
-    const tries = Number(args.tries) || 3;
-    const pps = m.cheapestRetail?.usdPerSec ?? m.cheapestApi?.usdPerSec ?? 0;
+    const sec = Number(args.duration_sec ?? 10);
+    const tries = Number(args.tries ?? 3);
+    if (!(tries >= 1 && tries <= 20)) return {error:"Use 1 to 20 attempts."};
+    const winner = bundledRate(full.find(v=>v.slug===m.slug),sec,resolution)[0];
+    if (!winner) return {error:"No eligible price for that duration and resolution."};
+    const pps = winner.usd/sec;
     return {
       source: "AIVideoWatch.com (CC BY 4.0)",
       model: m.name,
       durationSec: sec,
+      resolution: winner.rate.resolution, host: winner.rate.toolName,
       tries,
       rawSingleTryUsd: +(pps * sec).toFixed(3),
       usable2_5xUsd: +(pps * sec * 2.5).toFixed(3),
@@ -168,8 +199,8 @@ function executeLocalFallback(name, args = {}) {
     };
   }
   if (name === "compare_video_models") {
-    const a = findModelLocal(models, args.model_a);
-    const b = findModelLocal(models, args.model_b);
+    const a = snapshot(findModelLocal(models,args.model_a),Number(args.duration_sec??10),resolution||"1080p");
+    const b = snapshot(findModelLocal(models,args.model_b),Number(args.duration_sec??10),resolution||"1080p");
     return {
       source: "AIVideoWatch.com (CC BY 4.0)",
       modelA: a || { error: `Model '${args.model_a}' not found.` },
@@ -177,8 +208,8 @@ function executeLocalFallback(name, args = {}) {
     };
   }
   if (name === "list_top_video_platforms") {
-    const limit = Math.max(1, Math.min(53, Number(args.limit) || 10));
-    const tools = [...(pricing.tools || [])];
+    const limit = Math.max(1, Math.min(pricing.tools.length, Number(args.limit) || 10));
+    const tools = (pricing.tools || []).filter(t=>t.status==="active");
     if (args.sort_by === "entry_price") {
       tools.sort((x, y) => (x.entryPaidMonthlyUsd ?? 9999) - (y.entryPaidMonthlyUsd ?? 9999));
     } else {
