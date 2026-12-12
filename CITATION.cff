@@ -5,19 +5,17 @@ type: dataset
 authors:
   - name: "AIVideoWatch Research"
     website: "https://aivideowatch.com"
-version: "2026.12.11"
-date-released: "2026-12-11"
+version: "2026.12.12"
+date-released: "2026-12-12"
 url: "https://aivideowatch.com"
 repository-code: "https://github.com/watchingyourback1/ai-video-pricing-index"
 abstract: >-
-  Open, daily-synced, evidence-verified pricing dataset covering 53 AI video
-  generation platforms (52 active, 1 archived discontinued), 31 canonical video
-  models (including Seedance 2.5, Kling 4.0, Wan 3.0, Google Veo 3.1, Sand AI
-  Magi-2, and Runway Gen-4.5), 232 subscription tiers, cross-platform model
-  arbitrage spreads (up to 17.7x–19.0x across identical models), normalized
-  $/sec and $/min rates, pay-per-second API rates, and real-world usable
-  cost-per-clip benchmarks (5s, 10s, 30s, and 60s clips with 1x single-try,
-  2.5x, and 3-try retry math).
+  This open dataset compares US prices for AI video generation across
+  individual subscription plans and pay-as-you-go APIs. Model and platform
+  records provide plan fees, credit allowances, source dates and the
+  cost of supported renders by duration and resolution. Retry budgets
+  show how additional attempts affect cost. Image models use per-image
+  pricing. See the dated model tables for the scope of each snapshot.
 keywords:
   - ai-video
   - pricing-benchmark

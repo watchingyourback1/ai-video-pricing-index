@@ -6,11 +6,10 @@
   "language": "eng",
   "creators": [
     {
-      "name": "AIVideoWatch Research",
-      "affiliation": "AIVideoWatch.com"
+      "name": "AIVideoWatch Research"
     }
   ],
-  "description": "<p><strong>AI Video Generation Pricing Index &amp; Cost-Per-Clip Benchmark (2026)</strong> is an open, daily-synced, evidence-verified pricing dataset maintained by <a href=\"https://aivideowatch.com\">AIVideoWatch.com</a> under <strong>CC BY 4.0</strong>. It normalizes credit packs, subscription tiers, and pay-per-second APIs into comparable <code>$/second</code>, <code>$/minute</code>, and real-world <strong>usable cost-per-clip</strong> figures (5s, 10s, 30s, and 60s clips with 1&times; single-try, 2.5&times;, and 3&times; retry multipliers) across <strong>53 AI video platforms</strong> (52 active, 1 discontinued archived), <strong>31 canonical video models</strong> (including Seedance 2.5, Kling 4.0, Wan 3.0, Google Veo 3.1, Sand AI Magi-2, and Runway Gen-4.5), <strong>232 subscription tiers</strong>, and <strong>1,283 audited retail &amp; direct API rates</strong> (1,188 verified active calculator rates; 1,029 canonical model offers).</p><h3>Key Findings</h3><ul><li><strong>Cross-Platform Model Arbitrage:</strong> Identical underlying model weights exhibit up to <strong>19.0&times;</strong> price spreads on Google Veo 3.1 (720p), <strong>17.7&times;</strong> on MiniMax H3 (768p), <strong>12.7&times;</strong> on Google Veo 3.1 (1080p), and <strong>8.0&times;</strong> on Seedance 2.5 (1080p).</li><li><strong>Flagship 1080p Floors:</strong> Seedance 2.5 ($0.400/s sub, $0.562/s API on Elyum AI), Kling 4.0 ($0.173/s sub, $0.126/s API on Elyum AI), Wan 3.0 ($0.124/s sub on Elyum AI, $0.130/s API on Pika API Club), Google Veo 3.1 ($0.105/s sub on OpenArt, $0.200/s API on Pika API Club), Magi-2 ($0.076/s sub, $0.079/s API on Elyum AI), and Runway Gen-4.5 ($0.120/s sub on Picsart, $0.120/s API on Runway).</li><li><strong>Live Auto-Updated Source:</strong> Daily updates are synced via GitHub Actions at <a href=\"https://github.com/watchingyourback1/ai-video-pricing-index\">github.com/watchingyourback1/ai-video-pricing-index</a> and served live without authentication at <a href=\"https://aivideowatch.com/api-docs\">aivideowatch.com/api-docs</a>.</li></ul>",
+  "description": "<p>AIVideoWatch Research publishes US pricing data for AI video generation across subscription plans and APIs. Compare supported durations, resolutions and provider-specific credit debits. See the <a href=\"https://aivideowatch.com/datasets\">dataset documentation</a> for current coverage and the <a href=\"https://aivideowatch.com/methodology\">methodology</a> for verification rules.</p>",
   "keywords": [
     "AI video generation",
     "pricing benchmark",
@@ -64,5 +63,5 @@
       "resource_type": "publication-technicalnote"
     }
   ],
-  "notes": "Daily-synced GitHub repository: https://github.com/watchingyourback1/ai-video-pricing-index. Live unauthenticated CC BY 4.0 JSON/CSV endpoints: https://aivideowatch.com/api/v1/pricing.json, https://aivideowatch.com/api/v1/models.json, https://aivideowatch.com/api/v1/cost-per-clip.json, https://aivideowatch.com/api/v1/cost-per-clip.csv, and https://aivideowatch.com/llms.txt."
+  "notes": "CC BY 4.0. Per-offer verification dates vary. Subscription estimates assume full use of included credits. Unsupported durations have no estimate."
 }
