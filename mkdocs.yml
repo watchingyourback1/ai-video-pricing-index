@@ -1,7 +1,7 @@
-site_name: AIVideoWatch — 2026 AI Video Pricing & MCP Docs
+site_name: AIVideoWatch — AI Video Pricing & MCP Docs
 site_url: https://aivideowatch.com/api-docs
 repo_url: https://github.com/watchingyourback1/ai-video-pricing-index
-site_description: Independent AI video generation pricing index, 299 direct pay-per-second API rates, retry-adjusted cost-per-usable-clip benchmarks, and official remote MCP server across 53 platforms.
+site_description: AI video pricing data and MCP tools for HappyWan, Seedance 2.5, Kling 4.0 and Wan 3.0. Compare US subscriptions and API costs per clip by model, resolution and duration, with source links and check dates.
 docs_dir: docs
 nav:
   - Overview & Live Endpoints: index.md
