@@ -33,14 +33,22 @@ license: CC-BY-4.0
 license-url: "https://creativecommons.org/licenses/by/4.0/"
 references:
   - type: website
+    authors:
+      - name: "AIVideoWatch Research"
     title: "AIVideoWatch Live AI Video Pricing Index"
     url: "https://aivideowatch.com/price-index"
   - type: website
+    authors:
+      - name: "AIVideoWatch Research"
     title: "AIVideoWatch Usable Cost-Per-Clip Calculator"
     url: "https://aivideowatch.com/cost-per-clip-calculator"
   - type: website
+    authors:
+      - name: "AIVideoWatch Research"
     title: "AIVideoWatch Public Pricing API Documentation"
     url: "https://aivideowatch.com/api-docs"
   - type: article
+    authors:
+      - name: "AIVideoWatch Research"
     title: "2026 AI Video Pricing Report: Model Floors & Markup Audit"
     url: "https://aivideowatch.com/guides/2026-ai-video-pricing-report"
