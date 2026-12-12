@@ -148,14 +148,7 @@ function fmtSpread(value) {
   return `${roundHalfUp(value, 1)}×`;
 }
 
-function findPrimaryClip(cpcModel, durationSec) {
-  const clips = cpcModel?.clipExamples || [];
-  return (
-    clips.find((x) => x.durationSec === durationSec && x.resolution === "1080p") ||
-    clips.find((x) => x.durationSec === durationSec && !String(x.resolution || "").endsWith("-api")) ||
-    null
-  );
-}
+function findPrimaryClip(m,s) { return m?.clipExamples?.find(e => e.durationSec === s && e.resolution === "1080p") ?? null; }
 
 function formatRes(res) {
   if (!res) return "—";
@@ -244,7 +237,7 @@ function buildModelsCsv(modelsData, cpcData) {
       clip30?.usable3TriesUsd ?? "",
       verifiedAt,
       m.canonicalUrl,
-      c?.calculatorUrl ?? `https://aivideowatch.com/cost-per-clip-calculator?model=${m.slug}`,
+      c?.calculatorUrl ?? "",
     ];
     rows.push(row.map(csvEscape).join(","));
   }
@@ -287,141 +280,63 @@ function computeTopArbitrageSpreads(modelsData, limit = 10) {
   return spreads.slice(0, limit);
 }
 
-function buildStatsBlock(pricingData, modelsData, cpcData) {
-  const verifiedAt = pricingData.meta?.lastVerifiedAt || cpcData.meta?.verifiedAt || "2026-11-30";
-  const toolCount = pricingData.meta?.toolCount ?? (pricingData.tools || []).length;
-  const activeCount = pricingData.meta?.activeToolCount ?? toolCount;
-  const archivedCount = toolCount - activeCount;
-  const modelCount = pricingData.meta?.modelCount ?? (modelsData.models || []).length;
-  const planCount = pricingData.meta?.planCount ?? 0;
-  const verifiedRates = cpcData.meta?.counts?.verifiedRates ?? 0;
-  const canonicalOffers = (modelsData.models || []).reduce(
-    (acc, m) => acc + (m.retailOffers?.length || 0) + (m.apiOffers?.length || 0),
-    0,
-  );
-  const med1080Min = pricingData.marketSummary?.median1080pPerMinUsd;
-  const medApi1080Min = pricingData.marketSummary?.medianApi1080pPerMinUsd;
-  const topSpreads = computeTopArbitrageSpreads(modelsData, 1);
-  const topSpread = topSpreads[0];
-
-  return [
-    `> **Last Verified:** \`${verifiedAt}\` · **Platforms:** \`${toolCount}\` (\`${activeCount}\` active, \`${archivedCount}\` discontinued archived) · **Canonical Models:** \`${modelCount}\` · **Subscription Tiers:** \`${planCount}\` · **Verified Calculator Rates:** \`${verifiedRates.toLocaleString("en-US")}\` (\`${canonicalOffers.toLocaleString("en-US")}\` canonical model offers)`,
-    `>`,
-    `> **Market Medians (1080p):** \`${fmtUsd(med1080Min)}/min\` subscription · \`${fmtUsd(medApi1080Min)}/min\` direct API · **Peak Same-Model Arbitrage Spread:** \`${topSpread ? `${fmtSpread(topSpread.multiple)} (${topSpread.name} ${formatRes(topSpread.resolution)})` : "—"}\` · **License:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)`,
-  ].join("\n");
+function bundledRate(m,sec,resolution){
+ const display=[];
+ if(!m||m.mediaType!=="video"||!Number.isInteger(sec)||sec<1||(m.maxDurationSec&&sec>m.maxDurationSec))return display;
+ for(const api of [false,true])for(const r of api?m.apiOffers:m.retailOffers){
+  if(resolution&&r.resolution?.toLowerCase()!==String(resolution).toLowerCase())continue;
+  const info=r.priceEvidence||{};
+  let usd;
+  if(api)usd=(info.durationRates?.[sec]??r.costPerSecondUsd)*sec;
+  else{
+   const debit=info.quotes?info.quotes[sec]:info.clips?({5:info.clips.five,10:info.clips.ten})[sec]:r.creditsPerSecond*sec;
+   if((info.quotes||info.clips)&&!debit)continue;
+   if(r.monthlyCredits!=null&&debit>r.monthlyCredits+1e-8)continue;
+   usd=info.quotes||info.clips?debit*r.monthlyPriceUsd/r.monthlyCredits:r.pricePerSecondUsd*sec;
+  }
+  if(usd>0&&Number.isFinite(usd))display.push({api,rate:r,usd});
+ }
+ return display.sort((a,b)=>a.usd-b.usd);
 }
 
-function buildFlagshipTable(modelsData, cpcData) {
-  const modelBySlug = new Map((modelsData.models || []).map((m) => [m.slug, m]));
-  const cpcBySlug = new Map((cpcData.models || []).map((m) => [m.slug, m]));
-
-  const lines = [
-    "| Model (Specs) | Hosts | Cheapest 1080p Sub | Cheapest 1080p API | 10s Raw / Usable (3×) | 30s Raw / Usable (3×) | 1080p Spread | Live Benchmark |",
-    "| :--- | :---: | :--- | :--- | :---: | :---: | :---: | :--- |",
-  ];
-
-  for (const slug of FLAGSHIP_SLUGS) {
-    const m = modelBySlug.get(slug);
-    const c = cpcBySlug.get(slug);
-    if (!m || !c) continue;
-
-    const specs = `${formatRes(m.maxResolution)}, ${m.maxDurationSec}s${m.nativeAudio ? ", audio" : ""}`;
-    const subCell = c.cheapestRetail
-      ? `**${c.cheapestRetail.toolName}** (${fmtPerSec(c.cheapestRetail.usdPerSec)})`
-      : "—";
-    const apiCell = c.cheapestApi
-      ? `**${c.cheapestApi.toolName}** (${fmtPerSec(c.cheapestApi.usdPerSec)})`
-      : "—";
-
-    const clip10 = findPrimaryClip(c, 10);
-    const clip30 = findPrimaryClip(c, 30);
-
-    const clip10Cell = clip10
-      ? `${fmtUsd(clip10.singleTryUsd)} / **${fmtUsd(clip10.usable3TriesUsd)}**`
-      : "—";
-    const clip30Cell = clip30
-      ? `${fmtUsd(clip30.singleTryUsd)} / **${fmtUsd(clip30.usable3TriesUsd)}**`
-      : "—";
-
-    lines.push(
-      `| [**${m.name}**](${m.canonicalUrl}) (${specs}) | ${m.platformCount} | ${subCell} | ${apiCell} | ${clip10Cell} | ${clip30Cell} | **${fmtSpread(m.arbitrageSpreadMultiple)}** | [Calculator](${c.calculatorUrl}) |`,
-    );
-  }
-
-  return lines.join("\n");
-}
-
-function buildArbitrageTable(modelsData) {
-  const top = computeTopArbitrageSpreads(modelsData, 10);
-  const lines = [
-    "| Model | Resolution | Cheapest Retail Host | Priciest Retail Host | Spread | Audited Offers | Model Page |",
-    "| :--- | :---: | :--- | :--- | :---: | :---: | :--- |",
-  ];
-
-  for (const row of top) {
-    lines.push(
-      `| **${row.name}** | \`${formatRes(row.resolution)}\` | **${row.minHost}** (${fmtPerSec(row.minPps)}) | ${row.maxHost} (${fmtPerSec(row.maxPps)}) | **${fmtSpread(row.multiple)}** | ${row.offerCount} | [Inspect](${row.canonicalUrl}) |`,
-    );
-  }
-
-  return lines.join("\n");
-}
-
-function buildMarketMediansTable(cpcData) {
-  const mm = cpcData.meta?.marketMedians || {};
-  const rows = [
-    ["720p Subscription Median", mm.res720p],
-    ["1080p Subscription Median", mm.res1080p],
-    ["4K Subscription Median", mm.res4k],
-  ];
-
-  const lines = [
-    "| Tier / Resolution Basis | 5s Raw (1×) | 10s Raw (1×) | 10s Usable (2.5×) | 10s Usable (3× Tries) | 30s Usable (3× Tries) |",
-    "| :--- | :---: | :---: | :---: | :---: | :---: |",
-  ];
-
-  for (const [label, data] of rows) {
-    if (!data) continue;
-    lines.push(
-      `| **${label}** | ${fmtUsd(data.clip5sRaw)} | ${fmtUsd(data.clip10sRaw)} | ${fmtUsd(data.clip10sUsable2_5x)} | **${fmtUsd(data.clip10sUsable3Tries)}** | **${fmtUsd(data.clip30sUsable3Tries)}** |`,
-    );
-  }
-
-  if (mm.apiFloor) {
-    const af = mm.apiFloor;
-    const est30s3x = af.minUsdPerSec ? af.minUsdPerSec * 30 * 3 : null;
-    lines.push(
-      `| **Direct API Floor** (${af.cheapestHostName}, ${af.apiPlatformCount} API hosts) | ${fmtUsd(af.clip5sRaw)} | ${fmtUsd(af.clip10sRaw)} | ${fmtUsd(af.clip10sUsable2_5x)} | **${fmtUsd(af.clip10sUsable3Tries)}** | **${fmtUsd(est30s3x)}** |`,
-    );
-  }
-
-  return lines.join("\n");
-}
-
-function buildAllModelsTable(modelsData, cpcData) {
-  const cpcBySlug = new Map((cpcData.models || []).map((m) => [m.slug, m]));
-  const sorted = [...(modelsData.models || [])].sort(
-    (a, b) => (b.platformCount || 0) - (a.platformCount || 0) || a.name.localeCompare(b.name),
-  );
-
-  const lines = [
-    "| Model | Creator | Max Spec | Hosts | Cheapest 1080p Sub | Cheapest 1080p API | 10s Raw / 3× Usable | 1080p Spread |",
-    "| :--- | :--- | :---: | :---: | :--- | :--- | :---: | :---: |",
-  ];
-
-  for (const m of sorted) {
-    const c = cpcBySlug.get(m.slug);
-    const clip10 = findPrimaryClip(c, 10);
-    const sub = c?.cheapestRetail ? `${c.cheapestRetail.toolName} (${fmtPerSec(c.cheapestRetail.usdPerSec)})` : "—";
-    const api = c?.cheapestApi ? `${c.cheapestApi.toolName} (${fmtPerSec(c.cheapestApi.usdPerSec)})` : "—";
-    const clip = clip10 ? `${fmtUsd(clip10.singleTryUsd)} / ${fmtUsd(clip10.usable3TriesUsd)}` : "—";
-
-    lines.push(
-      `| [${m.name}](${m.canonicalUrl}) | ${m.creatorCompany} | ${formatRes(m.maxResolution)} · ${m.maxDurationSec}s | ${m.platformCount} | ${sub} | ${api} | ${clip} | ${fmtSpread(m.arbitrageSpreadMultiple)} |`,
-    );
-  }
-
-  return lines.join("\n");
+function reportTables(pricing,models,clip){
+ const esc=s=>String(s??"—").replaceAll("|","\\|");
+ const money=n=>Number.isFinite(n)?"$"+n.toFixed(2):"—";
+ const per=n=>Number.isFinite(n)?"$"+n.toFixed(4)+"/s":"—";
+ const link=m=>"["+esc(m.name)+"](https://aivideowatch.com/models/"+m.slug+")";
+ const index=new Map(clip.models.map(c=>[c.slug,c]));
+ const render=(c,seconds)=>c?.clipExamples.find(e=>e.durationSec===seconds&&e.resolution==="1080p");
+ const fee=r=>r?esc(r.toolName)+" ("+money(r.clip10sRawUsd)+")":"—";
+ const n=models.models.reduce((a,m)=>a+m.retailOffers.length+m.apiOffers.length,0);
+ const totals="Snapshot "+(pricing.meta.generatedAt||pricing.meta.lastVerifiedAt).slice(0,10)+" UTC. "+pricing.tools.length+" platforms, "+pricing.meta.planCount+" plans, "+models.models.length+" models and "+n.toLocaleString("en-US")+" canonical offers. Check the date and evidence on each rate.";
+ const header=["| Model | Hosts | 10s subscription | 10s API | 10s best / 3 tries | 30s best / 3 tries |","| --- | ---: | --- | --- | ---: | ---: |"];
+ const pair=e=>e?money(e.singleTryUsd)+" / "+money(e.usable3TriesUsd):"—";
+ const line=m=>{
+  const c=index.get(m.slug);
+  return "| "+[link(m),m.platformCount,fee(c?.cheapestRetail),fee(c?.cheapestApi),pair(render(c,10)),pair(render(c,30))].join(" | ")+" |";
+ };
+ const videos=models.models.filter(m=>m.mediaType==="video");
+ const all=[...header,...videos.map(line)].join("\n");
+ const featured=[...header,...videos.filter(m=>["happywan","seedance-2-5","wan-3-0","kling-4-0","magi-2","runway-gen-4-5"].includes(m.slug)).map(line)].join("\n");
+ const spreads=[];
+ for(const model of videos){
+  const rows=bundledRate(model,10,"1080p").filter(x=>!x.api);
+  const hosts=new Map();
+  for(const x of rows)if(!hosts.has(x.rate.toolSlug))hosts.set(x.rate.toolSlug,x);
+  const prices=[...hosts.values()];
+  if(prices.length<2)continue;
+  const lo=prices[0],hi=prices.at(-1);
+  const label=x=>money(x.usd)+" on "+esc(x.rate.toolName);
+  spreads.push({factor:hi.usd/lo.usd,row:[link(model),label(lo),label(hi),(hi.usd/lo.usd).toFixed(2)+"×"]});
+ }
+ const spread=["| Model | Lowest subscription | Highest platform minimum | Ratio |","| --- | ---: | ---: | ---: |",...spreads.sort((a,b)=>b.factor-a.factor).slice(0,10).map(s=>"| "+s.row.join(" | ")+" |")].join("\n");
+ const med=clip.meta.marketMedians;
+ const market=["| Subscription median | 5s | 10s | 10s, three attempts | 30s, three attempts |","| --- | ---: | ---: | ---: | ---: |"];
+ for(const [label,field] of [["720p","res720p"],["1080p","res1080p"],["4K","res4k"]]){
+  const band=med[field];
+  if(band)market.push("| "+[label,money(band.clip5sRaw),money(band.clip10sRaw),money(band.clip10sUsable3Tries),money(band.clip30sUsable3Tries)].join(" | ")+" |");
+ }
+ return {STATS:totals,FLAGSHIP_TABLE:featured,ARBITRAGE_TABLE:spread,MARKET_MEDIANS:market.join("\n"),ALL_MODELS_TABLE:all};
 }
 
 function replaceBlock(markdown, blockName, newContent) {
@@ -477,11 +392,8 @@ async function main() {
 
   if (fs.existsSync(README_PATH)) {
     let readme = fs.readFileSync(README_PATH, "utf8");
-    readme = replaceBlock(readme, "STATS", buildStatsBlock(pricingRes.data, modelsRes.data, cpcRes.data));
-    readme = replaceBlock(readme, "FLAGSHIP_TABLE", buildFlagshipTable(modelsRes.data, cpcRes.data));
-    readme = replaceBlock(readme, "ARBITRAGE_TABLE", buildArbitrageTable(modelsRes.data));
-    readme = replaceBlock(readme, "MARKET_MEDIANS", buildMarketMediansTable(cpcRes.data));
-    readme = replaceBlock(readme, "ALL_MODELS_TABLE", buildAllModelsTable(modelsRes.data, cpcRes.data));
+    const blocks = reportTables(pricingRes.data, modelsRes.data, cpcRes.data);
+    for (const [key,content] of Object.entries(blocks)) readme = replaceBlock(readme,key,content);
     if (writeIfChanged(README_PATH, readme)) {
       changedFiles.push("README.md");
     }
