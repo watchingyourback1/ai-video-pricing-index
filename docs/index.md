@@ -1,30 +1,33 @@
-# AIVideoWatch — 2026 AI Video Pricing, API Floors & Official MCP Documentation
+# AIVideoWatch pricing data and MCP documentation
 
-**Canonical Live Platform:** [https://aivideowatch.com](https://aivideowatch.com)  
-**Interactive Cost-Per-Clip Calculator:** [https://aivideowatch.com/cost-per-clip-calculator](https://aivideowatch.com/cost-per-clip-calculator)  
-**299 Direct Pay-Per-Second API Pricing Table:** [https://aivideowatch.com/api-pricing](https://aivideowatch.com/api-pricing)  
-**Open Datasets & Academic DOIs Hub:** [https://aivideowatch.com/datasets](https://aivideowatch.com/datasets)  
-**REST API, OpenAPI 3.1 & Embed Badges:** [https://aivideowatch.com/api-docs](https://aivideowatch.com/api-docs)
+Start with the [cost per clip calculator](https://aivideowatch.com/cost-per-clip-calculator). Pick a model, resolution and duration to compare US prices for a single generation. The [API pricing table](https://aivideowatch.com/api-pricing) focuses on pay-as-you-go providers.
 
----
+Use **Overall** on the comparison page to see individual subscriptions and APIs together. See [HappyWan](https://aivideowatch.com/models/happywan), [Seedance 2.5](https://aivideowatch.com/models/seedance-2-5) or [HappyWan vs. Seedance 2.5](https://aivideowatch.com/compare/happywan-vs-seedance-2-5).
 
-## What AIVideoWatch Audits
+## How to read a quote
 
-AIVideoWatch is an independent AI video pricing and cross-platform arbitrage benchmark tracking **53 platforms**, **31 canonical video models** (including Seedance 2.5, Kling 4.0, Wan 3.0, Google Veo 3.1, Magi-2, Sora 2, and Runway Gen-4.5), **232 retail subscription plans**, and **299 direct pay-per-second API endpoints** under a **CC BY 4.0** open-data license.
+- **Subscription prices** estimate the share of a plan's cost used by one render, assuming you spend all the included credits. Check the plan name, billing term and renewal price before buying. Using fewer credits raises your effective cost.
+- **API prices** apply to the selected provider and output settings. A five-second quote can have a different rate per second from a ten-second quote.
+- **Supported durations** matter. A missing clip price means no eligible quote is available for those settings. A normalized per-minute figure does not guarantee a sixty-second render.
+- **Retry estimates** are budget scenarios. The cost of a usable result depends on how many attempts you make. See the [retry methodology](https://aivideowatch.com/guides/ai-video-retry-tax-real-cost-per-minute).
 
-Instead of comparing raw token or credit bundles, every offer is normalized into:
+## Public data feeds
 
-1. **Raw Single-Try Cost (`1.0x`)** — USD per generated second and per 10-second clip.
-2. **Production Retry-Adjusted Cost (`2.5x` T2V / `3.0x` Conservative)** — real cost per *usable* finished clip after prompt/motion retries ([Retry Tax Methodology](https://aivideowatch.com/guides/ai-video-retry-tax-real-cost-per-minute)).
-3. **Cross-Platform Arbitrage Spread** — highlighting where aggregator wrappers charge **3x to 15.8x** more than the cheapest verified host for the exact same underlying model ([Aggregator Markup Audit](https://aivideowatch.com/guides/multi-model-aggregator-markup-audit)).
+The [AIVideoWatch datasets](https://aivideowatch.com/datasets) are available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Credit [AIVideoWatch Research](https://aivideowatch.com) and include the date and settings when citing prices.
 
----
+| What you need | Public feed |
+| --- | --- |
+| Provider plans, included credits and billing terms | [Pricing JSON](https://aivideowatch.com/api/v1/pricing.json) |
+| Model offers, source links and verification dates | [Models JSON](https://aivideowatch.com/api/v1/models.json) |
+| Supported render prices and retry estimates | [Cost per clip JSON](https://aivideowatch.com/api/v1/cost-per-clip.json) or [CSV](https://aivideowatch.com/api/v1/cost-per-clip.csv) |
+| Request and response formats | [API reference](https://aivideowatch.com/api-docs) and [OpenAPI specification](https://aivideowatch.com/api/v1/openapi.json) |
+| Guide for AI assistants | [llms.txt](https://aivideowatch.com/llms.txt) |
 
-## Official Remote & Stdio MCP Server (`com.aivideowatch/pricing-mcp`)
+Check each offer's `priceEvidence` and `lastVerifiedAt` fields in the models feed. The feed's `generatedAt` timestamp tells you when the export was created. Individual observations may be older.
 
-Give Claude Code, Cursor, Windsurf, Cline, or any MCP-compatible AI agent real-time AI video pricing & budget math with zero API keys:
+## Connect an MCP client
 
-### Streamable HTTP (Zero Install, No Auth)
+The public server supports read-only pricing queries without an API key. For clients that accept a remote MCP URL, use Streamable HTTP with this configuration.
 
 ```json
 {
@@ -36,7 +39,7 @@ Give Claude Code, Cursor, Windsurf, Cline, or any MCP-compatible AI agent real-t
 }
 ```
 
-### Local Stdio via `npx`
+For clients that require a local stdio process, use the [Node.js package](https://www.npmjs.com/package/aivideowatch).
 
 ```json
 {
@@ -49,31 +52,25 @@ Give Claude Code, Cursor, Windsurf, Cline, or any MCP-compatible AI agent real-t
 }
 ```
 
-- **Exposed Read-Only Tools:** `cheapest_video_model`, `calculate_cost_per_clip`, `compare_video_models`, `list_top_video_platforms`
-- **Official MCP Registry:** `com.aivideowatch/pricing-mcp` (`v1.0.1`)
-- **Glama Connector (Grade A):** [https://glama.ai/mcp/connectors/com.aivideowatch/pricing-mcp](https://glama.ai/mcp/connectors/com.aivideowatch/pricing-mcp)
+| Tool | Use it to |
+| --- | --- |
+| `cheapest_video_model` | Find low-cost subscription and API offers for one model |
+| `calculate_cost_per_clip` | Estimate a generation at the requested duration and resolution |
+| `compare_video_models` | Compare two models with the same output settings |
+| `list_top_video_platforms` | Explore platforms and entry plans |
 
----
+See the [official MCP Registry entry](https://registry.modelcontextprotocol.io/v0.1/servers/com.aivideowatch%2Fpricing-mcp/versions/latest), [Glama connector](https://glama.ai/mcp/connectors/com.aivideowatch/pricing-mcp) and [Python package](https://pypi.org/project/aivideowatch/).
 
-## Free Unauthenticated JSON, CSV & `llms.txt` Endpoints
+## Research and archived data
 
-| Feed | URL | Format |
-| :--- | :--- | :--- |
-| Full Pricing & Plan Dataset | [https://aivideowatch.com/api/v1/pricing.json](https://aivideowatch.com/api/v1/pricing.json) | JSON (`CORS *`) |
-| Cost-Per-Usable-Clip Benchmark | [https://aivideowatch.com/api/v1/cost-per-clip.json](https://aivideowatch.com/api/v1/cost-per-clip.json) | JSON (`CORS *`) |
-| Cost-Per-Clip CSV Export | [https://aivideowatch.com/api/v1/cost-per-clip.csv](https://aivideowatch.com/api/v1/cost-per-clip.csv) | CSV |
-| OpenAPI 3.1 Specification | [https://aivideowatch.com/api/v1/openapi.json](https://aivideowatch.com/api/v1/openapi.json) | OpenAPI 3.1 |
-| LLM Context Summary | [https://aivideowatch.com/llms.txt](https://aivideowatch.com/llms.txt) | Markdown |
+For current prices use the live feeds above. For reproducible research, cite a dated version and its DOI.
 
----
-
-## Benchmark Guides, Comparisons & Permanent DOIs
-
-- [2026 AI Video Pricing Report](https://aivideowatch.com/guides/2026-ai-video-pricing-report)
-- [Cheapest AI Video APIs Ranked (2026)](https://aivideowatch.com/best/cheapest-ai-video-api)
-- [How Much Does a 1-Minute AI Video Cost in 2026?](https://aivideowatch.com/guides/how-much-does-a-1-minute-ai-video-cost)
-- [Kling 4.0 vs Seedance 2.5 Pricing & API Comparison](https://aivideowatch.com/compare/kling-4-0-vs-seedance-2-5)
-- **CERN Zenodo Dataset DOI:** [https://doi.org/10.5281/zenodo.24715193](https://doi.org/10.5281/zenodo.24715193)
-- **CERN Zenodo Technical Note Paper DOI:** [https://doi.org/10.5281/zenodo.24724427](https://doi.org/10.5281/zenodo.24724427)
-- **Figshare Dataset DOI:** [https://doi.org/10.6084/m9.figshare.35171947](https://doi.org/10.6084/m9.figshare.35171947)
-- **npm SDK:** [`aivideowatch`](https://www.npmjs.com/package/aivideowatch) · **PyPI SDK:** [`aivideowatch`](https://pypi.org/project/aivideowatch/)
+- [Latest Zenodo dataset](https://doi.org/10.5281/zenodo.24715193)
+- [December 12, 2026 dataset, version 1.2.0](https://doi.org/10.5281/zenodo.25114523)
+- [Zenodo technical note](https://doi.org/10.5281/zenodo.24724427)
+- [Figshare dataset archive](https://doi.org/10.6084/m9.figshare.35171947)
+- [AI video pricing report](https://aivideowatch.com/guides/2026-ai-video-pricing-report)
+- [AI video API comparison](https://aivideowatch.com/best/cheapest-ai-video-api)
+- [Budgeting for one minute of video](https://aivideowatch.com/guides/how-much-does-a-1-minute-ai-video-cost)
+- [Kling 4.0 vs. Seedance 2.5](https://aivideowatch.com/compare/kling-4-0-vs-seedance-2-5)
+- [Aggregator markup audit](https://aivideowatch.com/guides/multi-model-aggregator-markup-audit)
