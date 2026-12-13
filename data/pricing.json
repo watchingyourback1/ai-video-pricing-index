@@ -13,14 +13,14 @@
     "modelPricesUrl": "https://aivideowatch.com/api/v1/models.json",
     "outputEstimates": "Monthly output estimates are retired. Use the model, plan, resolution and supported duration for clip costs.",
     "coverage": {
-      "publishedRates": 3305,
+      "publishedRates": 3309,
       "recentRates": 2710,
       "oldestRateDate": "2026-11-25",
       "newestRateDate": "2026-12-13",
-      "recentPercent": 82
+      "recentPercent": 81.9
     },
     "lastSyncedAt": "2026-12-12T04:39:23.531Z",
-    "generatedAt": "2026-12-13T02:49:37.643Z",
+    "generatedAt": "2026-12-13T07:46:42.961Z",
     "toolCount": 100,
     "activeToolCount": 99,
     "modelCount": 35,
@@ -6086,9 +6086,9 @@
       "apiAvailable": true,
       "apiMinCostPerSecUsd": 0.03,
       "api1080pCostPerSecUsd": 0.11,
-      "valueScore": 72.6,
+      "valueScore": 70.6,
       "valueScoreBreakdown": {
-        "price_efficiency_score": 33.6,
+        "price_efficiency_score": 31.6,
         "capability_score": 17,
         "flexibility_score": 7,
         "transparency_score": 15
