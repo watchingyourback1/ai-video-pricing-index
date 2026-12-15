@@ -3,8 +3,8 @@
     "site": "https://aivideowatch.com",
     "calculatorUrl": "https://aivideowatch.com/cost-per-clip-calculator",
     "license": "CC-BY-4.0",
-    "attribution": "AIVideoWatch.com (verified 2026-12-14)",
-    "verifiedAt": "2026-12-14",
+    "attribution": "AIVideoWatch.com (verified 2026-12-15)",
+    "verifiedAt": "2026-12-15",
     "durationPolicy": "Single renders only. Missing or unsupported durations have no estimate. Retry factors apply before rounding.",
     "formula": {
       "singleTryUsd": "exact credits * plan price / allowance when quoted, otherwise usdPerSec * durationSec",
@@ -12,32 +12,32 @@
       "usable3TriesUsd": "singleTryUsd * 3.0"
     },
     "counts": {
-      "models": 34,
+      "models": 35,
       "activePlatforms": 99,
       "totalPublishedPlatforms": 100,
-      "verifiedRates": 3067
+      "verifiedRates": 3170
     },
     "marketMedians": {
       "res720p": {
         "clip5sRaw": 0.42,
-        "clip10sRaw": 0.84,
-        "clip10sUsable2_5x": 2.09,
-        "clip10sUsable3Tries": 2.51,
+        "clip10sRaw": 0.82,
+        "clip10sUsable2_5x": 2.06,
+        "clip10sUsable3Tries": 2.47,
         "clip30sUsable3Tries": 10.99
       },
       "res1080p": {
-        "clip5sRaw": 1.01,
-        "clip10sRaw": 2.02,
-        "clip10sUsable2_5x": 5.05,
-        "clip10sUsable3Tries": 6.06,
-        "clip30sUsable3Tries": 20.03
+        "clip5sRaw": 1.05,
+        "clip10sRaw": 2.09,
+        "clip10sUsable2_5x": 5.23,
+        "clip10sUsable3Tries": 6.27,
+        "clip30sUsable3Tries": 20.05
       },
       "res4k": {
         "clip5sRaw": 2.11,
         "clip10sRaw": 4.22,
         "clip10sUsable2_5x": 10.54,
         "clip10sUsable3Tries": 12.65,
-        "clip30sUsable3Tries": 61.69
+        "clip30sUsable3Tries": 63
       },
       "apiFloor": {
         "apiPlatformCount": 40,
@@ -71,7 +71,7 @@
         "clip10sUsable3TriesUsd": 12.01
       },
       "cheapestApi": {
-        "verifiedAt": "2026-12-13",
+        "verifiedAt": "2026-12-15",
         "toolSlug": "elyum",
         "toolName": "Elyum AI",
         "usdPerSec": 0.5623,
@@ -119,7 +119,7 @@
           "creditsPerTry": 1740
         },
         {
-          "verifiedAt": "2026-12-13",
+          "verifiedAt": "2026-12-15",
           "durationSec": 10,
           "resolution": "1080p-api",
           "singleTryUsd": 5.62,
@@ -127,87 +127,6 @@
           "usable3TriesUsd": 16.87,
           "basisHostSlug": "elyum",
           "basisHostName": "Elyum AI",
-          "basisTier": "Pay-per-sec API",
-          "isApi": true,
-          "creditsPerTry": null
-        }
-      ]
-    },
-    {
-      "slug": "wan-3-0",
-      "name": "Wan 3.0",
-      "creatorCompany": "Alibaba (Tongyi)",
-      "url": "https://aivideowatch.com/models/wan-3-0",
-      "calculatorUrl": "https://aivideowatch.com/cost-per-clip-calculator?model=wan-3-0",
-      "platformCount": 32,
-      "maxResolution": "1080p",
-      "nativeAudio": true,
-      "arbitrageSpreadMultiple": 4.57,
-      "cheapestRetail": {
-        "verifiedAt": "2026-11-25",
-        "toolSlug": "lovart",
-        "toolName": "Lovart",
-        "usdPerSec": 0.1179,
-        "clip10sRawUsd": 1.18,
-        "clip10sUsable3TriesUsd": 3.54
-      },
-      "cheapestApi": {
-        "verifiedAt": "2026-12-14",
-        "toolSlug": "pika-api",
-        "toolName": "Pika API Club",
-        "usdPerSec": 0.13,
-        "clip10sRawUsd": 1.3,
-        "clip10sUsable3TriesUsd": 3.9
-      },
-      "clipExamples": [
-        {
-          "verifiedAt": "2026-11-25",
-          "durationSec": 5,
-          "resolution": "720p",
-          "singleTryUsd": 0.29,
-          "usable2_5xUsd": 0.74,
-          "usable3TriesUsd": 0.88,
-          "basisHostSlug": "lovart",
-          "basisHostName": "Lovart",
-          "basisTier": "Ultimate",
-          "isApi": false,
-          "creditsPerTry": 40
-        },
-        {
-          "verifiedAt": "2026-11-25",
-          "durationSec": 10,
-          "resolution": "1080p",
-          "singleTryUsd": 1.18,
-          "usable2_5xUsd": 2.95,
-          "usable3TriesUsd": 3.54,
-          "basisHostSlug": "lovart",
-          "basisHostName": "Lovart",
-          "basisTier": "Ultimate",
-          "isApi": false,
-          "creditsPerTry": 160
-        },
-        {
-          "verifiedAt": "2026-11-25",
-          "durationSec": 30,
-          "resolution": "1080p",
-          "singleTryUsd": 3.54,
-          "usable2_5xUsd": 8.84,
-          "usable3TriesUsd": 10.61,
-          "basisHostSlug": "lovart",
-          "basisHostName": "Lovart",
-          "basisTier": "Ultimate",
-          "isApi": false,
-          "creditsPerTry": 480
-        },
-        {
-          "verifiedAt": "2026-12-14",
-          "durationSec": 10,
-          "resolution": "1080p-api",
-          "singleTryUsd": 1.3,
-          "usable2_5xUsd": 3.25,
-          "usable3TriesUsd": 3.9,
-          "basisHostSlug": "pika-api",
-          "basisHostName": "Pika API Club",
           "basisTier": "Pay-per-sec API",
           "isApi": true,
           "creditsPerTry": null
@@ -225,7 +144,7 @@
       "nativeAudio": true,
       "arbitrageSpreadMultiple": 5.89,
       "cheapestRetail": {
-        "verifiedAt": "2026-12-06",
+        "verifiedAt": "2026-12-15",
         "toolSlug": "kling",
         "toolName": "Kling AI",
         "usdPerSec": 0.1434,
@@ -233,16 +152,16 @@
         "clip10sUsable3TriesUsd": 4.3
       },
       "cheapestApi": {
-        "verifiedAt": "2026-12-06",
-        "toolSlug": "higgsfield",
-        "toolName": "Higgsfield",
-        "usdPerSec": 0.1879,
-        "clip10sRawUsd": 1.88,
-        "clip10sUsable3TriesUsd": 5.64
+        "verifiedAt": "2026-12-15",
+        "toolSlug": "atlascloud",
+        "toolName": "Atlas Cloud",
+        "usdPerSec": 0.1772,
+        "clip10sRawUsd": 1.77,
+        "clip10sUsable3TriesUsd": 5.32
       },
       "clipExamples": [
         {
-          "verifiedAt": "2026-12-06",
+          "verifiedAt": "2026-12-15",
           "durationSec": 5,
           "resolution": "720p",
           "singleTryUsd": 0.48,
@@ -255,7 +174,7 @@
           "creditsPerTry": 50
         },
         {
-          "verifiedAt": "2026-12-06",
+          "verifiedAt": "2026-12-15",
           "durationSec": 10,
           "resolution": "1080p",
           "singleTryUsd": 1.43,
@@ -268,7 +187,7 @@
           "creditsPerTry": 150
         },
         {
-          "verifiedAt": "2026-12-06",
+          "verifiedAt": "2026-12-15",
           "durationSec": 30,
           "resolution": "1080p",
           "singleTryUsd": 4.3,
@@ -281,14 +200,14 @@
           "creditsPerTry": 450
         },
         {
-          "verifiedAt": "2026-12-06",
+          "verifiedAt": "2026-12-15",
           "durationSec": 10,
           "resolution": "1080p-api",
-          "singleTryUsd": 1.88,
-          "usable2_5xUsd": 4.7,
-          "usable3TriesUsd": 5.64,
-          "basisHostSlug": "higgsfield",
-          "basisHostName": "Higgsfield",
+          "singleTryUsd": 1.77,
+          "usable2_5xUsd": 4.43,
+          "usable3TriesUsd": 5.32,
+          "basisHostSlug": "atlascloud",
+          "basisHostName": "Atlas Cloud",
           "basisTier": "Pay-per-sec API",
           "isApi": true,
           "creditsPerTry": null
@@ -314,7 +233,7 @@
         "clip10sUsable3TriesUsd": 2.9
       },
       "cheapestApi": {
-        "verifiedAt": "2026-12-13",
+        "verifiedAt": "2026-12-15",
         "toolSlug": "elyum",
         "toolName": "Elyum AI",
         "usdPerSec": 0.1567,
@@ -362,7 +281,7 @@
           "creditsPerTry": 420
         },
         {
-          "verifiedAt": "2026-12-13",
+          "verifiedAt": "2026-12-15",
           "durationSec": 10,
           "resolution": "1080p-api",
           "singleTryUsd": 1.57,
@@ -395,7 +314,7 @@
         "clip10sUsable3TriesUsd": 2.28
       },
       "cheapestApi": {
-        "verifiedAt": "2026-12-14",
+        "verifiedAt": "2026-12-15",
         "toolSlug": "poyo",
         "toolName": "PoYo AI",
         "usdPerSec": 0.07,
@@ -404,7 +323,7 @@
       },
       "clipExamples": [
         {
-          "verifiedAt": "2026-12-14",
+          "verifiedAt": "2026-12-15",
           "durationSec": 10,
           "resolution": "1080p",
           "singleTryUsd": 0.7,
@@ -417,7 +336,7 @@
           "creditsPerTry": null
         },
         {
-          "verifiedAt": "2026-12-14",
+          "verifiedAt": "2026-12-15",
           "durationSec": 30,
           "resolution": "1080p",
           "singleTryUsd": 2.1,
@@ -430,7 +349,7 @@
           "creditsPerTry": null
         },
         {
-          "verifiedAt": "2026-12-14",
+          "verifiedAt": "2026-12-15",
           "durationSec": 10,
           "resolution": "1080p-api",
           "singleTryUsd": 0.7,
@@ -463,7 +382,7 @@
         "clip10sUsable3TriesUsd": 4.21
       },
       "cheapestApi": {
-        "verifiedAt": "2026-12-14",
+        "verifiedAt": "2026-12-15",
         "toolSlug": "atlascloud",
         "toolName": "Atlas Cloud",
         "usdPerSec": 0.144,
@@ -498,7 +417,7 @@
           "creditsPerTry": 46.8
         },
         {
-          "verifiedAt": "2026-12-14",
+          "verifiedAt": "2026-12-15",
           "durationSec": 10,
           "resolution": "1080p-api",
           "singleTryUsd": 1.44,
@@ -506,6 +425,74 @@
           "usable3TriesUsd": 4.32,
           "basisHostSlug": "atlascloud",
           "basisHostName": "Atlas Cloud",
+          "basisTier": "Pay-per-sec API",
+          "isApi": true,
+          "creditsPerTry": null
+        }
+      ]
+    },
+    {
+      "slug": "kling-4-5-preview",
+      "name": "Kling 4.5 Preview",
+      "creatorCompany": "Kuaishou",
+      "url": "https://aivideowatch.com/models/kling-4-5-preview",
+      "calculatorUrl": "https://aivideowatch.com/cost-per-clip-calculator?model=kling-4-5-preview",
+      "platformCount": 16,
+      "maxResolution": "1080p",
+      "nativeAudio": true,
+      "arbitrageSpreadMultiple": 11.88,
+      "cheapestRetail": {
+        "verifiedAt": "2026-12-15",
+        "toolSlug": "higgsfield",
+        "toolName": "Higgsfield",
+        "usdPerSec": 0.1042,
+        "clip10sRawUsd": 1.04,
+        "clip10sUsable3TriesUsd": 3.13
+      },
+      "cheapestApi": {
+        "verifiedAt": "2026-12-15",
+        "toolSlug": "poyo",
+        "toolName": "PoYo AI",
+        "usdPerSec": 0.177,
+        "clip10sRawUsd": 1.77,
+        "clip10sUsable3TriesUsd": 5.31
+      },
+      "clipExamples": [
+        {
+          "verifiedAt": "2026-12-15",
+          "durationSec": 10,
+          "resolution": "1080p",
+          "singleTryUsd": 1.04,
+          "usable2_5xUsd": 2.6,
+          "usable3TriesUsd": 3.13,
+          "basisHostSlug": "higgsfield",
+          "basisHostName": "Higgsfield",
+          "basisTier": "Ultra 9K",
+          "isApi": false,
+          "creditsPerTry": 25
+        },
+        {
+          "verifiedAt": "2026-12-15",
+          "durationSec": 30,
+          "resolution": "1080p",
+          "singleTryUsd": 3.13,
+          "usable2_5xUsd": 7.81,
+          "usable3TriesUsd": 9.38,
+          "basisHostSlug": "higgsfield",
+          "basisHostName": "Higgsfield",
+          "basisTier": "Ultra 9K",
+          "isApi": false,
+          "creditsPerTry": 75
+        },
+        {
+          "verifiedAt": "2026-12-15",
+          "durationSec": 10,
+          "resolution": "1080p-api",
+          "singleTryUsd": 1.77,
+          "usable2_5xUsd": 4.43,
+          "usable3TriesUsd": 5.31,
+          "basisHostSlug": "poyo",
+          "basisHostName": "PoYo AI",
           "basisTier": "Pay-per-sec API",
           "isApi": true,
           "creditsPerTry": null
@@ -527,6 +514,87 @@
       "clipExamples": []
     },
     {
+      "slug": "wan-3-0",
+      "name": "Wan 3.0",
+      "creatorCompany": "Alibaba (Tongyi)",
+      "url": "https://aivideowatch.com/models/wan-3-0",
+      "calculatorUrl": "https://aivideowatch.com/cost-per-clip-calculator?model=wan-3-0",
+      "platformCount": 32,
+      "maxResolution": "1080p",
+      "nativeAudio": true,
+      "arbitrageSpreadMultiple": 4.57,
+      "cheapestRetail": {
+        "verifiedAt": "2026-11-25",
+        "toolSlug": "lovart",
+        "toolName": "Lovart",
+        "usdPerSec": 0.1179,
+        "clip10sRawUsd": 1.18,
+        "clip10sUsable3TriesUsd": 3.54
+      },
+      "cheapestApi": {
+        "verifiedAt": "2026-12-15",
+        "toolSlug": "pika-api",
+        "toolName": "Pika API Club",
+        "usdPerSec": 0.13,
+        "clip10sRawUsd": 1.3,
+        "clip10sUsable3TriesUsd": 3.9
+      },
+      "clipExamples": [
+        {
+          "verifiedAt": "2026-11-25",
+          "durationSec": 5,
+          "resolution": "720p",
+          "singleTryUsd": 0.29,
+          "usable2_5xUsd": 0.74,
+          "usable3TriesUsd": 0.88,
+          "basisHostSlug": "lovart",
+          "basisHostName": "Lovart",
+          "basisTier": "Ultimate",
+          "isApi": false,
+          "creditsPerTry": 40
+        },
+        {
+          "verifiedAt": "2026-11-25",
+          "durationSec": 10,
+          "resolution": "1080p",
+          "singleTryUsd": 1.18,
+          "usable2_5xUsd": 2.95,
+          "usable3TriesUsd": 3.54,
+          "basisHostSlug": "lovart",
+          "basisHostName": "Lovart",
+          "basisTier": "Ultimate",
+          "isApi": false,
+          "creditsPerTry": 160
+        },
+        {
+          "verifiedAt": "2026-11-25",
+          "durationSec": 30,
+          "resolution": "1080p",
+          "singleTryUsd": 3.54,
+          "usable2_5xUsd": 8.84,
+          "usable3TriesUsd": 10.61,
+          "basisHostSlug": "lovart",
+          "basisHostName": "Lovart",
+          "basisTier": "Ultimate",
+          "isApi": false,
+          "creditsPerTry": 480
+        },
+        {
+          "verifiedAt": "2026-12-15",
+          "durationSec": 10,
+          "resolution": "1080p-api",
+          "singleTryUsd": 1.3,
+          "usable2_5xUsd": 3.25,
+          "usable3TriesUsd": 3.9,
+          "basisHostSlug": "pika-api",
+          "basisHostName": "Pika API Club",
+          "basisTier": "Pay-per-sec API",
+          "isApi": true,
+          "creditsPerTry": null
+        }
+      ]
+    },
+    {
       "slug": "minimax-h3",
       "name": "MiniMax H3 (Hailuo 3.0)",
       "creatorCompany": "MiniMax",
@@ -538,7 +606,7 @@
       "arbitrageSpreadMultiple": 4.06,
       "cheapestRetail": null,
       "cheapestApi": {
-        "verifiedAt": "2026-12-14",
+        "verifiedAt": "2026-12-15",
         "toolSlug": "piapi",
         "toolName": "PiAPI",
         "usdPerSec": 0.07,
@@ -547,7 +615,7 @@
       },
       "clipExamples": [
         {
-          "verifiedAt": "2026-12-14",
+          "verifiedAt": "2026-12-15",
           "durationSec": 10,
           "resolution": "1080p",
           "singleTryUsd": 0.7,
@@ -560,7 +628,7 @@
           "creditsPerTry": null
         },
         {
-          "verifiedAt": "2026-12-14",
+          "verifiedAt": "2026-12-15",
           "durationSec": 10,
           "resolution": "1080p-api",
           "singleTryUsd": 0.7,
@@ -585,7 +653,7 @@
       "nativeAudio": true,
       "arbitrageSpreadMultiple": 3.35,
       "cheapestRetail": {
-        "verifiedAt": "2026-12-06",
+        "verifiedAt": "2026-12-15",
         "toolSlug": "kling",
         "toolName": "Kling AI",
         "usdPerSec": 0.0765,
@@ -593,7 +661,7 @@
         "clip10sUsable3TriesUsd": 2.29
       },
       "cheapestApi": {
-        "verifiedAt": "2026-12-14",
+        "verifiedAt": "2026-12-15",
         "toolSlug": "pika-api",
         "toolName": "Pika API Club",
         "usdPerSec": 0.09,
@@ -602,7 +670,7 @@
       },
       "clipExamples": [
         {
-          "verifiedAt": "2026-12-06",
+          "verifiedAt": "2026-12-15",
           "durationSec": 5,
           "resolution": "720p",
           "singleTryUsd": 0.29,
@@ -615,7 +683,7 @@
           "creditsPerTry": 30
         },
         {
-          "verifiedAt": "2026-12-06",
+          "verifiedAt": "2026-12-15",
           "durationSec": 10,
           "resolution": "1080p",
           "singleTryUsd": 0.76,
@@ -628,7 +696,7 @@
           "creditsPerTry": 80
         },
         {
-          "verifiedAt": "2026-12-14",
+          "verifiedAt": "2026-12-15",
           "durationSec": 10,
           "resolution": "1080p-api",
           "singleTryUsd": 0.9,
@@ -661,7 +729,7 @@
         "clip10sUsable3TriesUsd": 2.81
       },
       "cheapestApi": {
-        "verifiedAt": "2026-12-14",
+        "verifiedAt": "2026-12-15",
         "toolSlug": "atlascloud",
         "toolName": "Atlas Cloud",
         "usdPerSec": 0.0874,
@@ -670,7 +738,7 @@
       },
       "clipExamples": [
         {
-          "verifiedAt": "2026-11-25",
+          "verifiedAt": "2026-12-15",
           "durationSec": 5,
           "resolution": "720p",
           "singleTryUsd": 0.12,
@@ -683,7 +751,7 @@
           "creditsPerTry": 15
         },
         {
-          "verifiedAt": "2026-12-14",
+          "verifiedAt": "2026-12-15",
           "durationSec": 10,
           "resolution": "1080p",
           "singleTryUsd": 0.87,
@@ -696,7 +764,7 @@
           "creditsPerTry": null
         },
         {
-          "verifiedAt": "2026-12-14",
+          "verifiedAt": "2026-12-15",
           "durationSec": 10,
           "resolution": "1080p-api",
           "singleTryUsd": 0.87,
@@ -719,35 +787,35 @@
       "platformCount": 23,
       "maxResolution": "4k",
       "nativeAudio": true,
-      "arbitrageSpreadMultiple": 2.93,
+      "arbitrageSpreadMultiple": 4.4,
       "cheapestRetail": null,
       "cheapestApi": null,
       "clipExamples": [
         {
-          "verifiedAt": "2026-11-25",
+          "verifiedAt": "2026-12-15",
           "durationSec": 5,
           "resolution": "720p",
-          "singleTryUsd": 0.37,
-          "usable2_5xUsd": 0.92,
-          "usable3TriesUsd": 1.11,
-          "basisHostSlug": "lovart",
-          "basisHostName": "Lovart",
-          "basisTier": "Ultimate",
-          "isApi": false,
-          "creditsPerTry": 50
+          "singleTryUsd": 0.38,
+          "usable2_5xUsd": 0.95,
+          "usable3TriesUsd": 1.14,
+          "basisHostSlug": "evolink",
+          "basisHostName": "EvoLink",
+          "basisTier": "Pay-per-sec API",
+          "isApi": true,
+          "creditsPerTry": null
         },
         {
-          "verifiedAt": "2026-11-25",
+          "verifiedAt": "2026-12-15",
           "durationSec": 8,
           "resolution": "1080p",
-          "singleTryUsd": 0.59,
-          "usable2_5xUsd": 1.47,
-          "usable3TriesUsd": 1.77,
-          "basisHostSlug": "lovart",
-          "basisHostName": "Lovart",
-          "basisTier": "Ultimate",
+          "singleTryUsd": 0.63,
+          "usable2_5xUsd": 1.58,
+          "usable3TriesUsd": 1.89,
+          "basisHostSlug": "hailuo",
+          "basisHostName": "Hailuo AI (MiniMax)",
+          "basisTier": "Standard",
           "isApi": false,
-          "creditsPerTry": 80
+          "creditsPerTry": 60
         }
       ]
     },
@@ -765,20 +833,20 @@
       "cheapestApi": null,
       "clipExamples": [
         {
-          "verifiedAt": "2026-11-25",
+          "verifiedAt": "2026-12-15",
           "durationSec": 5,
           "resolution": "720p",
-          "singleTryUsd": 0.96,
-          "usable2_5xUsd": 2.4,
-          "usable3TriesUsd": 2.87,
-          "basisHostSlug": "lovart",
-          "basisHostName": "Lovart",
-          "basisTier": "Ultimate",
-          "isApi": false,
-          "creditsPerTry": 130
+          "singleTryUsd": 1,
+          "usable2_5xUsd": 2.5,
+          "usable3TriesUsd": 3,
+          "basisHostSlug": "pika-api",
+          "basisHostName": "Pika API Club",
+          "basisTier": "Pay-per-sec API",
+          "isApi": true,
+          "creditsPerTry": null
         },
         {
-          "verifiedAt": "2026-12-14",
+          "verifiedAt": "2026-12-15",
           "durationSec": 8,
           "resolution": "1080p",
           "singleTryUsd": 1.01,
@@ -803,7 +871,7 @@
       "nativeAudio": true,
       "arbitrageSpreadMultiple": 1.38,
       "cheapestRetail": {
-        "verifiedAt": "2026-12-06",
+        "verifiedAt": "2026-12-15",
         "toolSlug": "topview",
         "toolName": "TopView",
         "usdPerSec": 0.288,
@@ -811,7 +879,7 @@
         "clip10sUsable3TriesUsd": 8.64
       },
       "cheapestApi": {
-        "verifiedAt": "2026-12-14",
+        "verifiedAt": "2026-12-15",
         "toolSlug": "pika-api",
         "toolName": "Pika API Club",
         "usdPerSec": 0.09,
@@ -820,7 +888,7 @@
       },
       "clipExamples": [
         {
-          "verifiedAt": "2026-12-14",
+          "verifiedAt": "2026-12-15",
           "durationSec": 5,
           "resolution": "720p",
           "singleTryUsd": 0.34,
@@ -833,7 +901,7 @@
           "creditsPerTry": null
         },
         {
-          "verifiedAt": "2026-12-14",
+          "verifiedAt": "2026-12-15",
           "durationSec": 10,
           "resolution": "1080p",
           "singleTryUsd": 0.9,
@@ -846,7 +914,7 @@
           "creditsPerTry": null
         },
         {
-          "verifiedAt": "2026-12-14",
+          "verifiedAt": "2026-12-15",
           "durationSec": 10,
           "resolution": "1080p-api",
           "singleTryUsd": 0.9,
@@ -888,7 +956,7 @@
       },
       "clipExamples": [
         {
-          "verifiedAt": "2026-12-13",
+          "verifiedAt": "2026-12-15",
           "durationSec": 5,
           "resolution": "720p",
           "singleTryUsd": 0.68,
@@ -939,7 +1007,7 @@
       "nativeAudio": true,
       "arbitrageSpreadMultiple": 3.3,
       "cheapestRetail": {
-        "verifiedAt": "2026-12-14",
+        "verifiedAt": "2026-12-15",
         "toolSlug": "higgsfield",
         "toolName": "Higgsfield",
         "usdPerSec": 0.2292,
@@ -947,7 +1015,7 @@
         "clip10sUsable3TriesUsd": 6.88
       },
       "cheapestApi": {
-        "verifiedAt": "2026-12-14",
+        "verifiedAt": "2026-12-15",
         "toolSlug": "pika-api",
         "toolName": "Pika API Club",
         "usdPerSec": 0.21,
@@ -956,7 +1024,7 @@
       },
       "clipExamples": [
         {
-          "verifiedAt": "2026-12-14",
+          "verifiedAt": "2026-12-15",
           "durationSec": 5,
           "resolution": "720p",
           "singleTryUsd": 0.53,
@@ -969,7 +1037,7 @@
           "creditsPerTry": null
         },
         {
-          "verifiedAt": "2026-12-14",
+          "verifiedAt": "2026-12-15",
           "durationSec": 10,
           "resolution": "1080p",
           "singleTryUsd": 2.1,
@@ -982,7 +1050,7 @@
           "creditsPerTry": null
         },
         {
-          "verifiedAt": "2026-12-14",
+          "verifiedAt": "2026-12-15",
           "durationSec": 30,
           "resolution": "1080p",
           "singleTryUsd": 6.3,
@@ -995,7 +1063,7 @@
           "creditsPerTry": null
         },
         {
-          "verifiedAt": "2026-12-14",
+          "verifiedAt": "2026-12-15",
           "durationSec": 10,
           "resolution": "1080p-api",
           "singleTryUsd": 2.1,
@@ -1028,7 +1096,7 @@
         "clip10sUsable3TriesUsd": 3.73
       },
       "cheapestApi": {
-        "verifiedAt": "2026-12-07",
+        "verifiedAt": "2026-12-15",
         "toolSlug": "evolink",
         "toolName": "EvoLink",
         "usdPerSec": 0.175,
@@ -1063,7 +1131,7 @@
           "creditsPerTry": 180
         },
         {
-          "verifiedAt": "2026-12-07",
+          "verifiedAt": "2026-12-15",
           "durationSec": 10,
           "resolution": "1080p-api",
           "singleTryUsd": 1.75,
@@ -1091,7 +1159,7 @@
       "cheapestApi": null,
       "clipExamples": [
         {
-          "verifiedAt": "2026-12-14",
+          "verifiedAt": "2026-12-15",
           "durationSec": 5,
           "resolution": "720p",
           "singleTryUsd": 0.31,
@@ -1116,7 +1184,7 @@
       "nativeAudio": true,
       "arbitrageSpreadMultiple": 4.8,
       "cheapestRetail": {
-        "verifiedAt": "2026-12-14",
+        "verifiedAt": "2026-12-15",
         "toolSlug": "picsart",
         "toolName": "Picsart",
         "usdPerSec": 0.09,
@@ -1124,7 +1192,7 @@
         "clip10sUsable3TriesUsd": 2.7
       },
       "cheapestApi": {
-        "verifiedAt": "2026-12-14",
+        "verifiedAt": "2026-12-15",
         "toolSlug": "fal",
         "toolName": "fal.ai",
         "usdPerSec": 0.16,
@@ -1133,7 +1201,7 @@
       },
       "clipExamples": [
         {
-          "verifiedAt": "2026-12-14",
+          "verifiedAt": "2026-12-15",
           "durationSec": 10,
           "resolution": "1080p",
           "singleTryUsd": 0.9,
@@ -1146,7 +1214,7 @@
           "creditsPerTry": 30
         },
         {
-          "verifiedAt": "2026-12-14",
+          "verifiedAt": "2026-12-15",
           "durationSec": 10,
           "resolution": "1080p-api",
           "singleTryUsd": 1.6,
@@ -1174,7 +1242,7 @@
       "cheapestApi": null,
       "clipExamples": [
         {
-          "verifiedAt": "2026-12-10",
+          "verifiedAt": "2026-12-15",
           "durationSec": 5,
           "resolution": "720p",
           "singleTryUsd": 0.75,
@@ -1266,14 +1334,7 @@
       "maxResolution": "1080p",
       "nativeAudio": false,
       "arbitrageSpreadMultiple": 3.56,
-      "cheapestRetail": {
-        "verifiedAt": "2026-11-25",
-        "toolSlug": "lovart",
-        "toolName": "Lovart",
-        "usdPerSec": 0.0295,
-        "clip10sRawUsd": 0.29,
-        "clip10sUsable3TriesUsd": 0.88
-      },
+      "cheapestRetail": null,
       "cheapestApi": {
         "verifiedAt": "2026-12-12",
         "toolSlug": "muapi",
@@ -1284,17 +1345,17 @@
       },
       "clipExamples": [
         {
-          "verifiedAt": "2026-11-25",
+          "verifiedAt": "2026-12-12",
           "durationSec": 10,
           "resolution": "1080p",
-          "singleTryUsd": 0.29,
-          "usable2_5xUsd": 0.74,
-          "usable3TriesUsd": 0.88,
-          "basisHostSlug": "lovart",
-          "basisHostName": "Lovart",
-          "basisTier": "Ultimate",
-          "isApi": false,
-          "creditsPerTry": 40
+          "singleTryUsd": 1.05,
+          "usable2_5xUsd": 2.63,
+          "usable3TriesUsd": 3.15,
+          "basisHostSlug": "muapi",
+          "basisHostName": "MuAPI",
+          "basisTier": "Pay-per-sec API",
+          "isApi": true,
+          "creditsPerTry": null
         },
         {
           "verifiedAt": "2026-12-12",
@@ -1325,7 +1386,7 @@
       "cheapestApi": null,
       "clipExamples": [
         {
-          "verifiedAt": "2026-12-07",
+          "verifiedAt": "2026-12-15",
           "durationSec": 5,
           "resolution": "720p",
           "singleTryUsd": 0.2,
@@ -1367,7 +1428,7 @@
       },
       "clipExamples": [
         {
-          "verifiedAt": "2026-12-14",
+          "verifiedAt": "2026-12-15",
           "durationSec": 5,
           "resolution": "720p",
           "singleTryUsd": 0.48,
@@ -1416,52 +1477,52 @@
       "platformCount": 12,
       "maxResolution": "1080p",
       "nativeAudio": true,
-      "arbitrageSpreadMultiple": 2.56,
+      "arbitrageSpreadMultiple": 2.88,
       "cheapestRetail": null,
       "cheapestApi": {
-        "verifiedAt": "2026-12-14",
-        "toolSlug": "fal",
-        "toolName": "fal.ai",
-        "usdPerSec": 0.09,
-        "clip10sRawUsd": 0.9,
-        "clip10sUsable3TriesUsd": 2.7
+        "verifiedAt": "2026-12-15",
+        "toolSlug": "runware",
+        "toolName": "Runware",
+        "usdPerSec": 0.08,
+        "clip10sRawUsd": 0.8,
+        "clip10sUsable3TriesUsd": 2.4
       },
       "clipExamples": [
         {
-          "verifiedAt": "2026-12-14",
+          "verifiedAt": "2026-12-15",
           "durationSec": 5,
           "resolution": "720p",
-          "singleTryUsd": 0.22,
-          "usable2_5xUsd": 0.56,
-          "usable3TriesUsd": 0.68,
-          "basisHostSlug": "fal",
-          "basisHostName": "fal.ai",
+          "singleTryUsd": 0.2,
+          "usable2_5xUsd": 0.5,
+          "usable3TriesUsd": 0.6,
+          "basisHostSlug": "runware",
+          "basisHostName": "Runware",
           "basisTier": "Pay-per-sec API",
           "isApi": true,
           "creditsPerTry": null
         },
         {
-          "verifiedAt": "2026-12-14",
+          "verifiedAt": "2026-12-15",
           "durationSec": 10,
           "resolution": "1080p",
-          "singleTryUsd": 0.9,
-          "usable2_5xUsd": 2.25,
-          "usable3TriesUsd": 2.7,
-          "basisHostSlug": "fal",
-          "basisHostName": "fal.ai",
+          "singleTryUsd": 0.8,
+          "usable2_5xUsd": 2,
+          "usable3TriesUsd": 2.4,
+          "basisHostSlug": "runware",
+          "basisHostName": "Runware",
           "basisTier": "Pay-per-sec API",
           "isApi": true,
           "creditsPerTry": null
         },
         {
-          "verifiedAt": "2026-12-14",
+          "verifiedAt": "2026-12-15",
           "durationSec": 10,
           "resolution": "1080p-api",
-          "singleTryUsd": 0.9,
-          "usable2_5xUsd": 2.25,
-          "usable3TriesUsd": 2.7,
-          "basisHostSlug": "fal",
-          "basisHostName": "fal.ai",
+          "singleTryUsd": 0.8,
+          "usable2_5xUsd": 2,
+          "usable3TriesUsd": 2.4,
+          "basisHostSlug": "runware",
+          "basisHostName": "Runware",
           "basisTier": "Pay-per-sec API",
           "isApi": true,
           "creditsPerTry": null
@@ -1482,7 +1543,7 @@
       "cheapestApi": null,
       "clipExamples": [
         {
-          "verifiedAt": "2026-12-07",
+          "verifiedAt": "2026-12-15",
           "durationSec": 5,
           "resolution": "720p",
           "singleTryUsd": 0.15,
@@ -1495,7 +1556,7 @@
           "creditsPerTry": null
         },
         {
-          "verifiedAt": "2026-12-09",
+          "verifiedAt": "2026-12-15",
           "durationSec": 8,
           "resolution": "1080p",
           "singleTryUsd": 0.39,
@@ -1521,7 +1582,7 @@
       "arbitrageSpreadMultiple": 2.33,
       "cheapestRetail": null,
       "cheapestApi": {
-        "verifiedAt": "2026-12-13",
+        "verifiedAt": "2026-12-15",
         "toolSlug": "kie",
         "toolName": "Kie.ai",
         "usdPerSec": 0.078,
@@ -1530,7 +1591,7 @@
       },
       "clipExamples": [
         {
-          "verifiedAt": "2026-12-13",
+          "verifiedAt": "2026-12-15",
           "durationSec": 5,
           "resolution": "720p",
           "singleTryUsd": 0.27,
@@ -1543,7 +1604,7 @@
           "creditsPerTry": null
         },
         {
-          "verifiedAt": "2026-12-13",
+          "verifiedAt": "2026-12-15",
           "durationSec": 10,
           "resolution": "1080p",
           "singleTryUsd": 0.78,
@@ -1556,7 +1617,7 @@
           "creditsPerTry": null
         },
         {
-          "verifiedAt": "2026-12-13",
+          "verifiedAt": "2026-12-15",
           "durationSec": 10,
           "resolution": "1080p-api",
           "singleTryUsd": 0.78,
@@ -1582,7 +1643,7 @@
       "arbitrageSpreadMultiple": 2.08,
       "cheapestRetail": null,
       "cheapestApi": {
-        "verifiedAt": "2026-12-14",
+        "verifiedAt": "2026-12-15",
         "toolSlug": "hedra",
         "toolName": "Hedra",
         "usdPerSec": 0.4,
@@ -1604,7 +1665,7 @@
           "creditsPerTry": null
         },
         {
-          "verifiedAt": "2026-12-14",
+          "verifiedAt": "2026-12-15",
           "durationSec": 10,
           "resolution": "1080p",
           "singleTryUsd": 4,
@@ -1617,7 +1678,7 @@
           "creditsPerTry": null
         },
         {
-          "verifiedAt": "2026-12-14",
+          "verifiedAt": "2026-12-15",
           "durationSec": 10,
           "resolution": "1080p-api",
           "singleTryUsd": 4,
@@ -1680,7 +1741,7 @@
       },
       "clipExamples": [
         {
-          "verifiedAt": "2026-12-13",
+          "verifiedAt": "2026-12-15",
           "durationSec": 5,
           "resolution": "720p",
           "singleTryUsd": 0.34,
@@ -1730,45 +1791,51 @@
       "maxResolution": "1080p",
       "nativeAudio": false,
       "arbitrageSpreadMultiple": 2.4,
-      "cheapestRetail": {
-        "verifiedAt": "2026-11-30",
-        "toolSlug": "runway",
-        "toolName": "Runway",
-        "usdPerSec": 0.12,
-        "clip10sRawUsd": 1.2,
-        "clip10sUsable3TriesUsd": 3.6
-      },
+      "cheapestRetail": null,
       "cheapestApi": {
-        "verifiedAt": "2026-12-13",
-        "toolSlug": "runway",
-        "toolName": "Runway",
+        "verifiedAt": "2026-12-11",
+        "toolSlug": "replicate",
+        "toolName": "Replicate",
         "usdPerSec": 0.12,
         "clip10sRawUsd": 1.2,
         "clip10sUsable3TriesUsd": 3.6
       },
       "clipExamples": [
         {
-          "verifiedAt": "2026-11-30",
+          "verifiedAt": "2026-12-15",
+          "durationSec": 5,
+          "resolution": "720p",
+          "singleTryUsd": 0.6,
+          "usable2_5xUsd": 1.5,
+          "usable3TriesUsd": 1.8,
+          "basisHostSlug": "runway",
+          "basisHostName": "Runway",
+          "basisTier": "Max",
+          "isApi": false,
+          "creditsPerTry": 60
+        },
+        {
+          "verifiedAt": "2026-12-11",
           "durationSec": 10,
           "resolution": "1080p",
           "singleTryUsd": 1.2,
           "usable2_5xUsd": 3,
           "usable3TriesUsd": 3.6,
-          "basisHostSlug": "runway",
-          "basisHostName": "Runway",
-          "basisTier": "Max",
-          "isApi": false,
-          "creditsPerTry": 120
+          "basisHostSlug": "replicate",
+          "basisHostName": "Replicate",
+          "basisTier": "Pay-per-sec API",
+          "isApi": true,
+          "creditsPerTry": null
         },
         {
-          "verifiedAt": "2026-12-13",
+          "verifiedAt": "2026-12-11",
           "durationSec": 10,
           "resolution": "1080p-api",
           "singleTryUsd": 1.2,
           "usable2_5xUsd": 3,
           "usable3TriesUsd": 3.6,
-          "basisHostSlug": "runway",
-          "basisHostName": "Runway",
+          "basisHostSlug": "replicate",
+          "basisHostName": "Replicate",
           "basisTier": "Pay-per-sec API",
           "isApi": true,
           "creditsPerTry": null
@@ -1787,7 +1854,7 @@
       "arbitrageSpreadMultiple": 1.16,
       "cheapestRetail": null,
       "cheapestApi": {
-        "verifiedAt": "2026-12-13",
+        "verifiedAt": "2026-12-15",
         "toolSlug": "elyum",
         "toolName": "Elyum AI",
         "usdPerSec": 0.2416,
@@ -1796,7 +1863,7 @@
       },
       "clipExamples": [
         {
-          "verifiedAt": "2026-12-13",
+          "verifiedAt": "2026-12-15",
           "durationSec": 5,
           "resolution": "720p",
           "singleTryUsd": 0.6,
@@ -1809,7 +1876,7 @@
           "creditsPerTry": null
         },
         {
-          "verifiedAt": "2026-12-13",
+          "verifiedAt": "2026-12-15",
           "durationSec": 10,
           "resolution": "1080p",
           "singleTryUsd": 2.42,
@@ -1822,7 +1889,7 @@
           "creditsPerTry": null
         },
         {
-          "verifiedAt": "2026-12-13",
+          "verifiedAt": "2026-12-15",
           "durationSec": 30,
           "resolution": "1080p",
           "singleTryUsd": 7.25,
@@ -1835,7 +1902,7 @@
           "creditsPerTry": null
         },
         {
-          "verifiedAt": "2026-12-13",
+          "verifiedAt": "2026-12-15",
           "durationSec": 10,
           "resolution": "1080p-api",
           "singleTryUsd": 2.42,
@@ -1868,7 +1935,7 @@
         "clip10sUsable3TriesUsd": 16.2
       },
       "cheapestApi": {
-        "verifiedAt": "2026-12-13",
+        "verifiedAt": "2026-12-15",
         "toolSlug": "pika-api",
         "toolName": "Pika API Club",
         "usdPerSec": 0.235,
@@ -1877,7 +1944,7 @@
       },
       "clipExamples": [
         {
-          "verifiedAt": "2026-12-13",
+          "verifiedAt": "2026-12-15",
           "durationSec": 5,
           "resolution": "720p",
           "singleTryUsd": 0.79,
@@ -1890,7 +1957,7 @@
           "creditsPerTry": null
         },
         {
-          "verifiedAt": "2026-12-13",
+          "verifiedAt": "2026-12-15",
           "durationSec": 10,
           "resolution": "1080p",
           "singleTryUsd": 2.35,
@@ -1903,7 +1970,7 @@
           "creditsPerTry": null
         },
         {
-          "verifiedAt": "2026-12-13",
+          "verifiedAt": "2026-12-15",
           "durationSec": 10,
           "resolution": "1080p-api",
           "singleTryUsd": 2.35,
@@ -1931,7 +1998,7 @@
       "cheapestApi": null,
       "clipExamples": [
         {
-          "verifiedAt": "2026-12-06",
+          "verifiedAt": "2026-12-15",
           "durationSec": 5,
           "resolution": "720p",
           "singleTryUsd": 0.4,
@@ -1957,7 +2024,7 @@
       "arbitrageSpreadMultiple": null,
       "cheapestRetail": null,
       "cheapestApi": {
-        "verifiedAt": "2026-12-13",
+        "verifiedAt": "2026-12-15",
         "toolSlug": "pika-api",
         "toolName": "Pika API Club",
         "usdPerSec": 0.06,
@@ -1966,7 +2033,7 @@
       },
       "clipExamples": [
         {
-          "verifiedAt": "2026-12-14",
+          "verifiedAt": "2026-12-15",
           "durationSec": 5,
           "resolution": "720p",
           "singleTryUsd": 0.2,
@@ -1979,7 +2046,7 @@
           "creditsPerTry": null
         },
         {
-          "verifiedAt": "2026-12-13",
+          "verifiedAt": "2026-12-15",
           "durationSec": 10,
           "resolution": "1080p",
           "singleTryUsd": 0.6,
@@ -1992,7 +2059,7 @@
           "creditsPerTry": null
         },
         {
-          "verifiedAt": "2026-12-13",
+          "verifiedAt": "2026-12-15",
           "durationSec": 10,
           "resolution": "1080p-api",
           "singleTryUsd": 0.6,
@@ -2055,7 +2122,7 @@
       "rolloverPolicy": "none",
       "apiAvailable": true,
       "clipExamples1080p": {
-        "verifiedAt": "2026-12-06",
+        "verifiedAt": "2026-12-15",
         "resolutionBasis": "1080p",
         "basisModelSlug": "magi-2",
         "basisTier": "Business",
@@ -2068,7 +2135,7 @@
         "clip30sUsable3TriesUsd": 18.9,
         "usable10sClipsPerEntryPlan3Tries": null
       },
-      "verifiedAt": "2026-12-06"
+      "verifiedAt": "2026-12-15"
     },
     {
       "slug": "higgsfield",
@@ -2117,20 +2184,20 @@
       "rolloverPolicy": "topup_only",
       "apiAvailable": false,
       "clipExamples1080p": {
-        "verifiedAt": "2026-11-25",
+        "verifiedAt": "2026-12-15",
         "resolutionBasis": "1080p",
         "basisModelSlug": "gemini-omni-1-2",
         "basisTier": "Wonder",
         "isApi": false,
-        "usdPerSec": 0.1177,
+        "usdPerSec": 0.1155,
         "clip5sRawUsd": 0.59,
-        "clip10sRawUsd": 1.18,
-        "clip10sUsable2_5xUsd": 2.94,
-        "clip10sUsable3TriesUsd": 3.53,
+        "clip10sRawUsd": 1.15,
+        "clip10sUsable2_5xUsd": 2.89,
+        "clip10sUsable3TriesUsd": 3.46,
         "clip30sUsable3TriesUsd": null,
         "usable10sClipsPerEntryPlan3Tries": null
       },
-      "verifiedAt": "2026-11-25"
+      "verifiedAt": "2026-12-15"
     },
     {
       "slug": "pollo",
@@ -2148,7 +2215,7 @@
       "rolloverPolicy": "none",
       "apiAvailable": true,
       "clipExamples1080p": {
-        "verifiedAt": "2026-12-07",
+        "verifiedAt": "2026-12-15",
         "resolutionBasis": "1080p",
         "basisModelSlug": "magi-2",
         "basisTier": "Pay-per-sec API",
@@ -2161,7 +2228,7 @@
         "clip30sUsable3TriesUsd": 7.2,
         "usable10sClipsPerEntryPlan3Tries": null
       },
-      "verifiedAt": "2026-12-07"
+      "verifiedAt": "2026-12-15"
     },
     {
       "slug": "krea",
@@ -2179,7 +2246,7 @@
       "rolloverPolicy": "topup_only",
       "apiAvailable": true,
       "clipExamples1080p": {
-        "verifiedAt": "2026-12-12",
+        "verifiedAt": "2026-12-15",
         "resolutionBasis": "1080p",
         "basisModelSlug": "magi-2",
         "basisTier": "Pay-per-sec API",
@@ -2192,7 +2259,7 @@
         "clip30sUsable3TriesUsd": 9,
         "usable10sClipsPerEntryPlan3Tries": null
       },
-      "verifiedAt": "2026-12-12"
+      "verifiedAt": "2026-12-15"
     },
     {
       "slug": "magnific",
@@ -2272,20 +2339,20 @@
       "rolloverPolicy": "one_month",
       "apiAvailable": true,
       "clipExamples1080p": {
-        "verifiedAt": "2026-11-30",
+        "verifiedAt": "2026-12-15",
         "resolutionBasis": "1080p",
-        "basisModelSlug": "runway-gen-4-5",
-        "basisTier": "Max",
-        "isApi": false,
-        "usdPerSec": 0.12,
-        "clip5sRawUsd": 0.6,
-        "clip10sRawUsd": 1.2,
-        "clip10sUsable2_5xUsd": 3,
-        "clip10sUsable3TriesUsd": 3.6,
+        "basisModelSlug": "gemini-omni-1-1",
+        "basisTier": "Pay-per-sec API",
+        "isApi": true,
+        "usdPerSec": 0.15,
+        "clip5sRawUsd": 0.75,
+        "clip10sRawUsd": 1.5,
+        "clip10sUsable2_5xUsd": 3.75,
+        "clip10sUsable3TriesUsd": 4.5,
         "clip30sUsable3TriesUsd": null,
         "usable10sClipsPerEntryPlan3Tries": null
       },
-      "verifiedAt": "2026-11-30"
+      "verifiedAt": "2026-12-15"
     },
     {
       "slug": "pixverse",
@@ -2303,9 +2370,9 @@
       "rolloverPolicy": "none",
       "apiAvailable": false,
       "clipExamples1080p": {
-        "verifiedAt": "2026-12-06",
+        "verifiedAt": "2026-12-15",
         "resolutionBasis": "1080p",
-        "basisModelSlug": "wan-3-0",
+        "basisModelSlug": "happywan",
         "basisTier": "Premium",
         "isApi": false,
         "usdPerSec": 0.24,
@@ -2316,7 +2383,7 @@
         "clip30sUsable3TriesUsd": 21.6,
         "usable10sClipsPerEntryPlan3Tries": null
       },
-      "verifiedAt": "2026-12-06"
+      "verifiedAt": "2026-12-15"
     },
     {
       "slug": "kling",
@@ -2334,7 +2401,7 @@
       "rolloverPolicy": "none",
       "apiAvailable": true,
       "clipExamples1080p": {
-        "verifiedAt": "2026-12-06",
+        "verifiedAt": "2026-12-15",
         "resolutionBasis": "1080p",
         "basisModelSlug": "kling-3-0",
         "basisTier": "Ultra+",
@@ -2347,7 +2414,7 @@
         "clip30sUsable3TriesUsd": null,
         "usable10sClipsPerEntryPlan3Tries": null
       },
-      "verifiedAt": "2026-12-06"
+      "verifiedAt": "2026-12-15"
     },
     {
       "slug": "hailuo",
@@ -2427,7 +2494,7 @@
       "rolloverPolicy": "topup_only",
       "apiAvailable": true,
       "clipExamples1080p": {
-        "verifiedAt": "2026-11-25",
+        "verifiedAt": "2026-12-15",
         "resolutionBasis": "1080p",
         "basisModelSlug": "wan-3-0",
         "basisTier": "Fancy (base 8,550 tier)",
@@ -2440,7 +2507,7 @@
         "clip30sUsable3TriesUsd": 13,
         "usable10sClipsPerEntryPlan3Tries": null
       },
-      "verifiedAt": "2026-11-25"
+      "verifiedAt": "2026-12-15"
     },
     {
       "slug": "pika-api",
@@ -2458,7 +2525,7 @@
       "rolloverPolicy": "payg_wallet",
       "apiAvailable": true,
       "clipExamples1080p": {
-        "verifiedAt": "2026-12-13",
+        "verifiedAt": "2026-12-15",
         "resolutionBasis": "1080p",
         "basisModelSlug": "pika-2-5",
         "basisTier": "Pay-per-sec API",
@@ -2471,7 +2538,7 @@
         "clip30sUsable3TriesUsd": null,
         "usable10sClipsPerEntryPlan3Tries": null
       },
-      "verifiedAt": "2026-12-13"
+      "verifiedAt": "2026-12-15"
     },
     {
       "slug": "invideo",
@@ -2613,7 +2680,7 @@
       "rolloverPolicy": "none",
       "apiAvailable": true,
       "clipExamples1080p": {
-        "verifiedAt": "2026-12-13",
+        "verifiedAt": "2026-12-15",
         "resolutionBasis": "1080p",
         "basisModelSlug": "magi-2",
         "basisTier": "Pay-per-sec API",
@@ -2626,7 +2693,7 @@
         "clip30sUsable3TriesUsd": 7.2,
         "usable10sClipsPerEntryPlan3Tries": null
       },
-      "verifiedAt": "2026-12-13"
+      "verifiedAt": "2026-12-15"
     },
     {
       "slug": "artlist",
@@ -2706,20 +2773,20 @@
       "rolloverPolicy": "none",
       "apiAvailable": false,
       "clipExamples1080p": {
-        "verifiedAt": null,
-        "resolutionBasis": null,
-        "basisModelSlug": null,
-        "basisTier": null,
-        "isApi": null,
-        "usdPerSec": null,
-        "clip5sRawUsd": null,
-        "clip10sRawUsd": null,
-        "clip10sUsable2_5xUsd": null,
-        "clip10sUsable3TriesUsd": null,
-        "clip30sUsable3TriesUsd": null,
+        "verifiedAt": "2026-12-15",
+        "resolutionBasis": "1080p",
+        "basisModelSlug": "kling-4-5-preview",
+        "basisTier": "Master",
+        "isApi": false,
+        "usdPerSec": 0.5733,
+        "clip5sRawUsd": 2.87,
+        "clip10sRawUsd": 5.73,
+        "clip10sUsable2_5xUsd": 14.33,
+        "clip10sUsable3TriesUsd": 17.2,
+        "clip30sUsable3TriesUsd": 51.6,
         "usable10sClipsPerEntryPlan3Tries": null
       },
-      "verifiedAt": "2026-12-07"
+      "verifiedAt": "2026-12-15"
     },
     {
       "slug": "magichour",
@@ -2768,7 +2835,7 @@
       "rolloverPolicy": "payg_wallet",
       "apiAvailable": true,
       "clipExamples1080p": {
-        "verifiedAt": "2026-12-13",
+        "verifiedAt": "2026-12-15",
         "resolutionBasis": "1080p",
         "basisModelSlug": "ltx-2-5",
         "basisTier": "Pay-per-sec API",
@@ -2781,7 +2848,7 @@
         "clip30sUsable3TriesUsd": null,
         "usable10sClipsPerEntryPlan3Tries": null
       },
-      "verifiedAt": "2026-12-13"
+      "verifiedAt": "2026-12-15"
     },
     {
       "slug": "wavespeed",
@@ -2799,20 +2866,20 @@
       "rolloverPolicy": "payg_wallet",
       "apiAvailable": true,
       "clipExamples1080p": {
-        "verifiedAt": "2026-12-07",
+        "verifiedAt": "2026-12-15",
         "resolutionBasis": "1080p",
         "basisModelSlug": "happywan",
         "basisTier": "Pay-per-sec API",
         "isApi": true,
-        "usdPerSec": 0.2,
-        "clip5sRawUsd": 1,
-        "clip10sRawUsd": 2,
-        "clip10sUsable2_5xUsd": 5,
-        "clip10sUsable3TriesUsd": 6,
-        "clip30sUsable3TriesUsd": 18,
+        "usdPerSec": 0.19,
+        "clip5sRawUsd": 0.95,
+        "clip10sRawUsd": 1.9,
+        "clip10sUsable2_5xUsd": 4.75,
+        "clip10sUsable3TriesUsd": 5.7,
+        "clip30sUsable3TriesUsd": 17.1,
         "usable10sClipsPerEntryPlan3Tries": null
       },
-      "verifiedAt": "2026-12-07"
+      "verifiedAt": "2026-12-15"
     },
     {
       "slug": "fal",
@@ -2830,7 +2897,7 @@
       "rolloverPolicy": "payg_wallet",
       "apiAvailable": true,
       "clipExamples1080p": {
-        "verifiedAt": "2026-12-14",
+        "verifiedAt": "2026-12-15",
         "resolutionBasis": "1080p",
         "basisModelSlug": "pixverse-v6",
         "basisTier": "Pay-per-sec API",
@@ -2843,7 +2910,7 @@
         "clip30sUsable3TriesUsd": null,
         "usable10sClipsPerEntryPlan3Tries": null
       },
-      "verifiedAt": "2026-12-14"
+      "verifiedAt": "2026-12-15"
     },
     {
       "slug": "replicate",
@@ -3029,7 +3096,7 @@
         "clip30sUsable3TriesUsd": null,
         "usable10sClipsPerEntryPlan3Tries": null
       },
-      "verifiedAt": "2026-12-14"
+      "verifiedAt": "2026-12-15"
     },
     {
       "slug": "vidu",
@@ -3202,7 +3269,7 @@
       "rolloverPolicy": "none",
       "apiAvailable": true,
       "clipExamples1080p": {
-        "verifiedAt": "2026-12-10",
+        "verifiedAt": "2026-12-15",
         "resolutionBasis": "1080p",
         "basisModelSlug": "ltx-2-5",
         "basisTier": "Pay-per-sec API",
@@ -3215,7 +3282,7 @@
         "clip30sUsable3TriesUsd": null,
         "usable10sClipsPerEntryPlan3Tries": null
       },
-      "verifiedAt": "2026-12-10"
+      "verifiedAt": "2026-12-15"
     },
     {
       "slug": "dzine",
@@ -3264,7 +3331,7 @@
       "rolloverPolicy": "topup_only",
       "apiAvailable": false,
       "clipExamples1080p": {
-        "verifiedAt": "2026-12-05",
+        "verifiedAt": "2026-12-15",
         "resolutionBasis": "1080p",
         "basisModelSlug": "magi-2",
         "basisTier": "Lite",
@@ -3277,7 +3344,7 @@
         "clip30sUsable3TriesUsd": 20.05,
         "usable10sClipsPerEntryPlan3Tries": 1
       },
-      "verifiedAt": "2026-12-05"
+      "verifiedAt": "2026-12-15"
     },
     {
       "slug": "nightcafe",
@@ -3326,7 +3393,7 @@
       "rolloverPolicy": "none",
       "apiAvailable": true,
       "clipExamples1080p": {
-        "verifiedAt": "2026-12-14",
+        "verifiedAt": "2026-12-15",
         "resolutionBasis": "1080p",
         "basisModelSlug": "minimax-h3-max",
         "basisTier": "Pro",
@@ -3339,7 +3406,7 @@
         "clip30sUsable3TriesUsd": null,
         "usable10sClipsPerEntryPlan3Tries": 5
       },
-      "verifiedAt": "2026-12-14"
+      "verifiedAt": "2026-12-15"
     },
     {
       "slug": "genmo",
@@ -3421,15 +3488,15 @@
       "clipExamples1080p": {
         "verifiedAt": "2026-11-25",
         "resolutionBasis": "1080p",
-        "basisModelSlug": "hailuo-2-3",
+        "basisModelSlug": "wan-3-0",
         "basisTier": "Ultimate",
         "isApi": false,
-        "usdPerSec": 0.0295,
-        "clip5sRawUsd": 0.15,
-        "clip10sRawUsd": 0.29,
-        "clip10sUsable2_5xUsd": 0.74,
-        "clip10sUsable3TriesUsd": 0.88,
-        "clip30sUsable3TriesUsd": null,
+        "usdPerSec": 0.1179,
+        "clip5sRawUsd": 0.59,
+        "clip10sRawUsd": 1.18,
+        "clip10sUsable2_5xUsd": 2.95,
+        "clip10sUsable3TriesUsd": 3.54,
+        "clip30sUsable3TriesUsd": 10.61,
         "usable10sClipsPerEntryPlan3Tries": null
       },
       "verifiedAt": "2026-11-25"
@@ -3450,9 +3517,9 @@
       "rolloverPolicy": "topup_only",
       "apiAvailable": true,
       "clipExamples1080p": {
-        "verifiedAt": "2026-12-07",
+        "verifiedAt": "2026-12-15",
         "resolutionBasis": "1080p",
-        "basisModelSlug": "wan-3-0",
+        "basisModelSlug": "happywan",
         "basisTier": "Pay-per-sec API",
         "isApi": true,
         "usdPerSec": 0.2,
@@ -3463,7 +3530,7 @@
         "clip30sUsable3TriesUsd": 18,
         "usable10sClipsPerEntryPlan3Tries": null
       },
-      "verifiedAt": "2026-12-07"
+      "verifiedAt": "2026-12-15"
     },
     {
       "slug": "grok-imagine",
@@ -3481,7 +3548,7 @@
       "rolloverPolicy": "payg_wallet",
       "apiAvailable": true,
       "clipExamples1080p": {
-        "verifiedAt": "2026-12-13",
+        "verifiedAt": "2026-12-15",
         "resolutionBasis": "1080p",
         "basisModelSlug": "grok-imagine-1-5",
         "basisTier": "Pay-per-sec API",
@@ -3494,7 +3561,7 @@
         "clip30sUsable3TriesUsd": null,
         "usable10sClipsPerEntryPlan3Tries": null
       },
-      "verifiedAt": "2026-12-13"
+      "verifiedAt": "2026-12-15"
     },
     {
       "slug": "byteplus-modelark",
@@ -3822,7 +3889,7 @@
       "rolloverPolicy": "n_a",
       "apiAvailable": true,
       "clipExamples1080p": {
-        "verifiedAt": "2026-12-13",
+        "verifiedAt": "2026-12-15",
         "resolutionBasis": "1080p",
         "basisModelSlug": "gemini-omni-1-2",
         "basisTier": "Pay-per-sec API",
@@ -3835,7 +3902,7 @@
         "clip30sUsable3TriesUsd": null,
         "usable10sClipsPerEntryPlan3Tries": null
       },
-      "verifiedAt": "2026-12-13"
+      "verifiedAt": "2026-12-15"
     },
     {
       "slug": "aimlapi",
@@ -3853,7 +3920,7 @@
       "rolloverPolicy": "payg_wallet",
       "apiAvailable": true,
       "clipExamples1080p": {
-        "verifiedAt": "2026-12-14",
+        "verifiedAt": "2026-12-15",
         "resolutionBasis": "1080p",
         "basisModelSlug": "kling-3-0",
         "basisTier": "Pay-per-sec API",
@@ -3866,7 +3933,7 @@
         "clip30sUsable3TriesUsd": null,
         "usable10sClipsPerEntryPlan3Tries": null
       },
-      "verifiedAt": "2026-12-14"
+      "verifiedAt": "2026-12-15"
     },
     {
       "slug": "piapi",
@@ -3884,7 +3951,7 @@
       "rolloverPolicy": "topup_only",
       "apiAvailable": true,
       "clipExamples1080p": {
-        "verifiedAt": "2026-12-14",
+        "verifiedAt": "2026-12-15",
         "resolutionBasis": "1080p",
         "basisModelSlug": "minimax-h3",
         "basisTier": "Pay-per-sec API",
@@ -3897,7 +3964,7 @@
         "clip30sUsable3TriesUsd": null,
         "usable10sClipsPerEntryPlan3Tries": null
       },
-      "verifiedAt": "2026-12-14"
+      "verifiedAt": "2026-12-15"
     },
     {
       "slug": "novita-ai",
@@ -3946,7 +4013,7 @@
       "rolloverPolicy": "topup_only",
       "apiAvailable": true,
       "clipExamples1080p": {
-        "verifiedAt": "2026-12-14",
+        "verifiedAt": "2026-12-15",
         "resolutionBasis": "1080p",
         "basisModelSlug": "magi-2",
         "basisTier": "Pay-per-sec API",
@@ -3959,7 +4026,7 @@
         "clip30sUsable3TriesUsd": 7.65,
         "usable10sClipsPerEntryPlan3Tries": null
       },
-      "verifiedAt": "2026-12-14"
+      "verifiedAt": "2026-12-15"
     },
     {
       "slug": "modelslab",
@@ -4008,7 +4075,7 @@
       "rolloverPolicy": "payg_wallet",
       "apiAvailable": true,
       "clipExamples1080p": {
-        "verifiedAt": "2026-12-14",
+        "verifiedAt": "2026-12-15",
         "resolutionBasis": "1080p",
         "basisModelSlug": "magi-2",
         "basisTier": "Pay-per-sec API",
@@ -4021,7 +4088,7 @@
         "clip30sUsable3TriesUsd": 7.2,
         "usable10sClipsPerEntryPlan3Tries": null
       },
-      "verifiedAt": "2026-12-14"
+      "verifiedAt": "2026-12-15"
     },
     {
       "slug": "siliconflow",
@@ -4070,7 +4137,7 @@
       "rolloverPolicy": "payg_wallet",
       "apiAvailable": true,
       "clipExamples1080p": {
-        "verifiedAt": "2026-12-13",
+        "verifiedAt": "2026-12-15",
         "resolutionBasis": "1080p",
         "basisModelSlug": "vidu-q4",
         "basisTier": "Pay-per-sec API",
@@ -4083,7 +4150,7 @@
         "clip30sUsable3TriesUsd": null,
         "usable10sClipsPerEntryPlan3Tries": null
       },
-      "verifiedAt": "2026-12-13"
+      "verifiedAt": "2026-12-15"
     },
     {
       "slug": "302-ai",
@@ -4101,7 +4168,7 @@
       "rolloverPolicy": "payg_wallet",
       "apiAvailable": true,
       "clipExamples1080p": {
-        "verifiedAt": "2026-12-14",
+        "verifiedAt": "2026-12-15",
         "resolutionBasis": "1080p",
         "basisModelSlug": "kling-3-0",
         "basisTier": "Pay-per-sec API",
@@ -4114,7 +4181,7 @@
         "clip30sUsable3TriesUsd": null,
         "usable10sClipsPerEntryPlan3Tries": null
       },
-      "verifiedAt": "2026-12-14"
+      "verifiedAt": "2026-12-15"
     },
     {
       "slug": "evolink",
@@ -4132,20 +4199,20 @@
       "rolloverPolicy": "payg_wallet",
       "apiAvailable": true,
       "clipExamples1080p": {
-        "verifiedAt": "2026-12-07",
+        "verifiedAt": "2026-12-15",
         "resolutionBasis": "1080p",
         "basisModelSlug": "magi-2",
         "basisTier": "Pay-per-sec API",
         "isApi": true,
-        "usdPerSec": 0.08,
-        "clip5sRawUsd": 0.4,
-        "clip10sRawUsd": 0.8,
-        "clip10sUsable2_5xUsd": 2,
-        "clip10sUsable3TriesUsd": 2.4,
-        "clip30sUsable3TriesUsd": 7.2,
+        "usdPerSec": 0.072,
+        "clip5sRawUsd": 0.36,
+        "clip10sRawUsd": 0.72,
+        "clip10sUsable2_5xUsd": 1.8,
+        "clip10sUsable3TriesUsd": 2.16,
+        "clip30sUsable3TriesUsd": 6.48,
         "usable10sClipsPerEntryPlan3Tries": null
       },
-      "verifiedAt": "2026-12-07"
+      "verifiedAt": "2026-12-15"
     },
     {
       "slug": "together-ai",
@@ -4194,7 +4261,7 @@
       "rolloverPolicy": "payg_wallet",
       "apiAvailable": true,
       "clipExamples1080p": {
-        "verifiedAt": "2026-12-14",
+        "verifiedAt": "2026-12-15",
         "resolutionBasis": "1080p",
         "basisModelSlug": "pixverse-v6",
         "basisTier": "Pay-per-sec API",
@@ -4207,7 +4274,7 @@
         "clip30sUsable3TriesUsd": null,
         "usable10sClipsPerEntryPlan3Tries": null
       },
-      "verifiedAt": "2026-12-14"
+      "verifiedAt": "2026-12-15"
     },
     {
       "slug": "runcomfy",
@@ -4225,7 +4292,7 @@
       "rolloverPolicy": "payg_wallet",
       "apiAvailable": true,
       "clipExamples1080p": {
-        "verifiedAt": "2026-12-12",
+        "verifiedAt": "2026-12-15",
         "resolutionBasis": "1080p",
         "basisModelSlug": "magi-2",
         "basisTier": "Pay-per-sec API",
@@ -4238,7 +4305,7 @@
         "clip30sUsable3TriesUsd": 7.2,
         "usable10sClipsPerEntryPlan3Tries": null
       },
-      "verifiedAt": "2026-12-12"
+      "verifiedAt": "2026-12-15"
     },
     {
       "slug": "runpod",
@@ -4256,7 +4323,7 @@
       "rolloverPolicy": "payg_wallet",
       "apiAvailable": true,
       "clipExamples1080p": {
-        "verifiedAt": "2026-12-14",
+        "verifiedAt": "2026-12-15",
         "resolutionBasis": "1080p",
         "basisModelSlug": "seedance-2-5",
         "basisTier": "Pay-per-sec API",
@@ -4269,7 +4336,7 @@
         "clip30sUsable3TriesUsd": 81,
         "usable10sClipsPerEntryPlan3Tries": null
       },
-      "verifiedAt": "2026-12-14"
+      "verifiedAt": "2026-12-15"
     },
     {
       "slug": "runware",
@@ -4411,7 +4478,7 @@
       "rolloverPolicy": "payg_wallet",
       "apiAvailable": true,
       "clipExamples1080p": {
-        "verifiedAt": "2026-12-14",
+        "verifiedAt": "2026-12-15",
         "resolutionBasis": "1080p",
         "basisModelSlug": "magi-2",
         "basisTier": "Pay-per-sec API",
@@ -4424,7 +4491,7 @@
         "clip30sUsable3TriesUsd": 6.3,
         "usable10sClipsPerEntryPlan3Tries": null
       },
-      "verifiedAt": "2026-12-14"
+      "verifiedAt": "2026-12-15"
     },
     {
       "slug": "apimodels",
@@ -4442,7 +4509,7 @@
       "rolloverPolicy": "payg_wallet",
       "apiAvailable": true,
       "clipExamples1080p": {
-        "verifiedAt": "2026-12-12",
+        "verifiedAt": "2026-12-15",
         "resolutionBasis": "1080p",
         "basisModelSlug": "magi-2",
         "basisTier": "Pay-per-sec API",
@@ -4455,7 +4522,7 @@
         "clip30sUsable3TriesUsd": 9,
         "usable10sClipsPerEntryPlan3Tries": null
       },
-      "verifiedAt": "2026-12-12"
+      "verifiedAt": "2026-12-15"
     },
     {
       "slug": "kaiber",
@@ -4938,7 +5005,7 @@
       "rolloverPolicy": "payg_wallet",
       "apiAvailable": true,
       "clipExamples1080p": {
-        "verifiedAt": "2026-12-13",
+        "verifiedAt": "2026-12-15",
         "resolutionBasis": "1080p",
         "basisModelSlug": "kling-3-0-omni",
         "basisTier": "Pay-per-sec API",
@@ -4951,7 +5018,7 @@
         "clip30sUsable3TriesUsd": null,
         "usable10sClipsPerEntryPlan3Tries": null
       },
-      "verifiedAt": "2026-12-13"
+      "verifiedAt": "2026-12-15"
     },
     {
       "slug": "renderforest",
@@ -4969,7 +5036,7 @@
       "rolloverPolicy": "none",
       "apiAvailable": false,
       "clipExamples1080p": {
-        "verifiedAt": "2026-12-04",
+        "verifiedAt": "2026-12-15",
         "resolutionBasis": "1080p",
         "basisModelSlug": "seedance-2-5",
         "basisTier": "Lite",
@@ -4982,7 +5049,7 @@
         "clip30sUsable3TriesUsd": null,
         "usable10sClipsPerEntryPlan3Tries": 0
       },
-      "verifiedAt": "2026-12-04"
+      "verifiedAt": "2026-12-15"
     },
     {
       "slug": "makeugc",

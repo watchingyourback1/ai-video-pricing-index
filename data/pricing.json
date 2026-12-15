@@ -5,33 +5,33 @@
     "license": "CC BY 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
     "attribution": "https://aivideowatch.com",
-    "attributionText": "Source: AIVideoWatch.com (latest provider check 2026-12-14)",
+    "attributionText": "Source: AIVideoWatch.com (latest provider check 2026-12-15)",
     "methodologyUrl": "https://aivideowatch.com/methodology",
     "llmsTxtUrl": "https://aivideowatch.com/llms.txt",
-    "lastVerifiedAt": "2026-12-14",
+    "lastVerifiedAt": "2026-12-15",
     "verificationScope": "Most recent provider check. See each offer for its own date.",
     "modelPricesUrl": "https://aivideowatch.com/api/v1/models.json",
     "outputEstimates": "Monthly output estimates are retired. Use the model, plan, resolution and supported duration for clip costs.",
     "coverage": {
-      "publishedRates": 3309,
-      "recentRates": 2418,
+      "publishedRates": 3412,
+      "recentRates": 3007,
       "oldestRateDate": "2026-11-25",
-      "newestRateDate": "2026-12-14",
-      "recentPercent": 73.1
+      "newestRateDate": "2026-12-15",
+      "recentPercent": 88.1
     },
     "lastSyncedAt": "2026-12-12T04:39:23.531Z",
-    "generatedAt": "2026-12-14T07:59:17.088Z",
+    "generatedAt": "2026-12-15T07:37:50.755Z",
     "toolCount": 100,
     "activeToolCount": 99,
-    "modelCount": 35,
+    "modelCount": 36,
     "planCount": 413
   },
   "marketSummary": {
     "median1080pPerSecUsd": 0.168,
     "median1080pPerMinUsd": 10.08,
-    "median720pPerMinUsd": 6.3,
-    "medianApi1080pPerSecUsd": 0.14,
-    "medianApi1080pPerMinUsd": 8.4,
+    "median720pPerMinUsd": 6.6,
+    "medianApi1080pPerSecUsd": 0.14200000000000002,
+    "medianApi1080pPerMinUsd": 8.52,
     "cheapest1080p": {
       "slug": "anam",
       "name": "Anam",
@@ -75,7 +75,7 @@
       "canonicalUrl": "https://aivideowatch.com/tools/elyum",
       "websiteUrl": "https://elyum.ai",
       "pricingUrl": "https://elyum.ai/pricing",
-      "verifiedAt": "2026-12-13",
+      "verifiedAt": "2026-12-15",
       "currencyNative": "USD",
       "billingModel": "hybrid_sub_and_api",
       "hasFreeTier": false,
@@ -87,20 +87,20 @@
       "hasEntryTierLock": false,
       "entryTierLockSummary": null,
       "effectiveCostPerSec720pUsd": 0.1331,
-      "effectiveCostPerSec1080pUsd": 0.1748,
+      "effectiveCostPerSec1080pUsd": 0.1807,
       "effectiveCostPerSec4kUsd": 0.5876,
       "effectiveCostPer10s720pUsd": 1.33,
-      "effectiveCostPer10s1080pUsd": 1.75,
+      "effectiveCostPer10s1080pUsd": 1.81,
       "effectiveCostPer10s4kUsd": 5.88,
       "effectiveCostPerMin720pUsd": 7.98,
-      "effectiveCostPerMin1080pUsd": 10.49,
+      "effectiveCostPerMin1080pUsd": 10.84,
       "effectiveCostPerMin4kUsd": 35.26,
       "apiAvailable": true,
       "apiMinCostPerSecUsd": 0.0229,
-      "api1080pCostPerSecUsd": 0.23,
-      "valueScore": 86.4,
+      "api1080pCostPerSecUsd": 0.2202,
+      "valueScore": 86.1,
       "valueScoreBreakdown": {
-        "price_efficiency_score": 31.4,
+        "price_efficiency_score": 31.1,
         "capability_score": 25,
         "flexibility_score": 15,
         "transparency_score": 15
@@ -134,7 +134,7 @@
         "multi_model_aggregator": true,
         "upscaling_4k": true
       },
-      "modelsHostedCount": 24,
+      "modelsHostedCount": 25,
       "verdictBluf": "Elyum AI Plus costs $9 per month with 900 credits. Clip prices depend on the model and settings.",
       "plans": [
         {
@@ -156,7 +156,7 @@
           "commercialRights": true,
           "modelAccessNote": "\"Every video + image model\"",
           "promoNote": null,
-          "lastVerifiedAt": "2026-12-14"
+          "lastVerifiedAt": "2026-12-15"
         },
         {
           "planSlug": "plus-1-500-credits",
@@ -177,7 +177,7 @@
           "commercialRights": true,
           "modelAccessNote": null,
           "promoNote": null,
-          "lastVerifiedAt": "2026-12-14"
+          "lastVerifiedAt": "2026-12-15"
         },
         {
           "planSlug": "plus-2-000-credits",
@@ -198,7 +198,7 @@
           "commercialRights": true,
           "modelAccessNote": null,
           "promoNote": null,
-          "lastVerifiedAt": "2026-12-14"
+          "lastVerifiedAt": "2026-12-15"
         },
         {
           "planSlug": "plus-3-000-credits",
@@ -219,7 +219,7 @@
           "commercialRights": true,
           "modelAccessNote": null,
           "promoNote": null,
-          "lastVerifiedAt": "2026-12-14"
+          "lastVerifiedAt": "2026-12-15"
         },
         {
           "planSlug": "pro",
@@ -240,7 +240,7 @@
           "commercialRights": true,
           "modelAccessNote": "Everything in the lower plan + unlimited images on listed models",
           "promoNote": null,
-          "lastVerifiedAt": "2026-12-14"
+          "lastVerifiedAt": "2026-12-15"
         },
         {
           "planSlug": "pro-5-000-credits",
@@ -261,7 +261,7 @@
           "commercialRights": true,
           "modelAccessNote": null,
           "promoNote": null,
-          "lastVerifiedAt": "2026-12-14"
+          "lastVerifiedAt": "2026-12-15"
         },
         {
           "planSlug": "pro-7-000-credits",
@@ -282,7 +282,7 @@
           "commercialRights": true,
           "modelAccessNote": null,
           "promoNote": null,
-          "lastVerifiedAt": "2026-12-14"
+          "lastVerifiedAt": "2026-12-15"
         },
         {
           "planSlug": "ultra",
@@ -303,7 +303,7 @@
           "commercialRights": true,
           "modelAccessNote": "Everything in the lower plan + unlimited images on listed models",
           "promoNote": null,
-          "lastVerifiedAt": "2026-12-14"
+          "lastVerifiedAt": "2026-12-15"
         },
         {
           "planSlug": "pro-10-000-credits",
@@ -324,7 +324,7 @@
           "commercialRights": true,
           "modelAccessNote": null,
           "promoNote": null,
-          "lastVerifiedAt": "2026-12-14"
+          "lastVerifiedAt": "2026-12-15"
         },
         {
           "planSlug": "ultra-12-000-credits",
@@ -345,7 +345,7 @@
           "commercialRights": true,
           "modelAccessNote": null,
           "promoNote": null,
-          "lastVerifiedAt": "2026-12-14"
+          "lastVerifiedAt": "2026-12-15"
         },
         {
           "planSlug": "ultra-15-000-credits",
@@ -366,7 +366,7 @@
           "commercialRights": true,
           "modelAccessNote": null,
           "promoNote": null,
-          "lastVerifiedAt": "2026-12-14"
+          "lastVerifiedAt": "2026-12-15"
         },
         {
           "planSlug": "ultra-20-000-credits",
@@ -387,7 +387,7 @@
           "commercialRights": true,
           "modelAccessNote": null,
           "promoNote": null,
-          "lastVerifiedAt": "2026-12-14"
+          "lastVerifiedAt": "2026-12-15"
         },
         {
           "planSlug": "ultra-30-000-credits",
@@ -408,7 +408,7 @@
           "commercialRights": true,
           "modelAccessNote": null,
           "promoNote": null,
-          "lastVerifiedAt": "2026-12-14"
+          "lastVerifiedAt": "2026-12-15"
         },
         {
           "planSlug": "free",
@@ -455,21 +455,21 @@
       "maxAnnualDiscountPct": 68.9,
       "hasEntryTierLock": true,
       "entryTierLockSummary": "Access to all models; cheapest monthly tier with listed access; sale $8 is promo only",
-      "effectiveCostPerSec720pUsd": 0.27,
+      "effectiveCostPerSec720pUsd": 0.288,
       "effectiveCostPerSec1080pUsd": 0.3888,
       "effectiveCostPerSec4kUsd": 1.08,
-      "effectiveCostPer10s720pUsd": 2.7,
+      "effectiveCostPer10s720pUsd": 2.88,
       "effectiveCostPer10s1080pUsd": 3.89,
       "effectiveCostPer10s4kUsd": 10.8,
-      "effectiveCostPerMin720pUsd": 16.2,
+      "effectiveCostPerMin720pUsd": 17.28,
       "effectiveCostPerMin1080pUsd": 23.33,
       "effectiveCostPerMin4kUsd": 64.8,
       "apiAvailable": true,
       "apiMinCostPerSecUsd": 0.28,
       "api1080pCostPerSecUsd": 1.5,
-      "valueScore": 60.5,
+      "valueScore": 60.8,
       "valueScoreBreakdown": {
-        "price_efficiency_score": 15,
+        "price_efficiency_score": 15.3,
         "capability_score": 23.5,
         "flexibility_score": 7,
         "transparency_score": 15
@@ -543,7 +543,7 @@
           "commercialRights": true,
           "modelAccessNote": "Access to all models; cheapest monthly tier with listed access; sale $8 is promo only",
           "promoNote": "Current sale $8. List price $18. Duration unconfirmed.",
-          "lastVerifiedAt": "2026-12-14"
+          "lastVerifiedAt": "2026-12-15"
         },
         {
           "planSlug": "plus",
@@ -564,7 +564,7 @@
           "commercialRights": true,
           "modelAccessNote": "Access to all models; sale is promo only",
           "promoNote": "Current sale $24. List price $36. Duration unconfirmed.",
-          "lastVerifiedAt": "2026-12-14"
+          "lastVerifiedAt": "2026-12-15"
         },
         {
           "planSlug": "team-per-seat",
@@ -606,7 +606,7 @@
           "commercialRights": true,
           "modelAccessNote": "Access to all models; sale is promo only",
           "promoNote": "Current sale $58. List price $75. Duration unconfirmed.",
-          "lastVerifiedAt": "2026-12-14"
+          "lastVerifiedAt": "2026-12-15"
         },
         {
           "planSlug": "team",
@@ -648,7 +648,7 @@
           "commercialRights": true,
           "modelAccessNote": "Access to all models; sale is promo only",
           "promoNote": "Current sale $112. List price $150. Duration unconfirmed.",
-          "lastVerifiedAt": "2026-12-14"
+          "lastVerifiedAt": "2026-12-15"
         }
       ]
     },
@@ -675,20 +675,20 @@
       "hasEntryTierLock": false,
       "entryTierLockSummary": null,
       "effectiveCostPerSec720pUsd": 0.1146,
-      "effectiveCostPerSec1080pUsd": 0.281,
+      "effectiveCostPerSec1080pUsd": 0.2328,
       "effectiveCostPerSec4kUsd": 0.602,
       "effectiveCostPer10s720pUsd": 1.15,
-      "effectiveCostPer10s1080pUsd": 2.81,
+      "effectiveCostPer10s1080pUsd": 2.33,
       "effectiveCostPer10s4kUsd": 6.02,
       "effectiveCostPerMin720pUsd": 6.88,
-      "effectiveCostPerMin1080pUsd": 16.86,
+      "effectiveCostPerMin1080pUsd": 13.97,
       "effectiveCostPerMin4kUsd": 36.12,
       "apiAvailable": true,
-      "apiMinCostPerSecUsd": 0.0467,
-      "api1080pCostPerSecUsd": 0.2,
-      "valueScore": 79.5,
+      "apiMinCostPerSecUsd": 0.0375,
+      "api1080pCostPerSecUsd": 0.1985,
+      "valueScore": 80,
       "valueScoreBreakdown": {
-        "price_efficiency_score": 31.5,
+        "price_efficiency_score": 32,
         "capability_score": 23,
         "flexibility_score": 10,
         "transparency_score": 15
@@ -719,7 +719,7 @@
         "multi_model_aggregator": true,
         "upscaling_4k": true
       },
-      "modelsHostedCount": 18,
+      "modelsHostedCount": 19,
       "verdictBluf": "Higgsfield Starter costs $19 per month with 270 credits. Clip prices depend on the model and settings.",
       "plans": [
         {
@@ -762,7 +762,7 @@
           "commercialRights": false,
           "modelAccessNote": "US individual plan. Seedance 2.0 Fast and Mini.",
           "promoNote": null,
-          "lastVerifiedAt": "2026-12-14"
+          "lastVerifiedAt": "2026-12-15"
         },
         {
           "planSlug": "plus",
@@ -783,7 +783,7 @@
           "commercialRights": true,
           "modelAccessNote": "US individual plan. All models and features.",
           "promoNote": "$47 first month. Renews at $59 per month.",
-          "lastVerifiedAt": "2026-12-14"
+          "lastVerifiedAt": "2026-12-15"
         },
         {
           "planSlug": "teams-per-seat",
@@ -825,7 +825,7 @@
           "commercialRights": true,
           "modelAccessNote": "US individual plan. All models and features.",
           "promoNote": "$79 first month. Renews at $129 per month.",
-          "lastVerifiedAt": "2026-12-14"
+          "lastVerifiedAt": "2026-12-15"
         },
         {
           "planSlug": "ultra-6k",
@@ -846,7 +846,7 @@
           "commercialRights": true,
           "modelAccessNote": "US individual plan. All models and features.",
           "promoNote": "$150 first month. Renews at $250 per month.",
-          "lastVerifiedAt": "2026-12-14"
+          "lastVerifiedAt": "2026-12-15"
         },
         {
           "planSlug": "ultra-9k",
@@ -867,7 +867,7 @@
           "commercialRights": true,
           "modelAccessNote": "US individual plan. All models and features.",
           "promoNote": "$225 first month. Renews at $375 per month.",
-          "lastVerifiedAt": "2026-12-14"
+          "lastVerifiedAt": "2026-12-15"
         }
       ]
     },
@@ -894,20 +894,20 @@
       "hasEntryTierLock": false,
       "entryTierLockSummary": null,
       "effectiveCostPerSec720pUsd": 0.1408,
-      "effectiveCostPerSec1080pUsd": 0.2113,
-      "effectiveCostPerSec4kUsd": 0.3998,
+      "effectiveCostPerSec1080pUsd": 0.2435,
+      "effectiveCostPerSec4kUsd": 0.398,
       "effectiveCostPer10s720pUsd": 1.41,
-      "effectiveCostPer10s1080pUsd": 2.11,
-      "effectiveCostPer10s4kUsd": 4,
+      "effectiveCostPer10s1080pUsd": 2.44,
+      "effectiveCostPer10s4kUsd": 3.98,
       "effectiveCostPerMin720pUsd": 8.45,
-      "effectiveCostPerMin1080pUsd": 12.68,
-      "effectiveCostPerMin4kUsd": 23.99,
+      "effectiveCostPerMin1080pUsd": 14.61,
+      "effectiveCostPerMin4kUsd": 23.88,
       "apiAvailable": false,
       "apiMinCostPerSecUsd": null,
       "api1080pCostPerSecUsd": null,
-      "valueScore": 72.6,
+      "valueScore": 72.2,
       "valueScoreBreakdown": {
-        "price_efficiency_score": 27.1,
+        "price_efficiency_score": 26.7,
         "capability_score": 18.5,
         "flexibility_score": 12,
         "transparency_score": 15
@@ -938,7 +938,7 @@
         "multi_model_aggregator": true,
         "upscaling_4k": true
       },
-      "modelsHostedCount": 6,
+      "modelsHostedCount": 7,
       "verdictBluf": "OpenArt Starter costs $14 per month with 4000 credits. Clip prices depend on the model and settings.",
       "plans": [
         {
@@ -981,7 +981,7 @@
           "commercialRights": true,
           "modelAccessNote": "Access to 100+ premium image, video, and audio models; all video models; cheapest monthly tier with listed access",
           "promoNote": null,
-          "lastVerifiedAt": "2026-12-14"
+          "lastVerifiedAt": "2026-12-15"
         },
         {
           "planSlug": "plus",
@@ -1002,7 +1002,7 @@
           "commercialRights": true,
           "modelAccessNote": "Access to 100+ premium image, video, and audio models; all video models",
           "promoNote": null,
-          "lastVerifiedAt": "2026-12-14"
+          "lastVerifiedAt": "2026-12-15"
         },
         {
           "planSlug": "pro",
@@ -1023,7 +1023,7 @@
           "commercialRights": true,
           "modelAccessNote": "Access to 100+ premium image, video, and audio models; all video models; Black Friday 50% off Kling 4.0 and Wan 3.0 (secondary)",
           "promoNote": null,
-          "lastVerifiedAt": "2026-12-14"
+          "lastVerifiedAt": "2026-12-15"
         },
         {
           "planSlug": "wonder",
@@ -1044,7 +1044,7 @@
           "commercialRights": true,
           "modelAccessNote": "Access to 100+ premium image, video, and audio models; all video models; Unlimited Creation; Black Friday 50% off Kling 4.0 and Wan 3.0 (secondary)",
           "promoNote": null,
-          "lastVerifiedAt": "2026-12-14"
+          "lastVerifiedAt": "2026-12-15"
         }
       ]
     },
@@ -1071,20 +1071,20 @@
       "hasEntryTierLock": false,
       "entryTierLockSummary": null,
       "effectiveCostPerSec720pUsd": 0.2673,
-      "effectiveCostPerSec1080pUsd": 0.5346,
+      "effectiveCostPerSec1080pUsd": 0.8514,
       "effectiveCostPerSec4kUsd": 1.9746,
       "effectiveCostPer10s720pUsd": 2.67,
-      "effectiveCostPer10s1080pUsd": 5.35,
+      "effectiveCostPer10s1080pUsd": 8.51,
       "effectiveCostPer10s4kUsd": 19.75,
       "effectiveCostPerMin720pUsd": 16.04,
-      "effectiveCostPerMin1080pUsd": 32.08,
+      "effectiveCostPerMin1080pUsd": 51.08,
       "effectiveCostPerMin4kUsd": 118.48,
       "apiAvailable": true,
       "apiMinCostPerSecUsd": 0.023,
-      "api1080pCostPerSecUsd": 0.2079,
-      "valueScore": 73.5,
+      "api1080pCostPerSecUsd": 0.2202,
+      "valueScore": 73.2,
       "valueScoreBreakdown": {
-        "price_efficiency_score": 28,
+        "price_efficiency_score": 27.7,
         "capability_score": 21.5,
         "flexibility_score": 9,
         "transparency_score": 15
@@ -1115,7 +1115,7 @@
         "multi_model_aggregator": true,
         "upscaling_4k": true
       },
-      "modelsHostedCount": 13,
+      "modelsHostedCount": 14,
       "verdictBluf": "Pollo AI Lite costs $15 per month with 400 credits. Clip prices depend on the model and settings.",
       "plans": [
         {
@@ -1237,10 +1237,10 @@
       "effectiveCostPerMin4kUsd": 54.85,
       "apiAvailable": true,
       "apiMinCostPerSecUsd": 0.05,
-      "api1080pCostPerSecUsd": 0.15,
-      "valueScore": 72.1,
+      "api1080pCostPerSecUsd": 0.1968,
+      "valueScore": 72.6,
       "valueScoreBreakdown": {
-        "price_efficiency_score": 23.6,
+        "price_efficiency_score": 24.1,
         "capability_score": 21.5,
         "flexibility_score": 12,
         "transparency_score": 15
@@ -1271,7 +1271,7 @@
         "multi_model_aggregator": true,
         "upscaling_4k": true
       },
-      "modelsHostedCount": 9,
+      "modelsHostedCount": 10,
       "verdictBluf": "Krea Basic costs $9 per month with 5000 credits. Clip prices depend on the model and settings.",
       "plans": [
         {
@@ -1314,7 +1314,7 @@
           "commercialRights": true,
           "modelAccessNote": "Selected video models; Seedance 2.5 access unconfirmed in the generator (card prints ~16 Seedance 2.5 videos); cheapest confirmed access is Pro",
           "promoNote": null,
-          "lastVerifiedAt": "2026-12-14"
+          "lastVerifiedAt": "2026-12-15"
         },
         {
           "planSlug": "pro",
@@ -1335,7 +1335,7 @@
           "commercialRights": true,
           "modelAccessNote": "All video models; cheapest confirmed access to Seedance 2.5, Wan 3.0, Kling 4.0 and Gemini Omni Flash 1.2",
           "promoNote": null,
-          "lastVerifiedAt": "2026-12-14"
+          "lastVerifiedAt": "2026-12-15"
         },
         {
           "planSlug": "max-40-000-units",
@@ -1356,7 +1356,7 @@
           "commercialRights": true,
           "modelAccessNote": "All video models (Max card at the 40k slider stop)",
           "promoNote": null,
-          "lastVerifiedAt": "2026-12-14"
+          "lastVerifiedAt": "2026-12-15"
         },
         {
           "planSlug": "max-80-000-units",
@@ -1398,7 +1398,7 @@
           "commercialRights": true,
           "modelAccessNote": "All video models; slider 40k-100k (60k isolated today; 40k shown at $70/month)",
           "promoNote": null,
-          "lastVerifiedAt": "2026-12-14"
+          "lastVerifiedAt": "2026-12-15"
         },
         {
           "planSlug": "business",
@@ -1419,7 +1419,7 @@
           "commercialRights": true,
           "modelAccessNote": "Access to all models; 80k units selected",
           "promoNote": null,
-          "lastVerifiedAt": "2026-12-14"
+          "lastVerifiedAt": "2026-12-15"
         },
         {
           "planSlug": "max-60k",
@@ -1919,7 +1919,7 @@
           "commercialRights": true,
           "modelAccessNote": "720P output cap; no per-model limits besides resolution cap",
           "promoNote": null,
-          "lastVerifiedAt": "2026-12-14"
+          "lastVerifiedAt": "2026-12-15"
         },
         {
           "planSlug": "pro",
@@ -1940,7 +1940,7 @@
           "commercialRights": true,
           "modelAccessNote": "1080P output cap; no per-model limits besides resolution cap",
           "promoNote": null,
-          "lastVerifiedAt": "2026-12-14"
+          "lastVerifiedAt": "2026-12-15"
         },
         {
           "planSlug": "premium",
@@ -1961,7 +1961,7 @@
           "commercialRights": true,
           "modelAccessNote": "1080P output cap; no per-model limits besides resolution cap",
           "promoNote": null,
-          "lastVerifiedAt": "2026-12-14"
+          "lastVerifiedAt": "2026-12-15"
         }
       ]
     },
@@ -1987,21 +1987,21 @@
       "maxAnnualDiscountPct": 20,
       "hasEntryTierLock": false,
       "entryTierLockSummary": null,
-      "effectiveCostPerSec720pUsd": 0.0778,
+      "effectiveCostPerSec720pUsd": 0.12,
       "effectiveCostPerSec1080pUsd": 0.1867,
       "effectiveCostPerSec4kUsd": null,
-      "effectiveCostPer10s720pUsd": 0.78,
+      "effectiveCostPer10s720pUsd": 1.2,
       "effectiveCostPer10s1080pUsd": 1.87,
       "effectiveCostPer10s4kUsd": null,
-      "effectiveCostPerMin720pUsd": 4.67,
+      "effectiveCostPerMin720pUsd": 7.2,
       "effectiveCostPerMin1080pUsd": 11.2,
       "effectiveCostPerMin4kUsd": null,
       "apiAvailable": true,
       "apiMinCostPerSecUsd": 0.034,
-      "api1080pCostPerSecUsd": 0.2575,
-      "valueScore": 75.5,
+      "api1080pCostPerSecUsd": 0.263,
+      "valueScore": 75.2,
       "valueScoreBreakdown": {
-        "price_efficiency_score": 27,
+        "price_efficiency_score": 26.7,
         "capability_score": 21.5,
         "flexibility_score": 12,
         "transparency_score": 15
@@ -2031,7 +2031,7 @@
         "multi_model_aggregator": true,
         "upscaling_4k": true
       },
-      "modelsHostedCount": 26,
+      "modelsHostedCount": 27,
       "verdictBluf": "Runway Standard costs $15 per month with 625 credits. Clip prices depend on the model and settings.",
       "plans": [
         {
@@ -2074,7 +2074,7 @@
           "commercialRights": true,
           "modelAccessNote": null,
           "promoNote": null,
-          "lastVerifiedAt": "2026-12-14"
+          "lastVerifiedAt": "2026-12-15"
         },
         {
           "planSlug": "pro",
@@ -2095,7 +2095,7 @@
           "commercialRights": true,
           "modelAccessNote": null,
           "promoNote": null,
-          "lastVerifiedAt": "2026-12-14"
+          "lastVerifiedAt": "2026-12-15"
         },
         {
           "planSlug": "max",
@@ -2116,7 +2116,7 @@
           "commercialRights": true,
           "modelAccessNote": null,
           "promoNote": null,
-          "lastVerifiedAt": "2026-12-14"
+          "lastVerifiedAt": "2026-12-15"
         },
         {
           "planSlug": "enterprise",
@@ -2363,20 +2363,20 @@
       "hasEntryTierLock": false,
       "entryTierLockSummary": null,
       "effectiveCostPerSec720pUsd": 0.0911,
-      "effectiveCostPerSec1080pUsd": 0.1214,
+      "effectiveCostPerSec1080pUsd": 0.1434,
       "effectiveCostPerSec4kUsd": 0.3409,
       "effectiveCostPer10s720pUsd": 0.91,
-      "effectiveCostPer10s1080pUsd": 1.21,
+      "effectiveCostPer10s1080pUsd": 1.43,
       "effectiveCostPer10s4kUsd": 3.41,
       "effectiveCostPerMin720pUsd": 5.46,
-      "effectiveCostPerMin1080pUsd": 7.29,
+      "effectiveCostPerMin1080pUsd": 8.61,
       "effectiveCostPerMin4kUsd": 20.46,
       "apiAvailable": true,
       "apiMinCostPerSecUsd": 0.084,
       "api1080pCostPerSecUsd": 0.14,
-      "valueScore": 80.7,
+      "valueScore": 81.1,
       "valueScoreBreakdown": {
-        "price_efficiency_score": 36.7,
+        "price_efficiency_score": 37.1,
         "capability_score": 20,
         "flexibility_score": 9,
         "transparency_score": 15
@@ -2406,7 +2406,7 @@
         "multi_model_aggregator": false,
         "upscaling_4k": true
       },
-      "modelsHostedCount": 4,
+      "modelsHostedCount": 5,
       "verdictBluf": "Kling AI Standard costs $8.8 per month with 660 credits. Clip prices depend on the model and settings.",
       "plans": [
         {
@@ -2972,7 +2972,7 @@
           "commercialRights": true,
           "modelAccessNote": "“Luma and third-party image and video models”; edit access for guest collaborators; commercial use",
           "promoNote": null,
-          "lastVerifiedAt": "2026-12-14"
+          "lastVerifiedAt": "2026-12-15"
         },
         {
           "planSlug": "pro",
@@ -2993,7 +2993,7 @@
           "commercialRights": true,
           "modelAccessNote": "Everything in Plus; 4x usage with Luma Agents",
           "promoNote": null,
-          "lastVerifiedAt": "2026-12-14"
+          "lastVerifiedAt": "2026-12-15"
         },
         {
           "planSlug": "ultra",
@@ -3014,7 +3014,7 @@
           "commercialRights": true,
           "modelAccessNote": "Everything in Pro; 15x usage with Luma Agents",
           "promoNote": null,
-          "lastVerifiedAt": "2026-12-14"
+          "lastVerifiedAt": "2026-12-15"
         }
       ]
     },
@@ -3041,20 +3041,20 @@
       "hasEntryTierLock": true,
       "entryTierLockSummary": "Pika API Club membership $10/month (pay per use on top); new members $10 credit (bonus, excluded)",
       "effectiveCostPerSec720pUsd": 0.1,
-      "effectiveCostPerSec1080pUsd": 0.13,
+      "effectiveCostPerSec1080pUsd": 0.1325,
       "effectiveCostPerSec4kUsd": 0.336,
       "effectiveCostPer10s720pUsd": 1,
-      "effectiveCostPer10s1080pUsd": 1.3,
+      "effectiveCostPer10s1080pUsd": 1.33,
       "effectiveCostPer10s4kUsd": 3.36,
       "effectiveCostPerMin720pUsd": 6,
-      "effectiveCostPerMin1080pUsd": 7.8,
+      "effectiveCostPerMin1080pUsd": 7.95,
       "effectiveCostPerMin4kUsd": 20.16,
       "apiAvailable": true,
       "apiMinCostPerSecUsd": 0.02,
-      "api1080pCostPerSecUsd": 0.13,
-      "valueScore": 81.7,
+      "api1080pCostPerSecUsd": 0.1325,
+      "valueScore": 79.7,
       "valueScoreBreakdown": {
-        "price_efficiency_score": 33.7,
+        "price_efficiency_score": 31.7,
         "capability_score": 23,
         "flexibility_score": 13,
         "transparency_score": 12
@@ -3085,7 +3085,7 @@
         "multi_model_aggregator": true,
         "upscaling_4k": true
       },
-      "modelsHostedCount": 21,
+      "modelsHostedCount": 22,
       "verdictBluf": "Pika API Club Pika API Club membership costs $10 per month. Clip prices depend on the model and settings.",
       "plans": [
         {
@@ -3133,21 +3133,21 @@
       "maxAnnualDiscountPct": 20,
       "hasEntryTierLock": false,
       "entryTierLockSummary": null,
-      "effectiveCostPerSec720pUsd": 0.1761,
-      "effectiveCostPerSec1080pUsd": 0.3002,
+      "effectiveCostPerSec720pUsd": 0.1747,
+      "effectiveCostPerSec1080pUsd": 0.2827,
       "effectiveCostPerSec4kUsd": 1.2304,
-      "effectiveCostPer10s720pUsd": 1.76,
-      "effectiveCostPer10s1080pUsd": 3,
+      "effectiveCostPer10s720pUsd": 1.75,
+      "effectiveCostPer10s1080pUsd": 2.83,
       "effectiveCostPer10s4kUsd": 12.3,
-      "effectiveCostPerMin720pUsd": 10.57,
-      "effectiveCostPerMin1080pUsd": 18.01,
+      "effectiveCostPerMin720pUsd": 10.48,
+      "effectiveCostPerMin1080pUsd": 16.96,
       "effectiveCostPerMin4kUsd": 73.82,
       "apiAvailable": true,
       "apiMinCostPerSecUsd": null,
       "api1080pCostPerSecUsd": null,
-      "valueScore": 79.5,
+      "valueScore": 79.4,
       "valueScoreBreakdown": {
-        "price_efficiency_score": 31,
+        "price_efficiency_score": 30.9,
         "capability_score": 21.5,
         "flexibility_score": 12,
         "transparency_score": 15
@@ -3178,7 +3178,7 @@
         "multi_model_aggregator": true,
         "upscaling_4k": true
       },
-      "modelsHostedCount": 4,
+      "modelsHostedCount": 5,
       "verdictBluf": "Pika Starter costs $10 per month with 600 credits. Clip prices depend on the model and settings.",
       "plans": [
         {
@@ -3221,7 +3221,7 @@
           "commercialRights": true,
           "modelAccessNote": "All models; cheapest monthly tier with listed access",
           "promoNote": null,
-          "lastVerifiedAt": "2026-12-14"
+          "lastVerifiedAt": "2026-12-15"
         },
         {
           "planSlug": "creator",
@@ -3242,7 +3242,7 @@
           "commercialRights": true,
           "modelAccessNote": "All models",
           "promoNote": null,
-          "lastVerifiedAt": "2026-12-14"
+          "lastVerifiedAt": "2026-12-15"
         },
         {
           "planSlug": "fancy-base-8-550-tier",
@@ -3263,7 +3263,7 @@
           "commercialRights": true,
           "modelAccessNote": "All models; slider to 79k / $880 was not isolated today",
           "promoNote": null,
-          "lastVerifiedAt": "2026-12-14"
+          "lastVerifiedAt": "2026-12-15"
         }
       ]
     },
@@ -3989,7 +3989,7 @@
           "commercialRights": true,
           "modelAccessNote": "HeyGen Video only; 3rd-party / priority models not on this card",
           "promoNote": null,
-          "lastVerifiedAt": "2026-12-14"
+          "lastVerifiedAt": "2026-12-15"
         },
         {
           "planSlug": "pro-base-tier",
@@ -4010,7 +4010,7 @@
           "commercialRights": true,
           "modelAccessNote": "Seedance 2.5, Wan 3 and Gemini Omni Flash 1.2 marked Pro in the app; cheapest monthly tier with listed access; FAQ higher credit stops not isolated",
           "promoNote": null,
-          "lastVerifiedAt": "2026-12-14"
+          "lastVerifiedAt": "2026-12-15"
         },
         {
           "planSlug": "business",
@@ -4052,7 +4052,7 @@
           "commercialRights": true,
           "modelAccessNote": "Access to Seedance 2.5; Avatar V and first access to newest models; Video Agent maximum access; VEO 3.1 and Nano Banana; HeyGen Voice 16+ hours; 4K export",
           "promoNote": null,
-          "lastVerifiedAt": "2026-12-14"
+          "lastVerifiedAt": "2026-12-15"
         },
         {
           "planSlug": "pro-1500-credits",
@@ -4073,7 +4073,7 @@
           "commercialRights": false,
           "modelAccessNote": "Seedance 2.5, Wan 3 and Gemini Omni Flash 1.2 marked Pro in the app; cheapest monthly tier with listed access; FAQ higher credit stops not isolated",
           "promoNote": null,
-          "lastVerifiedAt": "2026-12-14"
+          "lastVerifiedAt": "2026-12-15"
         },
         {
           "planSlug": "pro-2000-credits",
@@ -4094,7 +4094,7 @@
           "commercialRights": false,
           "modelAccessNote": "Seedance 2.5, Wan 3 and Gemini Omni Flash 1.2 marked Pro in the app; cheapest monthly tier with listed access; FAQ higher credit stops not isolated",
           "promoNote": null,
-          "lastVerifiedAt": "2026-12-14"
+          "lastVerifiedAt": "2026-12-15"
         },
         {
           "planSlug": "pro-3000-credits",
@@ -4115,7 +4115,7 @@
           "commercialRights": false,
           "modelAccessNote": "Seedance 2.5, Wan 3 and Gemini Omni Flash 1.2 marked Pro in the app; cheapest monthly tier with listed access; FAQ higher credit stops not isolated",
           "promoNote": null,
-          "lastVerifiedAt": "2026-12-14"
+          "lastVerifiedAt": "2026-12-15"
         },
         {
           "planSlug": "pro-5000-credits",
@@ -4136,7 +4136,7 @@
           "commercialRights": false,
           "modelAccessNote": "Seedance 2.5, Wan 3 and Gemini Omni Flash 1.2 marked Pro in the app; cheapest monthly tier with listed access; FAQ higher credit stops not isolated",
           "promoNote": null,
-          "lastVerifiedAt": "2026-12-14"
+          "lastVerifiedAt": "2026-12-15"
         },
         {
           "planSlug": "pro-7500-credits",
@@ -4157,7 +4157,7 @@
           "commercialRights": false,
           "modelAccessNote": "Seedance 2.5, Wan 3 and Gemini Omni Flash 1.2 marked Pro in the app; cheapest monthly tier with listed access; FAQ higher credit stops not isolated",
           "promoNote": null,
-          "lastVerifiedAt": "2026-12-14"
+          "lastVerifiedAt": "2026-12-15"
         },
         {
           "planSlug": "pro-10000-credits",
@@ -4178,7 +4178,7 @@
           "commercialRights": false,
           "modelAccessNote": "Seedance 2.5, Wan 3 and Gemini Omni Flash 1.2 marked Pro in the app; cheapest monthly tier with listed access; FAQ higher credit stops not isolated",
           "promoNote": null,
-          "lastVerifiedAt": "2026-12-14"
+          "lastVerifiedAt": "2026-12-15"
         },
         {
           "planSlug": "pro-20000-credits",
@@ -4199,7 +4199,7 @@
           "commercialRights": false,
           "modelAccessNote": "Seedance 2.5, Wan 3 and Gemini Omni Flash 1.2 marked Pro in the app; cheapest monthly tier with listed access; FAQ higher credit stops not isolated",
           "promoNote": null,
-          "lastVerifiedAt": "2026-12-14"
+          "lastVerifiedAt": "2026-12-15"
         },
         {
           "planSlug": "pro-100000-credits",
@@ -4220,7 +4220,7 @@
           "commercialRights": false,
           "modelAccessNote": "Seedance 2.5, Wan 3 and Gemini Omni Flash 1.2 marked Pro in the app; cheapest monthly tier with listed access; FAQ higher credit stops not isolated",
           "promoNote": null,
-          "lastVerifiedAt": "2026-12-14"
+          "lastVerifiedAt": "2026-12-15"
         }
       ]
     },
@@ -4256,11 +4256,11 @@
       "effectiveCostPerMin1080pUsd": 21.12,
       "effectiveCostPerMin4kUsd": 29,
       "apiAvailable": true,
-      "apiMinCostPerSecUsd": 0.0113,
+      "apiMinCostPerSecUsd": 0.0243,
       "api1080pCostPerSecUsd": 0.1646,
-      "valueScore": 74.8,
+      "valueScore": 74.2,
       "valueScoreBreakdown": {
-        "price_efficiency_score": 27.8,
+        "price_efficiency_score": 27.2,
         "capability_score": 25,
         "flexibility_score": 7,
         "transparency_score": 15
@@ -4334,7 +4334,7 @@
           "commercialRights": true,
           "modelAccessNote": "all models covered by credits; cheapest monthly tier with listed access",
           "promoNote": null,
-          "lastVerifiedAt": "2026-12-14"
+          "lastVerifiedAt": "2026-12-15"
         },
         {
           "planSlug": "pro",
@@ -4355,7 +4355,7 @@
           "commercialRights": true,
           "modelAccessNote": "all models covered by credits",
           "promoNote": null,
-          "lastVerifiedAt": "2026-12-14"
+          "lastVerifiedAt": "2026-12-15"
         },
         {
           "planSlug": "teams",
@@ -4397,7 +4397,7 @@
           "commercialRights": true,
           "modelAccessNote": "all models covered by credits",
           "promoNote": null,
-          "lastVerifiedAt": "2026-12-14"
+          "lastVerifiedAt": "2026-12-15"
         },
         {
           "planSlug": "team-2-seats",
@@ -4800,21 +4800,21 @@
       "hasEntryTierLock": false,
       "entryTierLockSummary": null,
       "effectiveCostPerSec720pUsd": 0.0932,
-      "effectiveCostPerSec1080pUsd": null,
+      "effectiveCostPerSec1080pUsd": 0.5953,
       "effectiveCostPerSec4kUsd": null,
       "effectiveCostPer10s720pUsd": 0.93,
-      "effectiveCostPer10s1080pUsd": null,
+      "effectiveCostPer10s1080pUsd": 5.95,
       "effectiveCostPer10s4kUsd": null,
       "effectiveCostPerMin720pUsd": 5.59,
-      "effectiveCostPerMin1080pUsd": null,
+      "effectiveCostPerMin1080pUsd": 35.72,
       "effectiveCostPerMin4kUsd": null,
       "apiAvailable": false,
       "apiMinCostPerSecUsd": null,
       "api1080pCostPerSecUsd": null,
-      "valueScore": 70.9,
+      "valueScore": 46.2,
       "valueScoreBreakdown": {
-        "price_efficiency_score": 29.9,
-        "capability_score": 17,
+        "price_efficiency_score": 9.2,
+        "capability_score": 13,
         "flexibility_score": 9,
         "transparency_score": 15
       },
@@ -4843,7 +4843,7 @@
         "multi_model_aggregator": true,
         "upscaling_4k": false
       },
-      "modelsHostedCount": 1,
+      "modelsHostedCount": 2,
       "verdictBluf": "SeaArt Beginner costs $5.99 per month with 4000 credits. Clip prices depend on the model and settings.",
       "plans": [
         {
@@ -5243,21 +5243,21 @@
       "maxAnnualDiscountPct": null,
       "hasEntryTierLock": false,
       "entryTierLockSummary": null,
-      "effectiveCostPerSec720pUsd": 0.1285,
-      "effectiveCostPerSec1080pUsd": 0.2,
+      "effectiveCostPerSec720pUsd": 0.0945,
+      "effectiveCostPerSec1080pUsd": 0.145,
       "effectiveCostPerSec4kUsd": null,
-      "effectiveCostPer10s720pUsd": 1.29,
-      "effectiveCostPer10s1080pUsd": 2,
+      "effectiveCostPer10s720pUsd": 0.95,
+      "effectiveCostPer10s1080pUsd": 1.45,
       "effectiveCostPer10s4kUsd": null,
-      "effectiveCostPerMin720pUsd": 7.71,
-      "effectiveCostPerMin1080pUsd": 12,
+      "effectiveCostPerMin720pUsd": 5.67,
+      "effectiveCostPerMin1080pUsd": 8.7,
       "effectiveCostPerMin4kUsd": null,
       "apiAvailable": true,
-      "apiMinCostPerSecUsd": 0.03,
-      "api1080pCostPerSecUsd": 0.2,
-      "valueScore": 78.7,
+      "apiMinCostPerSecUsd": 0.045,
+      "api1080pCostPerSecUsd": 0.145,
+      "valueScore": 79.1,
       "valueScoreBreakdown": {
-        "price_efficiency_score": 27.7,
+        "price_efficiency_score": 28.1,
         "capability_score": 21,
         "flexibility_score": 15,
         "transparency_score": 15
@@ -5303,7 +5303,7 @@
       "canonicalUrl": "https://aivideowatch.com/tools/fal",
       "websiteUrl": "https://fal.ai",
       "pricingUrl": "https://fal.ai/pricing",
-      "verifiedAt": "2026-12-07",
+      "verifiedAt": "2026-12-14",
       "currencyNative": "USD",
       "billingModel": "pay_as_you_go_api",
       "hasFreeTier": false,
@@ -5315,20 +5315,20 @@
       "hasEntryTierLock": false,
       "entryTierLockSummary": null,
       "effectiveCostPerSec720pUsd": 0.12,
-      "effectiveCostPerSec1080pUsd": 0.155,
+      "effectiveCostPerSec1080pUsd": 0.16,
       "effectiveCostPerSec4kUsd": 0.35,
       "effectiveCostPer10s720pUsd": 1.2,
-      "effectiveCostPer10s1080pUsd": 1.55,
+      "effectiveCostPer10s1080pUsd": 1.6,
       "effectiveCostPer10s4kUsd": 3.5,
       "effectiveCostPerMin720pUsd": 7.2,
-      "effectiveCostPerMin1080pUsd": 9.3,
+      "effectiveCostPerMin1080pUsd": 9.6,
       "effectiveCostPerMin4kUsd": 21,
       "apiAvailable": true,
       "apiMinCostPerSecUsd": 0.025,
-      "api1080pCostPerSecUsd": 0.155,
-      "valueScore": 81.5,
+      "api1080pCostPerSecUsd": 0.16,
+      "valueScore": 81.6,
       "valueScoreBreakdown": {
-        "price_efficiency_score": 26.5,
+        "price_efficiency_score": 26.6,
         "capability_score": 25,
         "flexibility_score": 15,
         "transparency_score": 15
@@ -5359,7 +5359,7 @@
         "multi_model_aggregator": true,
         "upscaling_4k": true
       },
-      "modelsHostedCount": 25,
+      "modelsHostedCount": 26,
       "verdictBluf": null,
       "plans": []
     },
@@ -6063,7 +6063,7 @@
       "canonicalUrl": "https://aivideowatch.com/tools/googleflow",
       "websiteUrl": "https://labs.google/fx/tools/flow",
       "pricingUrl": "https://one.google.com/about/google-ai-plans/",
-      "verifiedAt": "2026-12-14",
+      "verifiedAt": "2026-12-15",
       "currencyNative": "USD",
       "billingModel": "hybrid_sub_and_api",
       "hasFreeTier": true,
@@ -6420,9 +6420,9 @@
       "apiAvailable": true,
       "apiMinCostPerSecUsd": 0.023,
       "api1080pCostPerSecUsd": 0.155,
-      "valueScore": 80.5,
+      "valueScore": 80.4,
       "valueScoreBreakdown": {
-        "price_efficiency_score": 25.5,
+        "price_efficiency_score": 25.4,
         "capability_score": 25,
         "flexibility_score": 15,
         "transparency_score": 15
@@ -7057,7 +7057,7 @@
           "commercialRights": false,
           "modelAccessNote": "LTX models / upscales; Seedance 2.5 is not named; Seedance 2.0 family is not added here",
           "promoNote": null,
-          "lastVerifiedAt": "2026-12-14"
+          "lastVerifiedAt": "2026-12-15"
         },
         {
           "planSlug": "standard",
@@ -7078,7 +7078,7 @@
           "commercialRights": true,
           "modelAccessNote": "adds Kling 2.6 / 3.0 Pro, Seedance 2.0 models; Seedance 2.5 is not named on any plan card; assumed access, needs_review",
           "promoNote": null,
-          "lastVerifiedAt": "2026-12-14"
+          "lastVerifiedAt": "2026-12-15"
         },
         {
           "planSlug": "pro",
@@ -7099,7 +7099,7 @@
           "commercialRights": true,
           "modelAccessNote": "Standard + Veo 3.1; Seedance 2.5 is not named on any plan card; assumed access, needs_review",
           "promoNote": null,
-          "lastVerifiedAt": "2026-12-14"
+          "lastVerifiedAt": "2026-12-15"
         }
       ]
     },
@@ -7214,7 +7214,7 @@
           "commercialRights": true,
           "modelAccessNote": "Public video comparison spans all four paid plans without explicit locks; ~5 Seedance 2.5 videos is a plan-card count, not a generator quote",
           "promoNote": "$4.49 first month. Renews at $8.99 per month.",
-          "lastVerifiedAt": "2026-12-14"
+          "lastVerifiedAt": "2026-12-15"
         },
         {
           "planSlug": "plus",
@@ -7235,7 +7235,7 @@
           "commercialRights": true,
           "modelAccessNote": "For everyday AI creation",
           "promoNote": "$12.49 first month. Renews at $24.99 per month.",
-          "lastVerifiedAt": "2026-12-14"
+          "lastVerifiedAt": "2026-12-15"
         },
         {
           "planSlug": "pro",
@@ -7256,7 +7256,7 @@
           "commercialRights": true,
           "modelAccessNote": "For professional creators",
           "promoNote": null,
-          "lastVerifiedAt": "2026-12-14"
+          "lastVerifiedAt": "2026-12-15"
         },
         {
           "planSlug": "max",
@@ -7277,7 +7277,7 @@
           "commercialRights": true,
           "modelAccessNote": "For studios & power users",
           "promoNote": null,
-          "lastVerifiedAt": "2026-12-14"
+          "lastVerifiedAt": "2026-12-15"
         }
       ]
     },
@@ -7391,7 +7391,7 @@
           "commercialRights": true,
           "modelAccessNote": "all models, 4K/30s; cheapest monthly USD tier with listed access",
           "promoNote": "$8.9 first month. Renews at $9.9 per month.",
-          "lastVerifiedAt": "2026-12-14"
+          "lastVerifiedAt": "2026-12-15"
         },
         {
           "planSlug": "pro",
@@ -7412,7 +7412,7 @@
           "commercialRights": true,
           "modelAccessNote": "all models, 4K/30s",
           "promoNote": "$19.9 first month. Renews at $24.9 per month.",
-          "lastVerifiedAt": "2026-12-14"
+          "lastVerifiedAt": "2026-12-15"
         }
       ]
     },
@@ -7646,10 +7646,10 @@
       "effectiveCostPerMin4kUsd": 18,
       "apiAvailable": true,
       "apiMinCostPerSecUsd": 0.022,
-      "api1080pCostPerSecUsd": 0.2175,
-      "valueScore": 71.5,
+      "api1080pCostPerSecUsd": 0.2,
+      "valueScore": 71.9,
       "valueScoreBreakdown": {
-        "price_efficiency_score": 28,
+        "price_efficiency_score": 28.4,
         "capability_score": 19.5,
         "flexibility_score": 9,
         "transparency_score": 15
@@ -7681,7 +7681,7 @@
         "multi_model_aggregator": true,
         "upscaling_4k": true
       },
-      "modelsHostedCount": 19,
+      "modelsHostedCount": 20,
       "verdictBluf": "Picsart Pro costs $15 per month with 500 credits. Clip prices depend on the model and settings.",
       "plans": [
         {
@@ -8313,20 +8313,20 @@
       "hasEntryTierLock": false,
       "entryTierLockSummary": null,
       "effectiveCostPerSec720pUsd": 0.1039,
-      "effectiveCostPerSec1080pUsd": 0.1666,
+      "effectiveCostPerSec1080pUsd": 0.1855,
       "effectiveCostPerSec4kUsd": 0.5197,
       "effectiveCostPer10s720pUsd": 1.04,
-      "effectiveCostPer10s1080pUsd": 1.67,
+      "effectiveCostPer10s1080pUsd": 1.86,
       "effectiveCostPer10s4kUsd": 5.2,
       "effectiveCostPerMin720pUsd": 6.24,
-      "effectiveCostPerMin1080pUsd": 9.99,
+      "effectiveCostPerMin1080pUsd": 11.13,
       "effectiveCostPerMin4kUsd": 31.18,
       "apiAvailable": false,
       "apiMinCostPerSecUsd": null,
       "api1080pCostPerSecUsd": null,
-      "valueScore": 74.8,
+      "valueScore": 73.7,
       "valueScoreBreakdown": {
-        "price_efficiency_score": 34.3,
+        "price_efficiency_score": 33.2,
         "capability_score": 18.5,
         "flexibility_score": 7,
         "transparency_score": 15
@@ -8358,7 +8358,7 @@
         "multi_model_aggregator": true,
         "upscaling_4k": true
       },
-      "modelsHostedCount": 8,
+      "modelsHostedCount": 9,
       "verdictBluf": "Lovart Starter costs $19 per month with 2000 credits. Clip prices depend on the model and settings.",
       "plans": [
         {
@@ -8401,7 +8401,7 @@
           "commercialRights": true,
           "modelAccessNote": "Access to all models and features",
           "promoNote": null,
-          "lastVerifiedAt": "2026-12-14"
+          "lastVerifiedAt": "2026-12-15"
         },
         {
           "planSlug": "basic",
@@ -8422,7 +8422,7 @@
           "commercialRights": true,
           "modelAccessNote": "Access to all models and features",
           "promoNote": null,
-          "lastVerifiedAt": "2026-12-14"
+          "lastVerifiedAt": "2026-12-15"
         },
         {
           "planSlug": "pro",
@@ -8443,7 +8443,7 @@
           "commercialRights": true,
           "modelAccessNote": "Access to all models and features",
           "promoNote": null,
-          "lastVerifiedAt": "2026-12-14"
+          "lastVerifiedAt": "2026-12-15"
         },
         {
           "planSlug": "ultimate",
@@ -8464,7 +8464,7 @@
           "commercialRights": true,
           "modelAccessNote": "Access to all models and features",
           "promoNote": null,
-          "lastVerifiedAt": "2026-12-14"
+          "lastVerifiedAt": "2026-12-15"
         },
         {
           "planSlug": "team-plan",
@@ -8598,7 +8598,7 @@
           "commercialRights": true,
           "modelAccessNote": "Wan 3.0 & Wan 2.7 consumer web generation, watermark-free exports",
           "promoNote": null,
-          "lastVerifiedAt": "2026-12-14"
+          "lastVerifiedAt": "2026-12-15"
         },
         {
           "planSlug": "premium",
@@ -8619,7 +8619,7 @@
           "commercialRights": true,
           "modelAccessNote": "Priority queue, 1080p native audio Wan 3.0, high-volume pool",
           "promoNote": null,
-          "lastVerifiedAt": "2026-12-14"
+          "lastVerifiedAt": "2026-12-15"
         }
       ]
     },
@@ -10275,9 +10275,9 @@
       "apiAvailable": true,
       "apiMinCostPerSecUsd": 0.0232,
       "api1080pCostPerSecUsd": 0.1043,
-      "valueScore": 74.6,
+      "valueScore": 71.9,
       "valueScoreBreakdown": {
-        "price_efficiency_score": 31.6,
+        "price_efficiency_score": 28.9,
         "capability_score": 19,
         "flexibility_score": 9,
         "transparency_score": 15
@@ -10346,9 +10346,9 @@
       "apiAvailable": true,
       "apiMinCostPerSecUsd": 0.012,
       "api1080pCostPerSecUsd": 0.14,
-      "valueScore": 85,
+      "valueScore": 83,
       "valueScoreBreakdown": {
-        "price_efficiency_score": 32,
+        "price_efficiency_score": 30,
         "capability_score": 23,
         "flexibility_score": 15,
         "transparency_score": 15
@@ -10645,11 +10645,11 @@
       "effectiveCostPerMin1080pUsd": 11.4,
       "effectiveCostPerMin4kUsd": 22.65,
       "apiAvailable": true,
-      "apiMinCostPerSecUsd": 0.013,
+      "apiMinCostPerSecUsd": 0.0208,
       "api1080pCostPerSecUsd": 0.19,
-      "valueScore": 70.9,
+      "valueScore": 69.1,
       "valueScoreBreakdown": {
-        "price_efficiency_score": 25.9,
+        "price_efficiency_score": 24.1,
         "capability_score": 25,
         "flexibility_score": 5,
         "transparency_score": 15
@@ -10795,22 +10795,22 @@
       "maxAnnualDiscountPct": 16.1,
       "hasEntryTierLock": false,
       "entryTierLockSummary": null,
-      "effectiveCostPerSec720pUsd": 0.1,
-      "effectiveCostPerSec1080pUsd": null,
+      "effectiveCostPerSec720pUsd": 0.11,
+      "effectiveCostPerSec1080pUsd": 0.084,
       "effectiveCostPerSec4kUsd": null,
-      "effectiveCostPer10s720pUsd": 1,
-      "effectiveCostPer10s1080pUsd": null,
+      "effectiveCostPer10s720pUsd": 1.1,
+      "effectiveCostPer10s1080pUsd": 0.84,
       "effectiveCostPer10s4kUsd": null,
-      "effectiveCostPerMin720pUsd": 6,
-      "effectiveCostPerMin1080pUsd": null,
+      "effectiveCostPerMin720pUsd": 6.6,
+      "effectiveCostPerMin1080pUsd": 5.04,
       "effectiveCostPerMin4kUsd": null,
       "apiAvailable": true,
-      "apiMinCostPerSecUsd": 0.038,
-      "api1080pCostPerSecUsd": null,
-      "valueScore": 65.1,
+      "apiMinCostPerSecUsd": 0.044,
+      "api1080pCostPerSecUsd": 0.084,
+      "valueScore": 66.2,
       "valueScoreBreakdown": {
-        "price_efficiency_score": 26.6,
-        "capability_score": 18.5,
+        "price_efficiency_score": 26.7,
+        "capability_score": 19.5,
         "flexibility_score": 5,
         "transparency_score": 15
       },
@@ -10921,9 +10921,9 @@
       "apiAvailable": true,
       "apiMinCostPerSecUsd": 0.0171,
       "api1080pCostPerSecUsd": 0.12,
-      "valueScore": 85.8,
+      "valueScore": 84.3,
       "valueScoreBreakdown": {
-        "price_efficiency_score": 30.8,
+        "price_efficiency_score": 29.3,
         "capability_score": 25,
         "flexibility_score": 15,
         "transparency_score": 15
@@ -11065,10 +11065,10 @@
       "apiAvailable": true,
       "apiMinCostPerSecUsd": 0.028,
       "api1080pCostPerSecUsd": 0.2233,
-      "valueScore": 83.1,
+      "valueScore": 83.3,
       "valueScoreBreakdown": {
-        "price_efficiency_score": 32.1,
-        "capability_score": 21,
+        "price_efficiency_score": 30.3,
+        "capability_score": 23,
         "flexibility_score": 15,
         "transparency_score": 15
       },
@@ -11137,11 +11137,11 @@
       "effectiveCostPerMin1080pUsd": 6.72,
       "effectiveCostPerMin4kUsd": 9.6,
       "apiAvailable": true,
-      "apiMinCostPerSecUsd": 0.0333,
+      "apiMinCostPerSecUsd": 0.04,
       "api1080pCostPerSecUsd": 0.112,
-      "valueScore": 78.2,
+      "valueScore": 76,
       "valueScoreBreakdown": {
-        "price_efficiency_score": 30.7,
+        "price_efficiency_score": 28.5,
         "capability_score": 17.5,
         "flexibility_score": 15,
         "transparency_score": 15
@@ -11214,9 +11214,9 @@
       "apiAvailable": true,
       "apiMinCostPerSecUsd": 0.0133,
       "api1080pCostPerSecUsd": 0.19,
-      "valueScore": 85.2,
+      "valueScore": 83.8,
       "valueScoreBreakdown": {
-        "price_efficiency_score": 31.7,
+        "price_efficiency_score": 30.3,
         "capability_score": 23.5,
         "flexibility_score": 15,
         "transparency_score": 15
@@ -11326,80 +11326,6 @@
       "plans": []
     },
     {
-      "slug": "deepinfra",
-      "name": "Deep Infra",
-      "company": "Deep Infra Inc.",
-      "categorySlug": "ai-video-apis",
-      "categoryName": "Pay-Per-Second AI Video APIs",
-      "status": "active",
-      "discontinuedAt": null,
-      "canonicalUrl": "https://aivideowatch.com/tools/deepinfra",
-      "websiteUrl": "https://deepinfra.com/",
-      "pricingUrl": "https://deepinfra.com/pricing",
-      "verifiedAt": "2026-12-13",
-      "currencyNative": "USD",
-      "billingModel": "api_payg",
-      "hasFreeTier": false,
-      "freeTierSummary": "Pure pay-as-you-go serverless inference billing with no monthly subscriptions or minimums.",
-      "entryPaidTierName": null,
-      "entryPaidMonthlyUsd": null,
-      "entryPaidAnnualEquivUsd": null,
-      "maxAnnualDiscountPct": null,
-      "hasEntryTierLock": false,
-      "entryTierLockSummary": null,
-      "effectiveCostPerSec720pUsd": 0.0475,
-      "effectiveCostPerSec1080pUsd": 0.115,
-      "effectiveCostPerSec4kUsd": 0.3,
-      "effectiveCostPer10s720pUsd": 0.48,
-      "effectiveCostPer10s1080pUsd": 1.15,
-      "effectiveCostPer10s4kUsd": 3,
-      "effectiveCostPerMin720pUsd": 2.85,
-      "effectiveCostPerMin1080pUsd": 6.9,
-      "effectiveCostPerMin4kUsd": 18,
-      "apiAvailable": true,
-      "apiMinCostPerSecUsd": 0.0025,
-      "api1080pCostPerSecUsd": 0.115,
-      "valueScore": 78,
-      "valueScoreBreakdown": {
-        "price_efficiency_score": 29.5,
-        "capability_score": 18.5,
-        "flexibility_score": 15,
-        "transparency_score": 15
-      },
-      "watermarkFreeTier": "n_a",
-      "watermarkPaidTier": "no",
-      "commercialRightsFree": false,
-      "commercialRightsPaid": true,
-      "creditRolloverPolicy": "payg_wallet",
-      "capabilities": {
-        "max_resolution": "4k",
-        "resolutions_supported": [
-          "360p",
-          "480p",
-          "540p",
-          "720p",
-          "1080p",
-          "2k",
-          "4k"
-        ],
-        "max_clip_duration_sec": 20,
-        "native_audio": true,
-        "lip_sync": false,
-        "text_to_video": true,
-        "image_to_video": true,
-        "video_to_video": true,
-        "camera_control": false,
-        "character_consistency": false,
-        "motion_control": false,
-        "avatars_ugc": false,
-        "multi_model_aggregator": true,
-        "upscaling_4k": true
-      },
-      "modelsHostedCount": 16,
-      "verdictBluf": null,
-      "plans": []
-    },
-    {
       "slug": "runcomfy",
       "name": "RunComfy",
       "company": "RunComfy Inc.",
@@ -11470,6 +11396,80 @@
       "plans": []
     },
     {
+      "slug": "deepinfra",
+      "name": "Deep Infra",
+      "company": "Deep Infra Inc.",
+      "categorySlug": "ai-video-apis",
+      "categoryName": "Pay-Per-Second AI Video APIs",
+      "status": "active",
+      "discontinuedAt": null,
+      "canonicalUrl": "https://aivideowatch.com/tools/deepinfra",
+      "websiteUrl": "https://deepinfra.com/",
+      "pricingUrl": "https://deepinfra.com/pricing",
+      "verifiedAt": "2026-12-13",
+      "currencyNative": "USD",
+      "billingModel": "api_payg",
+      "hasFreeTier": false,
+      "freeTierSummary": "Pure pay-as-you-go serverless inference billing with no monthly subscriptions or minimums.",
+      "entryPaidTierName": null,
+      "entryPaidMonthlyUsd": null,
+      "entryPaidAnnualEquivUsd": null,
+      "maxAnnualDiscountPct": null,
+      "hasEntryTierLock": false,
+      "entryTierLockSummary": null,
+      "effectiveCostPerSec720pUsd": 0.0475,
+      "effectiveCostPerSec1080pUsd": 0.115,
+      "effectiveCostPerSec4kUsd": 0.3,
+      "effectiveCostPer10s720pUsd": 0.48,
+      "effectiveCostPer10s1080pUsd": 1.15,
+      "effectiveCostPer10s4kUsd": 3,
+      "effectiveCostPerMin720pUsd": 2.85,
+      "effectiveCostPerMin1080pUsd": 6.9,
+      "effectiveCostPerMin4kUsd": 18,
+      "apiAvailable": true,
+      "apiMinCostPerSecUsd": 0.0025,
+      "api1080pCostPerSecUsd": 0.115,
+      "valueScore": 77.1,
+      "valueScoreBreakdown": {
+        "price_efficiency_score": 28.6,
+        "capability_score": 18.5,
+        "flexibility_score": 15,
+        "transparency_score": 15
+      },
+      "watermarkFreeTier": "n_a",
+      "watermarkPaidTier": "no",
+      "commercialRightsFree": false,
+      "commercialRightsPaid": true,
+      "creditRolloverPolicy": "payg_wallet",
+      "capabilities": {
+        "max_resolution": "4k",
+        "resolutions_supported": [
+          "360p",
+          "480p",
+          "540p",
+          "720p",
+          "1080p",
+          "2k",
+          "4k"
+        ],
+        "max_clip_duration_sec": 20,
+        "native_audio": true,
+        "lip_sync": false,
+        "text_to_video": true,
+        "image_to_video": true,
+        "video_to_video": true,
+        "camera_control": false,
+        "character_consistency": false,
+        "motion_control": false,
+        "avatars_ugc": false,
+        "multi_model_aggregator": true,
+        "upscaling_4k": true
+      },
+      "modelsHostedCount": 16,
+      "verdictBluf": null,
+      "plans": []
+    },
+    {
       "slug": "runware",
       "name": "Runware",
       "company": "Runware, Inc.",
@@ -11480,7 +11480,7 @@
       "canonicalUrl": "https://aivideowatch.com/tools/runware",
       "websiteUrl": "https://runware.ai/",
       "pricingUrl": "https://runware.ai/pricing",
-      "verifiedAt": "2026-12-11",
+      "verifiedAt": "2026-12-14",
       "currencyNative": "USD",
       "billingModel": "api_payg",
       "hasFreeTier": false,
@@ -11492,20 +11492,20 @@
       "hasEntryTierLock": false,
       "entryTierLockSummary": null,
       "effectiveCostPerSec720pUsd": 0.11,
-      "effectiveCostPerSec1080pUsd": 0.2,
+      "effectiveCostPerSec1080pUsd": 0.21,
       "effectiveCostPerSec4kUsd": 0.549,
       "effectiveCostPer10s720pUsd": 1.1,
-      "effectiveCostPer10s1080pUsd": 2,
+      "effectiveCostPer10s1080pUsd": 2.1,
       "effectiveCostPer10s4kUsd": 5.49,
       "effectiveCostPerMin720pUsd": 6.6,
-      "effectiveCostPerMin1080pUsd": 12,
+      "effectiveCostPerMin1080pUsd": 12.6,
       "effectiveCostPerMin4kUsd": 32.94,
       "apiAvailable": true,
       "apiMinCostPerSecUsd": 0.024,
-      "api1080pCostPerSecUsd": 0.2,
-      "valueScore": 81.6,
+      "api1080pCostPerSecUsd": 0.21,
+      "valueScore": 82,
       "valueScoreBreakdown": {
-        "price_efficiency_score": 30.1,
+        "price_efficiency_score": 30.5,
         "capability_score": 21.5,
         "flexibility_score": 15,
         "transparency_score": 15
@@ -11535,7 +11535,7 @@
         "multi_model_aggregator": true,
         "upscaling_4k": false
       },
-      "modelsHostedCount": 14,
+      "modelsHostedCount": 15,
       "verdictBluf": null,
       "plans": []
     },
@@ -11562,20 +11562,20 @@
       "hasEntryTierLock": false,
       "entryTierLockSummary": null,
       "effectiveCostPerSec720pUsd": 0.07,
-      "effectiveCostPerSec1080pUsd": 0.131,
+      "effectiveCostPerSec1080pUsd": 0.15,
       "effectiveCostPerSec4kUsd": 1.8,
       "effectiveCostPer10s720pUsd": 0.7,
-      "effectiveCostPer10s1080pUsd": 1.31,
+      "effectiveCostPer10s1080pUsd": 1.5,
       "effectiveCostPer10s4kUsd": 18,
       "effectiveCostPerMin720pUsd": 4.2,
-      "effectiveCostPerMin1080pUsd": 7.86,
+      "effectiveCostPerMin1080pUsd": 9,
       "effectiveCostPerMin4kUsd": 108,
       "apiAvailable": true,
       "apiMinCostPerSecUsd": 0.02,
-      "api1080pCostPerSecUsd": 0.131,
-      "valueScore": 76.5,
+      "api1080pCostPerSecUsd": 0.15,
+      "valueScore": 74.3,
       "valueScoreBreakdown": {
-        "price_efficiency_score": 26.5,
+        "price_efficiency_score": 24.3,
         "capability_score": 20,
         "flexibility_score": 15,
         "transparency_score": 15
@@ -11860,21 +11860,21 @@
       "maxAnnualDiscountPct": null,
       "hasEntryTierLock": false,
       "entryTierLockSummary": null,
-      "effectiveCostPerSec720pUsd": 0.095,
+      "effectiveCostPerSec720pUsd": 0.1105,
       "effectiveCostPerSec1080pUsd": 0.16,
-      "effectiveCostPerSec4kUsd": 0.4425,
-      "effectiveCostPer10s720pUsd": 0.95,
+      "effectiveCostPerSec4kUsd": 0.495,
+      "effectiveCostPer10s720pUsd": 1.11,
       "effectiveCostPer10s1080pUsd": 1.6,
-      "effectiveCostPer10s4kUsd": 4.43,
-      "effectiveCostPerMin720pUsd": 5.7,
+      "effectiveCostPer10s4kUsd": 4.95,
+      "effectiveCostPerMin720pUsd": 6.63,
       "effectiveCostPerMin1080pUsd": 9.6,
-      "effectiveCostPerMin4kUsd": 26.55,
+      "effectiveCostPerMin4kUsd": 29.7,
       "apiAvailable": true,
       "apiMinCostPerSecUsd": 0.04,
       "api1080pCostPerSecUsd": 0.16,
-      "valueScore": 81,
+      "valueScore": 80.9,
       "valueScoreBreakdown": {
-        "price_efficiency_score": 29.5,
+        "price_efficiency_score": 29.4,
         "capability_score": 21.5,
         "flexibility_score": 15,
         "transparency_score": 15
@@ -11904,7 +11904,7 @@
         "multi_model_aggregator": true,
         "upscaling_4k": false
       },
-      "modelsHostedCount": 10,
+      "modelsHostedCount": 11,
       "verdictBluf": null,
       "plans": []
     },
@@ -12085,21 +12085,21 @@
       "maxAnnualDiscountPct": null,
       "hasEntryTierLock": false,
       "entryTierLockSummary": null,
-      "effectiveCostPerSec720pUsd": 0.102,
-      "effectiveCostPerSec1080pUsd": 0.175,
+      "effectiveCostPerSec720pUsd": 0.09,
+      "effectiveCostPerSec1080pUsd": 0.2,
       "effectiveCostPerSec4kUsd": null,
-      "effectiveCostPer10s720pUsd": 1.02,
-      "effectiveCostPer10s1080pUsd": 1.75,
+      "effectiveCostPer10s720pUsd": 0.9,
+      "effectiveCostPer10s1080pUsd": 2,
       "effectiveCostPer10s4kUsd": null,
-      "effectiveCostPerMin720pUsd": 6.12,
-      "effectiveCostPerMin1080pUsd": 10.5,
+      "effectiveCostPerMin720pUsd": 5.4,
+      "effectiveCostPerMin1080pUsd": 12,
       "effectiveCostPerMin4kUsd": null,
       "apiAvailable": true,
-      "apiMinCostPerSecUsd": 0.0625,
-      "api1080pCostPerSecUsd": 0.175,
-      "valueScore": 73.4,
+      "apiMinCostPerSecUsd": 0.03,
+      "api1080pCostPerSecUsd": 0.2,
+      "valueScore": 76.9,
       "valueScoreBreakdown": {
-        "price_efficiency_score": 24.9,
+        "price_efficiency_score": 28.4,
         "capability_score": 18.5,
         "flexibility_score": 15,
         "transparency_score": 15
@@ -12129,7 +12129,7 @@
         "multi_model_aggregator": true,
         "upscaling_4k": false
       },
-      "modelsHostedCount": 6,
+      "modelsHostedCount": 7,
       "verdictBluf": null,
       "plans": []
     },
@@ -14124,7 +14124,7 @@
           "commercialRights": true,
           "modelAccessNote": null,
           "promoNote": null,
-          "lastVerifiedAt": "2026-12-14"
+          "lastVerifiedAt": "2026-12-15"
         },
         {
           "planSlug": "ultimate",
@@ -14145,7 +14145,7 @@
           "commercialRights": true,
           "modelAccessNote": "16,000 credits/mo (~75 Seedance 2.5 Flash videos); Basic + Advanced AI Models; 10 Unlimited Models (0 credits); up to 4K video (3–12s); 4 concurrent videos.",
           "promoNote": null,
-          "lastVerifiedAt": "2026-12-14"
+          "lastVerifiedAt": "2026-12-15"
         },
         {
           "planSlug": "creator",
@@ -14166,7 +14166,7 @@
           "commercialRights": true,
           "modelAccessNote": "45,000 credits/mo (100K toggle also offered at $250/mo monthly list); 20 Unlimited Models (Kling 3.0 Pro, Luma Ray 2, Grok Imagine, ImagineArt 2.0/1.5 Pro, Flux 2 Pro, Seedream v5 Pro); up to 4K video; 5 concurrent videos.",
           "promoNote": null,
-          "lastVerifiedAt": "2026-12-14"
+          "lastVerifiedAt": "2026-12-15"
         },
         {
           "planSlug": "teams",
@@ -14208,7 +14208,7 @@
           "commercialRights": true,
           "modelAccessNote": null,
           "promoNote": null,
-          "lastVerifiedAt": "2026-12-14"
+          "lastVerifiedAt": "2026-12-15"
         },
         {
           "planSlug": "enterprise",
@@ -14930,7 +14930,7 @@
           "commercialRights": true,
           "modelAccessNote": "1,500 credits/mo ($0.010/cr monthly); Max 16 scenes/project; Premium models (Seedance 2.0/2.5, Seedream 5.0, MiniMax H3); 8 characters; 10GB media; Watermark free.",
           "promoNote": null,
-          "lastVerifiedAt": "2026-12-14"
+          "lastVerifiedAt": "2026-12-15"
         },
         {
           "planSlug": "plus",
@@ -14951,7 +14951,7 @@
           "commercialRights": true,
           "modelAccessNote": "3,000 credits/mo ($0.00833/cr monthly); Max 32 scenes/project; Ultra-realistic voiceovers; 2x prioritized generation; 20GB media.",
           "promoNote": null,
-          "lastVerifiedAt": "2026-12-14"
+          "lastVerifiedAt": "2026-12-15"
         },
         {
           "planSlug": "pro",
@@ -14972,7 +14972,7 @@
           "commercialRights": true,
           "modelAccessNote": "8,000 credits/mo ($0.00625/cr monthly); Max 48 scenes/project; 50,000 chars Idea-to-Video; 5x prioritized generation; Unlimited ultra-realistic voiceovers; 100GB media.",
           "promoNote": null,
-          "lastVerifiedAt": "2026-12-14"
+          "lastVerifiedAt": "2026-12-15"
         },
         {
           "planSlug": "max",
@@ -14993,7 +14993,7 @@
           "commercialRights": true,
           "modelAccessNote": "32,000 credits/mo ($0.00625/cr monthly); Max 64 scenes/project; Top prioritized generation; 200GB media; Personalized support.",
           "promoNote": null,
-          "lastVerifiedAt": "2026-12-14"
+          "lastVerifiedAt": "2026-12-15"
         },
         {
           "planSlug": "ultra",
@@ -15014,7 +15014,7 @@
           "commercialRights": true,
           "modelAccessNote": "80,000 credits/mo ($0.00625/cr monthly); 100 scenes/project; 100,000 chars Idea-to-Video; 400GB media; First access to new features.",
           "promoNote": null,
-          "lastVerifiedAt": "2026-12-14"
+          "lastVerifiedAt": "2026-12-15"
         }
       ]
     },
@@ -15041,20 +15041,20 @@
       "hasEntryTierLock": false,
       "entryTierLockSummary": null,
       "effectiveCostPerSec720pUsd": 0.08,
-      "effectiveCostPerSec1080pUsd": 0.11,
+      "effectiveCostPerSec1080pUsd": 0.12,
       "effectiveCostPerSec4kUsd": null,
       "effectiveCostPer10s720pUsd": 0.8,
-      "effectiveCostPer10s1080pUsd": 1.1,
+      "effectiveCostPer10s1080pUsd": 1.2,
       "effectiveCostPer10s4kUsd": null,
       "effectiveCostPerMin720pUsd": 4.8,
-      "effectiveCostPerMin1080pUsd": 6.6,
+      "effectiveCostPerMin1080pUsd": 7.2,
       "effectiveCostPerMin4kUsd": null,
       "apiAvailable": true,
-      "apiMinCostPerSecUsd": 0.01,
-      "api1080pCostPerSecUsd": 0.11,
-      "valueScore": 78.5,
+      "apiMinCostPerSecUsd": 0.02,
+      "api1080pCostPerSecUsd": 0.12,
+      "valueScore": 76.6,
       "valueScoreBreakdown": {
-        "price_efficiency_score": 29.5,
+        "price_efficiency_score": 27.6,
         "capability_score": 19,
         "flexibility_score": 15,
         "transparency_score": 15
