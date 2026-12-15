@@ -1,6 +1,7 @@
 # AIVideoWatch MCP Server & AI Video Pricing Index (2026)
 
-[![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
+[![Code License: MIT](https://img.shields.io/badge/Code_License-MIT-blue.svg)](LICENSE-CODE)
+[![Data License: CC BY 4.0](https://img.shields.io/badge/Data_License-CC_BY_4.0-lightgrey.svg)](LICENSE)
 [![Daily Live Pricing Sync](https://github.com/watchingyourback1/ai-video-pricing-index/actions/workflows/daily-sync.yml/badge.svg)](https://github.com/watchingyourback1/ai-video-pricing-index/actions/workflows/daily-sync.yml)
 [![Zenodo Technical Note DOI](https://img.shields.io/badge/Paper_DOI-10.5281%2Fzenodo.24724427-1d4ed8.svg)](https://doi.org/10.5281/zenodo.24724427)
 [![Zenodo Dataset DOI](https://img.shields.io/badge/Dataset_DOI-10.5281%2Fzenodo.24715193-0284c7.svg)](https://doi.org/10.5281/zenodo.24715193)
@@ -17,7 +18,7 @@
 Compare US prices by model, platform and duration through the [live calculator](https://aivideowatch.com/cost-per-clip-calculator) or the [API](https://aivideowatch.com/api-docs). This repository also includes a local MCP server.
 
 <!-- SYNC:STATS_START -->
-Snapshot 2026-12-15 UTC. 100 platforms, 413 plans, 36 models and 2,943 canonical offers. Check the date and evidence on each rate.
+Snapshot 2026-12-15 UTC. 100 platforms, 413 plans, 36 models and 2,945 canonical offers (3,974 total published rates, 92.5% verified within 7 days). Check the date and evidence on each rate.
 <!-- SYNC:STATS_END -->
 
 ## 1080p clip prices for HappyWan, Seedance and other popular models
@@ -31,9 +32,19 @@ The lowest supported offer is shown for each duration. Subscription estimates as
 | [Kling 4.0](https://aivideowatch.com/models/kling-4-0) | 31 | Kling AI ($1.43) | Atlas Cloud ($1.77) | $1.43 / $4.30 | $4.30 / $12.91 |
 | [HappyWan (Wan 4.0)](https://aivideowatch.com/models/happywan) | 29 | Elyum AI ($0.97) | Elyum AI ($1.57) | $0.97 / $2.90 | $2.90 / $8.69 |
 | [Magi-2](https://aivideowatch.com/models/magi-2) | 21 | Elyum AI ($0.76) | PoYo AI ($0.70) | $0.70 / $2.10 | $2.10 / $6.30 |
+| [Kling 4.5 Preview](https://aivideowatch.com/models/kling-4-5-preview) | 20 | Higgsfield ($1.04) | PoYo AI ($1.77) | $1.04 / $3.13 | $3.13 / $9.38 |
 | [Wan 3.0](https://aivideowatch.com/models/wan-3-0) | 32 | Lovart ($1.18) | Pika API Club ($1.30) | $1.18 / $3.54 | $3.54 / $10.61 |
 | [Runway Gen-4.5](https://aivideowatch.com/models/runway-gen-4-5) | 5 | — | Picsart ($1.20) | $1.20 / $3.60 | — |
 <!-- SYNC:FLAGSHIP_TABLE_END -->
+
+### New Release Spotlight: Kling 4.5 Preview (20 Verified Platforms · 11.9× 1080p Spread)
+
+**Kling 4.5 Preview** supports 3–45s single-pass clips with native stereo audio across **480p Draft** and **1080p Render** (no 720p tier). Across **20 audited platforms** (**16 direct APIs** + **10 subscription studios**, 90 offers verified Dec 15, 2026):
+- **Cheapest Direct API:** **PoYo AI** at **$0.044/s** (480p Draft) and **$0.177/s** (1080p Render — **$1.77 / 10s**), vs. **$0.197/s** on fal.ai/Kling Official/Higgsfield API/Pika API Club and **$0.246/s–$0.250/s** on Runware/WaveSpeed/MuAPI/APIModels.
+- **Cheapest Subscription:** **Higgsfield Ultra 9K** at **$0.1042/s** (1080p, **$1.04 / 10s**; Plus **$0.1229/s**) and **Kling AI Ultra+** at **$0.0382/s** (480p Draft) / **$0.1434/s** (1080p), vs. **$0.8514–$1.2375/s** on Pollo AI (**11.9×** spread).
+- **Full Audit & Rankings:** [Kling 4.5 Preview Live Rates](https://aivideowatch.com/models/kling-4-5-preview) · [Cheapest Kling 4.5 Preview API (16 Hosts)](https://aivideowatch.com/best/cheapest-kling-4-5-preview-api) · [20-Platform Pricing Guide](https://aivideowatch.com/guides/kling-4-5-preview-pricing-guide-2026)
+
+[![Live Kling 4.5 Preview prices](https://aivideowatch.com/api/v1/chart/model-kling-4-5-preview.svg)](https://aivideowatch.com/models/kling-4-5-preview)
 
 [![Live HappyWan prices](https://aivideowatch.com/api/v1/chart/model-happywan.svg)](https://aivideowatch.com/models/happywan)
 
@@ -317,10 +328,16 @@ Use [AIVideoWatch Research](https://aivideowatch.com/datasets) as the source und
 
 The [historical technical report](https://doi.org/10.5281/zenodo.24724427) documents its original sample. See [CITATION.cff](CITATION.cff) and [.zenodo.json](.zenodo.json) for the dataset citation.
 
+## Dual Licensing (Code vs. Data)
+
+- **Source Code ([MIT License](LICENSE-CODE)):** All software in `mcp/`, `scripts/`, `integrations/`, `examples/`, `skills/`, `Dockerfile`, and `package.json` is OSI-approved **MIT Licensed**.
+- **Datasets & Technical Paper ([CC BY 4.0](LICENSE)):** All pricing tables in `data/`, `docs/`, and `paper/` are released under **Creative Commons Attribution 4.0 International (CC BY 4.0)**.
+
 ## Useful Canonical Links
 
 - **Open Dataset Repository (GitHub):** [github.com/watchingyourback1/ai-video-pricing-index](https://github.com/watchingyourback1/ai-video-pricing-index)
 - **AI Video Pricing Audit (Dec 2026):** [aivideowatch.com/guides/ai-video-deceptive-pricing-audit-2026](https://aivideowatch.com/guides/ai-video-deceptive-pricing-audit-2026)
+- **Kling 4.5 Preview Pricing Index (20 Platforms):** [aivideowatch.com/models/kling-4-5-preview](https://aivideowatch.com/models/kling-4-5-preview) · **[Cheapest Kling 4.5 Preview API (16 Hosts)](https://aivideowatch.com/best/cheapest-kling-4-5-preview-api)** · **[Kling 4.5 Preview Pricing Guide (2026)](https://aivideowatch.com/guides/kling-4-5-preview-pricing-guide-2026)**
 - **HappyWan (Wan 4.0) Live Pricing Index:** [aivideowatch.com/models/happywan](https://aivideowatch.com/models/happywan) · **[HappyWan vs. Seedance 2.5](https://aivideowatch.com/compare/happywan-vs-seedance-2-5)** · **[HappyWan Launch Pricing Guide](https://aivideowatch.com/guides/happywan-wan-4-0-pricing-vs-seedance-2-5)**
 - **Seedance 2.5 pricing and plan comparison:** [aivideowatch.com/models/seedance-2-5](https://aivideowatch.com/models/seedance-2-5)
 - **CERN Zenodo Technical Note Paper (6-page PDF):** [doi.org/10.5281/zenodo.24724427](https://doi.org/10.5281/zenodo.24724427) ([Record `24724428`](https://zenodo.org/records/24724428))
