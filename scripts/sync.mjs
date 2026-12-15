@@ -317,7 +317,7 @@ function reportTables(pricing,models,clip){
  };
  const videos=models.models.filter(m=>m.mediaType==="video");
  const all=[...header,...videos.map(line)].join("\n");
- const featured=[...header,...videos.filter(m=>["happywan","seedance-2-5","wan-3-0","kling-4-0","magi-2","runway-gen-4-5"].includes(m.slug)).map(line)].join("\n");
+ const featured=[...header,...videos.filter(m=>["happywan","kling-4-5-preview","seedance-2-5","wan-3-0","kling-4-0","magi-2","runway-gen-4-5"].includes(m.slug)).map(line)].join("\n");
  const spreads=[];
  for(const model of videos){
   const rows=bundledRate(model,10,"1080p").filter(x=>!x.api);
