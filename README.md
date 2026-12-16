@@ -18,7 +18,7 @@
 Compare US prices by model, platform and duration through the [live calculator](https://aivideowatch.com/cost-per-clip-calculator) or the [API](https://aivideowatch.com/api-docs). This repository also includes a local MCP server.
 
 <!-- SYNC:STATS_START -->
-Snapshot 2026-12-15 UTC. 100 platforms, 413 plans, 36 models and 2,945 canonical offers. Check the date and evidence on each rate.
+Snapshot 2026-12-16 UTC. 100 platforms, 413 plans, 36 models and 2,945 canonical offers. Check the date and evidence on each rate.
 <!-- SYNC:STATS_END -->
 
 ## 1080p clip prices for HappyWan, Seedance and other popular models
@@ -30,9 +30,9 @@ The lowest supported offer is shown for each duration. Subscription estimates as
 | --- | ---: | --- | --- | ---: | ---: |
 | [Seedance 2.5](https://aivideowatch.com/models/seedance-2-5) | 33 | Elyum AI ($4.00) | Elyum AI ($5.62) | $4.00 / $12.01 | $12.01 / $36.02 |
 | [Kling 4.0](https://aivideowatch.com/models/kling-4-0) | 31 | Kling AI ($1.43) | Atlas Cloud ($1.77) | $1.43 / $4.30 | $4.30 / $12.91 |
-| [HappyWan (Wan 4.0)](https://aivideowatch.com/models/happywan) | 29 | Elyum AI ($0.97) | Elyum AI ($1.57) | $0.97 / $2.90 | $2.90 / $8.69 |
+| [HappyWan (Wan 4.0)](https://aivideowatch.com/models/happywan) | 29 | Elyum AI ($0.97) | fal.ai ($1.00) | $0.97 / $2.90 | $2.90 / $8.69 |
 | [Magi-2](https://aivideowatch.com/models/magi-2) | 21 | Elyum AI ($0.76) | PoYo AI ($0.70) | $0.70 / $2.10 | $2.10 / $6.30 |
-| [Kling 4.5 Preview](https://aivideowatch.com/models/kling-4-5-preview) | 20 | Elyum AI ($0.62) | Elyum AI ($1.70) | $0.62 / $1.86 | $1.86 / $5.59 |
+| [Kling 4.5 Preview](https://aivideowatch.com/models/kling-4-5-preview) | 20 | Elyum AI ($0.62) | Krea ($1.58) | $0.62 / $1.86 | $1.86 / $5.59 |
 | [Wan 3.0](https://aivideowatch.com/models/wan-3-0) | 32 | Lovart ($1.18) | Pika API Club ($1.30) | $1.18 / $3.54 | $3.54 / $10.61 |
 | [Runway Gen-4.5](https://aivideowatch.com/models/runway-gen-4-5) | 5 | — | Picsart ($1.20) | $1.20 / $3.60 | — |
 <!-- SYNC:FLAGSHIP_TABLE_END -->
@@ -175,9 +175,9 @@ Each platform contributes its cheapest eligible plan. Prices exclude promotional
 | --- | ---: | --- | --- | ---: | ---: |
 | [Seedance 2.5](https://aivideowatch.com/models/seedance-2-5) | 33 | Elyum AI ($4.00) | Elyum AI ($5.62) | $4.00 / $12.01 | $12.01 / $36.02 |
 | [Kling 4.0](https://aivideowatch.com/models/kling-4-0) | 31 | Kling AI ($1.43) | Atlas Cloud ($1.77) | $1.43 / $4.30 | $4.30 / $12.91 |
-| [HappyWan (Wan 4.0)](https://aivideowatch.com/models/happywan) | 29 | Elyum AI ($0.97) | Elyum AI ($1.57) | $0.97 / $2.90 | $2.90 / $8.69 |
+| [HappyWan (Wan 4.0)](https://aivideowatch.com/models/happywan) | 29 | Elyum AI ($0.97) | fal.ai ($1.00) | $0.97 / $2.90 | $2.90 / $8.69 |
 | [Magi-2](https://aivideowatch.com/models/magi-2) | 21 | Elyum AI ($0.76) | PoYo AI ($0.70) | $0.70 / $2.10 | $2.10 / $6.30 |
-| [Kling 4.5 Preview](https://aivideowatch.com/models/kling-4-5-preview) | 20 | Elyum AI ($0.62) | Elyum AI ($1.70) | $0.62 / $1.86 | $1.86 / $5.59 |
+| [Kling 4.5 Preview](https://aivideowatch.com/models/kling-4-5-preview) | 20 | Elyum AI ($0.62) | Krea ($1.58) | $0.62 / $1.86 | $1.86 / $5.59 |
 | [Gemini Omni 1.1](https://aivideowatch.com/models/gemini-omni-1-1) | 16 | InVideo AI ($1.40) | Atlas Cloud ($1.44) | $1.40 / $4.21 | — |
 | [Seedance 2.6](https://aivideowatch.com/models/seedance-2-6) | 0 | — | — | — | — |
 | [Wan 3.0](https://aivideowatch.com/models/wan-3-0) | 32 | Lovart ($1.18) | Pika API Club ($1.30) | $1.18 / $3.54 | $3.54 / $10.61 |
