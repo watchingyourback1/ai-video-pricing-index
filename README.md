@@ -71,6 +71,8 @@ Short 2-minute verified pricing breakdowns with live retry math across platforms
 - **Ep. 01 — Cheapest HappyWan (Wan 4.0) API (30 Platforms):** [Watch on YouTube](https://www.youtube.com/watch?v=849RN-BE4_M) · [Watch on Spotify](https://open.spotify.com/episode/6TiZjQ1j0ojcxtdnw9Ed6g)
 - **Ep. 02 — Cheapest Kling 4.5 Preview API (20 Platforms):** [Watch on YouTube](https://www.youtube.com/watch?v=gXvZxSYJQFY) · [Watch on Spotify](https://open.spotify.com/episode/4T09QtRPYFRKQI9qZi8wMn)
 
+- **December 2026 PDF Benchmark Deck (7 Slides, 21 Live Links):** [AI Video API Pricing Report — December 2026 (PDF)](https://github.com/watchingyourback1/ai-video-pricing-index/blob/main/AIVideoWatch-AI-Video-API-Pricing-Report-Dec-2026.pdf)
+
 ### Release Spotlight: Kling 4.5 Preview (20 Verified Platforms · 11.9× 1080p Spread)
 
 **Kling 4.5 Preview** supports 3–45s single-pass clips with native stereo audio across **480p Draft** and **1080p Render** (no 720p tier). Across **20 audited platforms** (**16 direct APIs** + **10 subscription studios**, 90 offers verified Dec 15, 2026):
