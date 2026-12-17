@@ -4,6 +4,8 @@
 [![Data License: CC BY 4.0](https://img.shields.io/badge/Data_License-CC_BY_4.0-lightgrey.svg)](LICENSE)
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/watchingyourback1/ai-video-pricing-index/blob/main/notebooks/ai_video_pricing_arbitrage_2026.ipynb)
 [![Spotify Video Podcast](https://img.shields.io/badge/Spotify_Podcast-AIVideoWatch_Pricing_Brief-1DB954.svg)](https://open.spotify.com/show/1RJdpdciXLEx9WvdwdoCPf)
+
+[![YouTube Video Podcast](https://img.shields.io/badge/YouTube-AIVideoWatch_Pricing_Brief-FF0000.svg?logo=youtube&logoColor=white)](https://www.youtube.com/playlist?list=PLXomBrF_a_KU)
 [![Daily Live Pricing Sync](https://github.com/watchingyourback1/ai-video-pricing-index/actions/workflows/daily-sync.yml/badge.svg)](https://github.com/watchingyourback1/ai-video-pricing-index/actions/workflows/daily-sync.yml)
 [![Zenodo Technical Note DOI](https://img.shields.io/badge/Paper_DOI-10.5281%2Fzenodo.24724427-1d4ed8.svg)](https://doi.org/10.5281/zenodo.24724427)
 [![Zenodo Dataset DOI](https://img.shields.io/badge/Dataset_DOI-10.5281%2Fzenodo.24715193-0284c7.svg)](https://doi.org/10.5281/zenodo.24715193)
@@ -59,12 +61,15 @@ Every notebook below includes **pre-executed verified tables, publication-ready 
 | [`cheapest_happywan_wan_4_0_api_pricing_2026.ipynb`](notebooks/cheapest_happywan_wan_4_0_api_pricing_2026.ipynb) | 30-platform HappyWan (Wan 4.0) leaderboard (fal.ai 50% promo `$0.025/$0.050/$0.100/s` vs Elyum vs PoYo vs Alibaba) + 1-min workflow estimator | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/watchingyourback1/ai-video-pricing-index/blob/main/notebooks/cheapest_happywan_wan_4_0_api_pricing_2026.ipynb) |
 | [`kling_4_5_preview_pricing_comparison_2026.ipynb`](notebooks/kling_4_5_preview_pricing_comparison_2026.ipynb) | 20-platform Kling 4.5 Preview 480p draft vs 1080p production comparison (Krea, Elyum, PoYo, fal.ai, Kling Official) + 480p draft savings calculator | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/watchingyourback1/ai-video-pricing-index/blob/main/notebooks/kling_4_5_preview_pricing_comparison_2026.ipynb) |
 
-## Video-Podcast Pricing Briefs (Spotify & RSS)
+## Video-Podcast Pricing Briefs (YouTube, Spotify & RSS)
 
-Short (~2-minute) verified pricing briefs from **AIVideoWatch Research** — listen or watch directly on [Spotify (`AIVideoWatch Pricing Brief`)](https://open.spotify.com/show/1RJdpdciXLEx9WvdwdoCPf) or subscribe via [RSS](https://anchor.fm/s/11b91a5d4/podcast/rss):
+Short 2-minute verified pricing breakdowns with live retry math across platforms:
+- **YouTube Podcast Playlist:** [AIVideoWatch Pricing Brief on YouTube](https://www.youtube.com/playlist?list=PLXomBrF_a_KU)
+- **Spotify Video Podcast Show:** [AIVideoWatch Pricing Brief on Spotify](https://open.spotify.com/show/1RJdpdciXLEx9WvdwdoCPf)
+- **Public Podcast RSS Feed:** `https://anchor.fm/s/11b91a5d4/podcast/rss`
 
-- **Ep. 01 — HappyWan (Wan 4.0) 30-Platform Audit:** [Cheapest HappyWan (Wan 4.0) API in December 2026 | 30 Platforms Compared](https://open.spotify.com/episode/6TiZjQ1j0ojcxtdnw9Ed6g)
-- **Ep. 02 — Kling 4.5 Preview 20-Platform Audit:** [Cheapest Kling 4.5 Preview API in December 2026 | 20 Platforms Compared](https://open.spotify.com/episode/4T09QtRPYFRKQI9qZi8wMn)
+- **Ep. 01 — Cheapest HappyWan (Wan 4.0) API (30 Platforms):** [Watch on YouTube](https://www.youtube.com/watch?v=849RN-BE4_M) · [Watch on Spotify](https://open.spotify.com/episode/6TiZjQ1j0ojcxtdnw9Ed6g)
+- **Ep. 02 — Cheapest Kling 4.5 Preview API (20 Platforms):** [Watch on YouTube](https://www.youtube.com/watch?v=gXvZxSYJQFY) · [Watch on Spotify](https://open.spotify.com/episode/4T09QtRPYFRKQI9qZi8wMn)
 
 ### Release Spotlight: Kling 4.5 Preview (20 Verified Platforms · 11.9× 1080p Spread)
 
