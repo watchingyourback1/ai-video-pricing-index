@@ -33,17 +33,17 @@ The lowest supported offer is shown for each duration. Subscription estimates as
 | [Kling 4.0](https://aivideowatch.com/models/kling-4-0) | 31 | Kling AI ($1.43) | Atlas Cloud ($1.77) | $1.43 / $4.30 | $4.30 / $12.91 |
 | [HappyWan (Wan 4.0)](https://aivideowatch.com/models/happywan) | 30 | Elyum AI ($0.97) | fal.ai ($1.00) | $0.97 / $2.90 | $2.90 / $8.69 |
 | [Magi-2](https://aivideowatch.com/models/magi-2) | 21 | Elyum AI ($0.76) | PoYo AI ($0.70) | $0.70 / $2.10 | $2.10 / $6.30 |
-| [Kling 4.5 Preview](https://aivideowatch.com/models/kling-4-5-preview) | 20 | Elyum AI ($0.62) | Krea ($1.58) | $0.62 / $1.86 | $1.86 / $5.59 |
+| [Kling 4.5 Preview](https://aivideowatch.com/models/kling-4-5-preview) | 20 | Higgsfield ($1.04) | Elyum AI ($1.55) | $1.04 / $3.13 | $3.13 / $9.38 |
 | [Wan 3.0](https://aivideowatch.com/models/wan-3-0) | 33 | Lovart ($1.18) | Pika API Club ($1.30) | $1.18 / $3.54 | $3.54 / $10.61 |
 | [Runway Gen-4.5](https://aivideowatch.com/models/runway-gen-4-5) | 6 | — | Picsart ($1.20) | $1.20 / $3.60 | — |
 <!-- SYNC:FLAGSHIP_TABLE_END -->
 
 ### New Release Spotlight: Meta Muse Video 2 ("Black Swan") + OpenRouter Unified API (Dec 17, 2026)
 
-**Meta Muse Video 2 (`muse-video-2.0`)** launched with native stereo audio (720p, 4–30s) across **4 audited platforms** (**3 direct APIs** + **1 subscription studio**):
-- **Direct API Pricing (`$0.08/s`):** **Meta Model API**, **fal.ai**, and **OpenRouter** all bill **`$0.08/s`** for 720p audio-on output (**`$0.80` / 10s raw**, **`$2.00` / 10s usable at 2.5× retries**).
+**Meta Muse Video 2 (`muse-video-2.0`)** launched with native stereo audio (720p, 4–30s) across **5 audited platforms** (**4 direct APIs** + **2 subscription studios**):
+- **Direct API Pricing (`$0.08/s`):** **Meta Model API**, **fal.ai**, **OpenRouter**, and **Elyum AI Open API** all bill **`$0.08/s`** for 720p audio-on output (**`$0.80` / 10s raw**, **`$2.00` / 10s usable at 2.5× retries**).
 - **Critical 2× V2V / Continue Billing Trap:** Video-to-Video edits and Video Continue also bill **`$0.08/s` for input reference video** — doubling 1:1 10s V2V edits to **`$1.60` raw** (**`$0.16/s` effective**, **`$4.00` usable at 2.5×**).
-- **Cheapest Launch Subscription:** **Higgsfield** 1 cr/s launch promo (through Dec 22, 2026) runs **`$0.0417/s`** on Ultra 6K (**`$0.42` / 10s**) and **`$0.0492/s`** on Plus (**`$0.49` / 10s**).
+- **Launch Subscriptions:** **Higgsfield** 1 cr/s launch promo (through Dec 22, 2026) runs **`$0.0417/s`** on Ultra 6K (**`$0.42` / 10s**) and **`$0.0492/s`** on Plus (**`$0.49` / 10s**); **Elyum Studio** runs **12.18 cr/s** (**`$0.0840/s`** monthly Ultra 30K, **`$0.0743/s`** annual, with `$0` killed takes).
 - **OpenRouter Integration:** Added **35 verified per-second USD video API SKUs across 15 models** ([OpenRouter Pricing Audit](https://aivideowatch.com/tools/openrouter)).
 - **Full Audit & Rankings:** [Meta Muse Video 2 Live Rates](https://aivideowatch.com/models/muse-video-2) · [Cheapest Muse Video 2 API](https://aivideowatch.com/best/cheapest-muse-video-2-api) · [Muse Video 2 Pricing Guide & V2V Trap](https://aivideowatch.com/guides/muse-video-2-pricing-guide-2026) · [Meta Model API](https://aivideowatch.com/tools/meta-model-api)
 
@@ -61,8 +61,8 @@ Every notebook below includes **pre-executed verified tables, publication-ready 
 ### Release Spotlight: Kling 4.5 Preview (20 Verified Platforms · 11.9× 1080p Spread)
 
 **Kling 4.5 Preview** supports 3–45s single-pass clips with native stereo audio across **480p Draft** and **1080p Render** (no 720p tier). Across **20 audited platforms** (**16 direct APIs** + **10 subscription studios**, 90 offers verified Dec 15, 2026):
-- **Cheapest Direct API (Dec 17):** **Krea** at **$0.1576/s** (1080p) and **Elyum AI** at **$0.040/s** (480p Draft) / **$0.170/s** (1080p), followed by **PoYo AI** (**$0.044/s** 480p / **$0.177/s** 1080p) vs. **$0.197/s** on fal.ai/Kling Official/Higgsfield API.
-- **Cheapest Subscription (Dec 17):** **Elyum AI** at **$0.0621/s** (1080p, **$0.62 / 10s**), **Higgsfield Ultra 9K** at **$0.1042/s**, and **Kling AI Ultra+** at **$0.0382/s** (480p Draft) / **$0.1434/s** (1080p).
+- **Cheapest Direct API (Dec 17):** **Elyum AI Open API** leads both resolutions at **$0.040/s** (480p Draft) and **$0.155/s** (1080p Render — **$1.55 / 10s**), narrowly ahead of **Krea API** (**$0.1576/s** 1080p) and **PoYo AI** (**$0.044/s** 480p / **$0.177/s** 1080p) vs. **$0.197/s** on fal.ai/Kling Official/Higgsfield API.
+- **Cheapest Subscription (Dec 17):** **Higgsfield Ultra 9K** at **$0.1042/s** (1080p, **$1.04 / 10s**), **Kling AI Ultra+** at **$0.0382/s** (480p Draft) / **$0.1434/s** (1080p), **Picsart Ultra** at **$0.150/s**, and **Elyum Studio Ultra 30K** at **$0.1518/s** monthly (**$0.1342/s** annual at 22 cr/s, with `$0` killed takes).
 - **Full Audit & Rankings:** [Kling 4.5 Preview Live Rates](https://aivideowatch.com/models/kling-4-5-preview) · [Cheapest Kling 4.5 Preview API (16 Hosts)](https://aivideowatch.com/best/cheapest-kling-4-5-preview-api) · [20-Platform Pricing Guide](https://aivideowatch.com/guides/kling-4-5-preview-pricing-guide-2026)
 
 [![Live Kling 4.5 Preview prices](https://aivideowatch.com/api/v1/chart/model-kling-4-5-preview.svg)](https://aivideowatch.com/models/kling-4-5-preview)
