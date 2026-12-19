@@ -22,7 +22,7 @@
 Compare US prices by model, platform and duration through the [live calculator](https://aivideowatch.com/cost-per-clip-calculator) or the [API](https://aivideowatch.com/api-docs). This repository also includes a local MCP server.
 
 <!-- SYNC:STATS_START -->
-Snapshot 2026-12-18 UTC. 102 platforms, 413 plans, 38 models and 2,994 canonical offers. Check the date and evidence on each rate.
+Snapshot 2026-12-19 UTC. 102 platforms, 413 plans, 38 models and 3,063 canonical offers. Check the date and evidence on each rate.
 <!-- SYNC:STATS_END -->
 
 ## 1080p clip prices for HappyWan, Seedance and other popular models
@@ -202,7 +202,7 @@ Each platform contributes its cheapest eligible plan. Prices exclude promotional
 | --- | ---: | ---: | ---: | ---: |
 | 720p | $0.42 | $0.82 | $2.47 | $11.00 |
 | 1080p | $0.95 | $1.90 | $5.69 | $20.34 |
-| 4K | $1.99 | $3.97 | $11.91 | $55.87 |
+| 4K | $1.99 | $3.97 | $11.91 | $63.00 |
 <!-- SYNC:MARKET_MEDIANS_END -->
 
 ## All video models at 1080p
@@ -216,9 +216,9 @@ Each platform contributes its cheapest eligible plan. Prices exclude promotional
 | [Magi-2](https://aivideowatch.com/models/magi-2) | 21 | Elyum AI ($0.76) | PoYo AI ($0.70) | $0.70 / $2.10 | $2.10 / $6.30 |
 | [Kling 4.5 Preview](https://aivideowatch.com/models/kling-4-5-preview) | 20 | Higgsfield ($1.04) | Elyum AI ($1.55) | $1.04 / $3.13 | $3.13 / $9.38 |
 | [Gemini Omni 1.1](https://aivideowatch.com/models/gemini-omni-1-1) | 17 | InVideo AI ($1.40) | OpenRouter ($1.04) | $1.04 / $3.13 | — |
+| [Seedance 2.6](https://aivideowatch.com/models/seedance-2-6) | 13 | Elyum AI ($4.00) | Elyum AI ($6.00) | $4.00 / $12.01 | $12.01 / $36.02 |
+| [Seedance 2.6 Flash](https://aivideowatch.com/models/seedance-2-6-flash) | 8 | Elyum AI ($0.76) | Elyum AI ($2.02) | $0.76 / $2.28 | $2.28 / $6.83 |
 | [Muse Video 2](https://aivideowatch.com/models/muse-video-2) | 6 | — | — | — | — |
-| [Seedance 2.6](https://aivideowatch.com/models/seedance-2-6) | 1 | — | BytePlus ModelArk (Seedance API) ($6.03) | $6.03 / $18.09 | $18.09 / $54.27 |
-| [Seedance 2.6 Flash](https://aivideowatch.com/models/seedance-2-6-flash) | 1 | — | BytePlus ModelArk (Seedance API) ($1.94) | $1.94 / $5.82 | $5.82 / $17.46 |
 | [Wan 3.0](https://aivideowatch.com/models/wan-3-0) | 33 | Lovart ($1.18) | Pika API Club ($1.30) | $1.18 / $3.54 | $3.54 / $10.61 |
 | [MiniMax H3 (Hailuo 3.0)](https://aivideowatch.com/models/minimax-h3) | 31 | — | PiAPI ($0.70) | $0.70 / $2.10 | — |
 | [Gemini Omni 1.2](https://aivideowatch.com/models/gemini-omni-1-2) | 27 | InVideo AI ($0.94) | Atlas Cloud ($0.87) | $0.87 / $2.62 | — |
