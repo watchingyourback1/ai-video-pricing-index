@@ -22,7 +22,7 @@
 Compare US prices by model, platform and duration through the [live calculator](https://aivideowatch.com/cost-per-clip-calculator) or the [API](https://aivideowatch.com/api-docs). This repository also includes a local MCP server.
 
 <!-- SYNC:STATS_START -->
-Snapshot 2026-12-19 UTC. 102 platforms, 413 plans, 38 models and 3,063 canonical offers. Check the date and evidence on each rate.
+Snapshot 2026-12-20 UTC. 102 platforms, 413 plans, 38 models and 3,120 canonical offers. Check the date and evidence on each rate.
 <!-- SYNC:STATS_END -->
 
 ## 1080p clip prices for HappyWan, Seedance and other popular models
@@ -185,6 +185,7 @@ Each platform contributes its cheapest eligible plan. Prices exclude promotional
 | --- | ---: | ---: | ---: |
 | [Kling 4.5 Preview](https://aivideowatch.com/models/kling-4-5-preview) | $1.04 on Higgsfield | $8.51 on Pollo AI | 8.17× |
 | [HappyWan (Wan 4.0)](https://aivideowatch.com/models/happywan) | $0.97 on Elyum AI | $6.19 on Pollo AI | 6.41× |
+| [Seedance 2.6 Flash](https://aivideowatch.com/models/seedance-2-6-flash) | $0.76 on Elyum AI | $4.80 on TopView | 6.32× |
 | [Seedance 2.5](https://aivideowatch.com/models/seedance-2-5) | $4.00 on Elyum AI | $19.35 on Pollo AI | 4.84× |
 | [Kling 4.0](https://aivideowatch.com/models/kling-4-0) | $1.43 on Kling AI | $6.60 on EaseMate | 4.60× |
 | [Gemini Omni 1.2](https://aivideowatch.com/models/gemini-omni-1-2) | $0.94 on InVideo AI | $3.82 on TopView | 4.08× |
@@ -192,7 +193,6 @@ Each platform contributes its cheapest eligible plan. Prices exclude promotional
 | [Flux.3 Video](https://aivideowatch.com/models/flux-3-video) | $2.35 on Elyum AI | $8.70 on Renderforest | 3.71× |
 | [Seedance 2.0](https://aivideowatch.com/models/seedance-2-0) | $2.97 on Elyum AI | $10.79 on EaseMate | 3.64× |
 | [Seedance 2.0 Fast](https://aivideowatch.com/models/seedance-2-0-fast) | $2.00 on Elyum AI | $6.62 on TopView | 3.31× |
-| [Grok Imagine 1.5](https://aivideowatch.com/models/grok-imagine-1-5) | $1.24 on Elyum AI | $4.08 on OpenArt | 3.28× |
 <!-- SYNC:ARBITRAGE_TABLE_END -->
 
 ## Subscription costs by resolution
@@ -215,9 +215,9 @@ Each platform contributes its cheapest eligible plan. Prices exclude promotional
 | [HappyWan (Wan 4.0)](https://aivideowatch.com/models/happywan) | 30 | Elyum AI ($0.97) | Elyum AI ($0.99) | $0.97 / $2.90 | $2.90 / $8.69 |
 | [Magi-2](https://aivideowatch.com/models/magi-2) | 21 | Elyum AI ($0.76) | PoYo AI ($0.70) | $0.70 / $2.10 | $2.10 / $6.30 |
 | [Kling 4.5 Preview](https://aivideowatch.com/models/kling-4-5-preview) | 20 | Higgsfield ($1.04) | Elyum AI ($1.55) | $1.04 / $3.13 | $3.13 / $9.38 |
+| [Seedance 2.6](https://aivideowatch.com/models/seedance-2-6) | 19 | Elyum AI ($4.00) | APIModels ($5.67) | $4.00 / $12.01 | $12.01 / $36.02 |
 | [Gemini Omni 1.1](https://aivideowatch.com/models/gemini-omni-1-1) | 17 | InVideo AI ($1.40) | OpenRouter ($1.04) | $1.04 / $3.13 | — |
-| [Seedance 2.6](https://aivideowatch.com/models/seedance-2-6) | 13 | Elyum AI ($4.00) | Elyum AI ($6.00) | $4.00 / $12.01 | $12.01 / $36.02 |
-| [Seedance 2.6 Flash](https://aivideowatch.com/models/seedance-2-6-flash) | 8 | Elyum AI ($0.76) | Elyum AI ($2.02) | $0.76 / $2.28 | $2.28 / $6.83 |
+| [Seedance 2.6 Flash](https://aivideowatch.com/models/seedance-2-6-flash) | 15 | Elyum AI ($0.76) | APIModels ($1.86) | $0.76 / $2.28 | $2.28 / $6.83 |
 | [Muse Video 2](https://aivideowatch.com/models/muse-video-2) | 6 | — | — | — | — |
 | [Wan 3.0](https://aivideowatch.com/models/wan-3-0) | 33 | Lovart ($1.18) | Pika API Club ($1.30) | $1.18 / $3.54 | $3.54 / $10.61 |
 | [MiniMax H3 (Hailuo 3.0)](https://aivideowatch.com/models/minimax-h3) | 31 | — | PiAPI ($0.70) | $0.70 / $2.10 | — |
