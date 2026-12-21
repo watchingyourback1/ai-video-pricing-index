@@ -22,7 +22,7 @@
 Compare US prices by model, platform and duration through the [live calculator](https://aivideowatch.com/cost-per-clip-calculator) or the [API](https://aivideowatch.com/api-docs). This repository also includes a local MCP server.
 
 <!-- SYNC:STATS_START -->
-Snapshot 2026-12-20 UTC. 102 platforms, 413 plans, 38 models and 3,120 canonical offers. Check the date and evidence on each rate.
+Snapshot 2026-12-21 UTC. 102 platforms, 413 plans, 38 models and 3,120 canonical offers. Check the date and evidence on each rate.
 <!-- SYNC:STATS_END -->
 
 ## 1080p clip prices for HappyWan, Seedance and other popular models
