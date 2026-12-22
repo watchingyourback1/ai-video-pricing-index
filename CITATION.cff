@@ -5,8 +5,8 @@ type: dataset
 authors:
   - name: "AIVideoWatch Research"
     website: "https://aivideowatch.com"
-version: "2026.12.21"
-date-released: "2026-12-21"
+version: "2026.12.22"
+date-released: "2026-12-22"
 url: "https://aivideowatch.com"
 repository-code: "https://github.com/watchingyourback1/ai-video-pricing-index"
 abstract: >-
