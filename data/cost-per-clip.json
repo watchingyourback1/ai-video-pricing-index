@@ -3,8 +3,8 @@
     "site": "https://aivideowatch.com",
     "calculatorUrl": "https://aivideowatch.com/cost-per-clip-calculator",
     "license": "CC-BY-4.0",
-    "attribution": "AIVideoWatch.com (verified 2026-12-22)",
-    "verifiedAt": "2026-12-22",
+    "attribution": "AIVideoWatch.com (verified 2026-12-23)",
+    "verifiedAt": "2026-12-23",
     "durationPolicy": "Single renders only. Missing or unsupported durations have no estimate. Retry factors apply before rounding.",
     "formula": {
       "singleTryUsd": "exact credits * plan price / allowance when quoted, otherwise usdPerSec * durationSec",
@@ -15,7 +15,7 @@
       "models": 37,
       "activePlatforms": 101,
       "totalPublishedPlatforms": 102,
-      "verifiedRates": 3942
+      "verifiedRates": 3962
     },
     "marketMedians": {
       "res720p": {
@@ -152,7 +152,7 @@
         "clip10sUsable3TriesUsd": 4.3
       },
       "cheapestApi": {
-        "verifiedAt": "2026-12-22",
+        "verifiedAt": "2026-12-23",
         "toolSlug": "atlascloud",
         "toolName": "Atlas Cloud",
         "usdPerSec": 0.1772,
@@ -200,7 +200,7 @@
           "creditsPerTry": 450
         },
         {
-          "verifiedAt": "2026-12-22",
+          "verifiedAt": "2026-12-23",
           "durationSec": 10,
           "resolution": "1080p-api",
           "singleTryUsd": 1.77,
@@ -296,6 +296,87 @@
       ]
     },
     {
+      "slug": "seedance-2-6",
+      "name": "Seedance 2.6",
+      "creatorCompany": "ByteDance",
+      "url": "https://aivideowatch.com/models/seedance-2-6",
+      "calculatorUrl": "https://aivideowatch.com/cost-per-clip-calculator?model=seedance-2-6",
+      "platformCount": 23,
+      "maxResolution": "4k",
+      "nativeAudio": true,
+      "arbitrageSpreadMultiple": 3.33,
+      "cheapestRetail": {
+        "verifiedAt": "2026-12-22",
+        "toolSlug": "elyum",
+        "toolName": "Elyum AI",
+        "usdPerSec": 0.4002,
+        "clip10sRawUsd": 4,
+        "clip10sUsable3TriesUsd": 12.01
+      },
+      "cheapestApi": {
+        "verifiedAt": "2026-12-22",
+        "toolSlug": "apimodels",
+        "toolName": "APIModels",
+        "usdPerSec": 0.567,
+        "clip10sRawUsd": 5.67,
+        "clip10sUsable3TriesUsd": 17.01
+      },
+      "clipExamples": [
+        {
+          "verifiedAt": "2026-12-22",
+          "durationSec": 5,
+          "resolution": "720p",
+          "singleTryUsd": 0.97,
+          "usable2_5xUsd": 2.42,
+          "usable3TriesUsd": 2.9,
+          "basisHostSlug": "elyum",
+          "basisHostName": "Elyum AI",
+          "basisTier": "Ultra (30,000 credits)",
+          "isApi": false,
+          "creditsPerTry": 140
+        },
+        {
+          "verifiedAt": "2026-12-22",
+          "durationSec": 10,
+          "resolution": "1080p",
+          "singleTryUsd": 4,
+          "usable2_5xUsd": 10,
+          "usable3TriesUsd": 12.01,
+          "basisHostSlug": "elyum",
+          "basisHostName": "Elyum AI",
+          "basisTier": "Ultra (30,000 credits)",
+          "isApi": false,
+          "creditsPerTry": 580
+        },
+        {
+          "verifiedAt": "2026-12-22",
+          "durationSec": 30,
+          "resolution": "1080p",
+          "singleTryUsd": 12.01,
+          "usable2_5xUsd": 30.02,
+          "usable3TriesUsd": 36.02,
+          "basisHostSlug": "elyum",
+          "basisHostName": "Elyum AI",
+          "basisTier": "Ultra (30,000 credits)",
+          "isApi": false,
+          "creditsPerTry": 1740
+        },
+        {
+          "verifiedAt": "2026-12-22",
+          "durationSec": 10,
+          "resolution": "1080p-api",
+          "singleTryUsd": 5.67,
+          "usable2_5xUsd": 14.18,
+          "usable3TriesUsd": 17.01,
+          "basisHostSlug": "apimodels",
+          "basisHostName": "APIModels",
+          "basisTier": "Pay-per-sec API",
+          "isApi": true,
+          "creditsPerTry": null
+        }
+      ]
+    },
+    {
       "slug": "magi-2",
       "name": "Magi-2",
       "creatorCompany": "Sand AI",
@@ -314,7 +395,7 @@
         "clip10sUsable3TriesUsd": 2.28
       },
       "cheapestApi": {
-        "verifiedAt": "2026-12-22",
+        "verifiedAt": "2026-12-23",
         "toolSlug": "poyo",
         "toolName": "PoYo AI",
         "usdPerSec": 0.07,
@@ -323,7 +404,7 @@
       },
       "clipExamples": [
         {
-          "verifiedAt": "2026-12-22",
+          "verifiedAt": "2026-12-23",
           "durationSec": 10,
           "resolution": "1080p",
           "singleTryUsd": 0.7,
@@ -336,7 +417,7 @@
           "creditsPerTry": null
         },
         {
-          "verifiedAt": "2026-12-22",
+          "verifiedAt": "2026-12-23",
           "durationSec": 30,
           "resolution": "1080p",
           "singleTryUsd": 2.1,
@@ -349,7 +430,7 @@
           "creditsPerTry": null
         },
         {
-          "verifiedAt": "2026-12-22",
+          "verifiedAt": "2026-12-23",
           "durationSec": 10,
           "resolution": "1080p-api",
           "singleTryUsd": 0.7,
@@ -374,7 +455,7 @@
       "nativeAudio": true,
       "arbitrageSpreadMultiple": 11.88,
       "cheapestRetail": {
-        "verifiedAt": "2026-12-22",
+        "verifiedAt": "2026-12-23",
         "toolSlug": "higgsfield",
         "toolName": "Higgsfield",
         "usdPerSec": 0.1042,
@@ -391,7 +472,7 @@
       },
       "clipExamples": [
         {
-          "verifiedAt": "2026-12-22",
+          "verifiedAt": "2026-12-23",
           "durationSec": 10,
           "resolution": "1080p",
           "singleTryUsd": 1.04,
@@ -404,7 +485,7 @@
           "creditsPerTry": 25
         },
         {
-          "verifiedAt": "2026-12-22",
+          "verifiedAt": "2026-12-23",
           "durationSec": 30,
           "resolution": "1080p",
           "singleTryUsd": 3.13,
@@ -425,87 +506,6 @@
           "usable3TriesUsd": 4.65,
           "basisHostSlug": "elyum",
           "basisHostName": "Elyum AI",
-          "basisTier": "Pay-per-sec API",
-          "isApi": true,
-          "creditsPerTry": null
-        }
-      ]
-    },
-    {
-      "slug": "seedance-2-6",
-      "name": "Seedance 2.6",
-      "creatorCompany": "ByteDance",
-      "url": "https://aivideowatch.com/models/seedance-2-6",
-      "calculatorUrl": "https://aivideowatch.com/cost-per-clip-calculator?model=seedance-2-6",
-      "platformCount": 19,
-      "maxResolution": "4k",
-      "nativeAudio": true,
-      "arbitrageSpreadMultiple": 3.33,
-      "cheapestRetail": {
-        "verifiedAt": "2026-12-19",
-        "toolSlug": "elyum",
-        "toolName": "Elyum AI",
-        "usdPerSec": 0.4002,
-        "clip10sRawUsd": 4,
-        "clip10sUsable3TriesUsd": 12.01
-      },
-      "cheapestApi": {
-        "verifiedAt": "2026-12-19",
-        "toolSlug": "apimodels",
-        "toolName": "APIModels",
-        "usdPerSec": 0.567,
-        "clip10sRawUsd": 5.67,
-        "clip10sUsable3TriesUsd": 17.01
-      },
-      "clipExamples": [
-        {
-          "verifiedAt": "2026-12-19",
-          "durationSec": 5,
-          "resolution": "720p",
-          "singleTryUsd": 0.97,
-          "usable2_5xUsd": 2.42,
-          "usable3TriesUsd": 2.9,
-          "basisHostSlug": "elyum",
-          "basisHostName": "Elyum AI",
-          "basisTier": "Ultra (30,000 credits)",
-          "isApi": false,
-          "creditsPerTry": 140
-        },
-        {
-          "verifiedAt": "2026-12-19",
-          "durationSec": 10,
-          "resolution": "1080p",
-          "singleTryUsd": 4,
-          "usable2_5xUsd": 10,
-          "usable3TriesUsd": 12.01,
-          "basisHostSlug": "elyum",
-          "basisHostName": "Elyum AI",
-          "basisTier": "Ultra (30,000 credits)",
-          "isApi": false,
-          "creditsPerTry": 580
-        },
-        {
-          "verifiedAt": "2026-12-19",
-          "durationSec": 30,
-          "resolution": "1080p",
-          "singleTryUsd": 12.01,
-          "usable2_5xUsd": 30.02,
-          "usable3TriesUsd": 36.02,
-          "basisHostSlug": "elyum",
-          "basisHostName": "Elyum AI",
-          "basisTier": "Ultra (30,000 credits)",
-          "isApi": false,
-          "creditsPerTry": 1740
-        },
-        {
-          "verifiedAt": "2026-12-19",
-          "durationSec": 10,
-          "resolution": "1080p-api",
-          "singleTryUsd": 5.67,
-          "usable2_5xUsd": 14.18,
-          "usable3TriesUsd": 17.01,
-          "basisHostSlug": "apimodels",
-          "basisHostName": "APIModels",
           "basisTier": "Pay-per-sec API",
           "isApi": true,
           "creditsPerTry": null
@@ -586,12 +586,12 @@
       "creatorCompany": "ByteDance",
       "url": "https://aivideowatch.com/models/seedance-2-6-flash",
       "calculatorUrl": "https://aivideowatch.com/cost-per-clip-calculator?model=seedance-2-6-flash",
-      "platformCount": 15,
+      "platformCount": 17,
       "maxResolution": "1080p",
       "nativeAudio": true,
       "arbitrageSpreadMultiple": 7.59,
       "cheapestRetail": {
-        "verifiedAt": "2026-12-19",
+        "verifiedAt": "2026-12-22",
         "toolSlug": "elyum",
         "toolName": "Elyum AI",
         "usdPerSec": 0.0759,
@@ -599,7 +599,7 @@
         "clip10sUsable3TriesUsd": 2.28
       },
       "cheapestApi": {
-        "verifiedAt": "2026-12-19",
+        "verifiedAt": "2026-12-22",
         "toolSlug": "apimodels",
         "toolName": "APIModels",
         "usdPerSec": 0.186,
@@ -608,7 +608,7 @@
       },
       "clipExamples": [
         {
-          "verifiedAt": "2026-12-19",
+          "verifiedAt": "2026-12-22",
           "durationSec": 5,
           "resolution": "720p",
           "singleTryUsd": 0.17,
@@ -621,7 +621,7 @@
           "creditsPerTry": 25
         },
         {
-          "verifiedAt": "2026-12-19",
+          "verifiedAt": "2026-12-22",
           "durationSec": 10,
           "resolution": "1080p",
           "singleTryUsd": 0.76,
@@ -634,7 +634,7 @@
           "creditsPerTry": 110
         },
         {
-          "verifiedAt": "2026-12-19",
+          "verifiedAt": "2026-12-22",
           "durationSec": 30,
           "resolution": "1080p",
           "singleTryUsd": 2.28,
@@ -647,7 +647,7 @@
           "creditsPerTry": 330
         },
         {
-          "verifiedAt": "2026-12-19",
+          "verifiedAt": "2026-12-22",
           "durationSec": 10,
           "resolution": "1080p-api",
           "singleTryUsd": 1.86,
@@ -782,7 +782,7 @@
       "arbitrageSpreadMultiple": 4.77,
       "cheapestRetail": null,
       "cheapestApi": {
-        "verifiedAt": "2026-12-22",
+        "verifiedAt": "2026-12-23",
         "toolSlug": "piapi",
         "toolName": "PiAPI",
         "usdPerSec": 0.07,
@@ -791,7 +791,7 @@
       },
       "clipExamples": [
         {
-          "verifiedAt": "2026-12-22",
+          "verifiedAt": "2026-12-23",
           "durationSec": 10,
           "resolution": "1080p",
           "singleTryUsd": 0.7,
@@ -804,7 +804,7 @@
           "creditsPerTry": null
         },
         {
-          "verifiedAt": "2026-12-22",
+          "verifiedAt": "2026-12-23",
           "durationSec": 10,
           "resolution": "1080p-api",
           "singleTryUsd": 0.7,
@@ -837,7 +837,7 @@
         "clip10sUsable3TriesUsd": 2.81
       },
       "cheapestApi": {
-        "verifiedAt": "2026-12-22",
+        "verifiedAt": "2026-12-23",
         "toolSlug": "atlascloud",
         "toolName": "Atlas Cloud",
         "usdPerSec": 0.0874,
@@ -846,7 +846,7 @@
       },
       "clipExamples": [
         {
-          "verifiedAt": "2026-12-21",
+          "verifiedAt": "2026-12-23",
           "durationSec": 5,
           "resolution": "720p",
           "singleTryUsd": 0.12,
@@ -859,7 +859,7 @@
           "creditsPerTry": 15
         },
         {
-          "verifiedAt": "2026-12-22",
+          "verifiedAt": "2026-12-23",
           "durationSec": 10,
           "resolution": "1080p",
           "singleTryUsd": 0.87,
@@ -872,7 +872,7 @@
           "creditsPerTry": null
         },
         {
-          "verifiedAt": "2026-12-22",
+          "verifiedAt": "2026-12-23",
           "durationSec": 10,
           "resolution": "1080p-api",
           "singleTryUsd": 0.87,
@@ -900,7 +900,7 @@
       "cheapestApi": null,
       "clipExamples": [
         {
-          "verifiedAt": "2026-12-22",
+          "verifiedAt": "2026-12-23",
           "durationSec": 5,
           "resolution": "720p",
           "singleTryUsd": 0.38,
@@ -913,7 +913,7 @@
           "creditsPerTry": null
         },
         {
-          "verifiedAt": "2026-12-22",
+          "verifiedAt": "2026-12-23",
           "durationSec": 8,
           "resolution": "1080p",
           "singleTryUsd": 0.63,
@@ -1022,7 +1022,7 @@
           "creditsPerTry": null
         },
         {
-          "verifiedAt": "2026-12-22",
+          "verifiedAt": "2026-12-23",
           "durationSec": 8,
           "resolution": "1080p",
           "singleTryUsd": 1.01,
@@ -1047,7 +1047,7 @@
       "nativeAudio": true,
       "arbitrageSpreadMultiple": 3.23,
       "cheapestRetail": {
-        "verifiedAt": "2026-12-22",
+        "verifiedAt": "2026-12-23",
         "toolSlug": "dzine",
         "toolName": "Dzine",
         "usdPerSec": 0.1235,
@@ -1055,7 +1055,7 @@
         "clip10sUsable3TriesUsd": 3.71
       },
       "cheapestApi": {
-        "verifiedAt": "2026-12-22",
+        "verifiedAt": "2026-12-23",
         "toolSlug": "higgsfield",
         "toolName": "Higgsfield",
         "usdPerSec": 0.086,
@@ -1077,7 +1077,7 @@
           "creditsPerTry": null
         },
         {
-          "verifiedAt": "2026-12-22",
+          "verifiedAt": "2026-12-23",
           "durationSec": 10,
           "resolution": "1080p",
           "singleTryUsd": 0.86,
@@ -1090,7 +1090,7 @@
           "creditsPerTry": null
         },
         {
-          "verifiedAt": "2026-12-22",
+          "verifiedAt": "2026-12-23",
           "durationSec": 10,
           "resolution": "1080p-api",
           "singleTryUsd": 0.86,
@@ -1123,7 +1123,7 @@
         "clip10sUsable3TriesUsd": 8.9
       },
       "cheapestApi": {
-        "verifiedAt": "2026-12-22",
+        "verifiedAt": "2026-12-23",
         "toolSlug": "cometapi",
         "toolName": "CometAPI",
         "usdPerSec": 0.3366,
@@ -1132,7 +1132,7 @@
       },
       "clipExamples": [
         {
-          "verifiedAt": "2026-12-22",
+          "verifiedAt": "2026-12-23",
           "durationSec": 5,
           "resolution": "720p",
           "singleTryUsd": 0.66,
@@ -1158,7 +1158,7 @@
           "creditsPerTry": 430
         },
         {
-          "verifiedAt": "2026-12-22",
+          "verifiedAt": "2026-12-23",
           "durationSec": 10,
           "resolution": "1080p-api",
           "singleTryUsd": 3.37,
@@ -1183,7 +1183,7 @@
       "nativeAudio": true,
       "arbitrageSpreadMultiple": 4.21,
       "cheapestRetail": {
-        "verifiedAt": "2026-12-18",
+        "verifiedAt": "2026-12-23",
         "toolSlug": "elyum",
         "toolName": "Elyum AI",
         "usdPerSec": 0.1794,
@@ -1200,7 +1200,7 @@
       },
       "clipExamples": [
         {
-          "verifiedAt": "2026-12-18",
+          "verifiedAt": "2026-12-23",
           "durationSec": 5,
           "resolution": "720p",
           "singleTryUsd": 0.45,
@@ -1213,7 +1213,7 @@
           "creditsPerTry": 65
         },
         {
-          "verifiedAt": "2026-12-18",
+          "verifiedAt": "2026-12-23",
           "durationSec": 10,
           "resolution": "1080p",
           "singleTryUsd": 1.79,
@@ -1226,7 +1226,7 @@
           "creditsPerTry": 260
         },
         {
-          "verifiedAt": "2026-12-18",
+          "verifiedAt": "2026-12-23",
           "durationSec": 30,
           "resolution": "1080p",
           "singleTryUsd": 5.38,
@@ -1264,7 +1264,7 @@
       "nativeAudio": true,
       "arbitrageSpreadMultiple": 5.07,
       "cheapestRetail": {
-        "verifiedAt": "2026-12-18",
+        "verifiedAt": "2026-12-23",
         "toolSlug": "elyum",
         "toolName": "Elyum AI",
         "usdPerSec": 0.1242,
@@ -1272,7 +1272,7 @@
         "clip10sUsable3TriesUsd": 3.73
       },
       "cheapestApi": {
-        "verifiedAt": "2026-12-22",
+        "verifiedAt": "2026-12-23",
         "toolSlug": "evolink",
         "toolName": "EvoLink",
         "usdPerSec": 0.175,
@@ -1281,7 +1281,7 @@
       },
       "clipExamples": [
         {
-          "verifiedAt": "2026-12-18",
+          "verifiedAt": "2026-12-23",
           "durationSec": 5,
           "resolution": "720p",
           "singleTryUsd": 0.38,
@@ -1294,7 +1294,7 @@
           "creditsPerTry": 55
         },
         {
-          "verifiedAt": "2026-12-18",
+          "verifiedAt": "2026-12-23",
           "durationSec": 10,
           "resolution": "1080p",
           "singleTryUsd": 1.24,
@@ -1307,7 +1307,7 @@
           "creditsPerTry": 180
         },
         {
-          "verifiedAt": "2026-12-22",
+          "verifiedAt": "2026-12-23",
           "durationSec": 10,
           "resolution": "1080p-api",
           "singleTryUsd": 1.75,
@@ -1332,7 +1332,7 @@
       "nativeAudio": true,
       "arbitrageSpreadMultiple": 4.8,
       "cheapestRetail": {
-        "verifiedAt": "2026-12-22",
+        "verifiedAt": "2026-12-23",
         "toolSlug": "picsart",
         "toolName": "Picsart",
         "usdPerSec": 0.09,
@@ -1340,7 +1340,7 @@
         "clip10sUsable3TriesUsd": 2.7
       },
       "cheapestApi": {
-        "verifiedAt": "2026-12-22",
+        "verifiedAt": "2026-12-23",
         "toolSlug": "picsart",
         "toolName": "Picsart",
         "usdPerSec": 0.096,
@@ -1362,7 +1362,7 @@
           "creditsPerTry": null
         },
         {
-          "verifiedAt": "2026-12-22",
+          "verifiedAt": "2026-12-23",
           "durationSec": 10,
           "resolution": "1080p",
           "singleTryUsd": 0.9,
@@ -1375,7 +1375,7 @@
           "creditsPerTry": 30
         },
         {
-          "verifiedAt": "2026-12-22",
+          "verifiedAt": "2026-12-23",
           "durationSec": 10,
           "resolution": "1080p-api",
           "singleTryUsd": 0.96,
@@ -1403,7 +1403,7 @@
       "cheapestApi": null,
       "clipExamples": [
         {
-          "verifiedAt": "2026-12-22",
+          "verifiedAt": "2026-12-23",
           "durationSec": 5,
           "resolution": "720p",
           "singleTryUsd": 0.31,
@@ -1429,7 +1429,7 @@
       "arbitrageSpreadMultiple": 7.16,
       "cheapestRetail": null,
       "cheapestApi": {
-        "verifiedAt": "2026-12-22",
+        "verifiedAt": "2026-12-23",
         "toolSlug": "wavespeed",
         "toolName": "WaveSpeed",
         "usdPerSec": 0.24,
@@ -1438,7 +1438,7 @@
       },
       "clipExamples": [
         {
-          "verifiedAt": "2026-12-22",
+          "verifiedAt": "2026-12-23",
           "durationSec": 5,
           "resolution": "720p",
           "singleTryUsd": 0.2,
@@ -1451,7 +1451,7 @@
           "creditsPerTry": null
         },
         {
-          "verifiedAt": "2026-12-22",
+          "verifiedAt": "2026-12-23",
           "durationSec": 10,
           "resolution": "1080p",
           "singleTryUsd": 2.4,
@@ -1464,7 +1464,7 @@
           "creditsPerTry": null
         },
         {
-          "verifiedAt": "2026-12-22",
+          "verifiedAt": "2026-12-23",
           "durationSec": 10,
           "resolution": "1080p-api",
           "singleTryUsd": 2.4,
@@ -1573,7 +1573,7 @@
         "clip10sUsable3TriesUsd": 7.04
       },
       "cheapestApi": {
-        "verifiedAt": "2026-12-22",
+        "verifiedAt": "2026-12-23",
         "toolSlug": "runware",
         "toolName": "Runware",
         "usdPerSec": 0.24,
@@ -1582,7 +1582,7 @@
       },
       "clipExamples": [
         {
-          "verifiedAt": "2026-12-22",
+          "verifiedAt": "2026-12-23",
           "durationSec": 5,
           "resolution": "720p",
           "singleTryUsd": 0.68,
@@ -1608,7 +1608,7 @@
           "creditsPerTry": 340
         },
         {
-          "verifiedAt": "2026-12-22",
+          "verifiedAt": "2026-12-23",
           "durationSec": 10,
           "resolution": "1080p-api",
           "singleTryUsd": 2.4,
@@ -1650,7 +1650,7 @@
       },
       "clipExamples": [
         {
-          "verifiedAt": "2026-12-22",
+          "verifiedAt": "2026-12-23",
           "durationSec": 5,
           "resolution": "720p",
           "singleTryUsd": 0.48,
@@ -1704,7 +1704,7 @@
       "cheapestApi": null,
       "clipExamples": [
         {
-          "verifiedAt": "2026-12-22",
+          "verifiedAt": "2026-12-23",
           "durationSec": 5,
           "resolution": "720p",
           "singleTryUsd": 0.15,
@@ -1717,7 +1717,7 @@
           "creditsPerTry": null
         },
         {
-          "verifiedAt": "2026-12-22",
+          "verifiedAt": "2026-12-23",
           "durationSec": 8,
           "resolution": "1080p",
           "singleTryUsd": 0.39,
@@ -1743,7 +1743,7 @@
       "arbitrageSpreadMultiple": 2.33,
       "cheapestRetail": null,
       "cheapestApi": {
-        "verifiedAt": "2026-12-22",
+        "verifiedAt": "2026-12-23",
         "toolSlug": "kie",
         "toolName": "Kie.ai",
         "usdPerSec": 0.078,
@@ -1752,7 +1752,7 @@
       },
       "clipExamples": [
         {
-          "verifiedAt": "2026-12-22",
+          "verifiedAt": "2026-12-23",
           "durationSec": 5,
           "resolution": "720p",
           "singleTryUsd": 0.27,
@@ -1765,7 +1765,7 @@
           "creditsPerTry": null
         },
         {
-          "verifiedAt": "2026-12-22",
+          "verifiedAt": "2026-12-23",
           "durationSec": 10,
           "resolution": "1080p",
           "singleTryUsd": 0.78,
@@ -1778,7 +1778,7 @@
           "creditsPerTry": null
         },
         {
-          "verifiedAt": "2026-12-22",
+          "verifiedAt": "2026-12-23",
           "durationSec": 10,
           "resolution": "1080p-api",
           "singleTryUsd": 0.78,
@@ -1803,7 +1803,7 @@
       "nativeAudio": true,
       "arbitrageSpreadMultiple": 3.19,
       "cheapestRetail": {
-        "verifiedAt": "2026-12-22",
+        "verifiedAt": "2026-12-23",
         "toolSlug": "renderforest",
         "toolName": "Renderforest",
         "usdPerSec": 0.165,
@@ -1811,7 +1811,7 @@
         "clip10sUsable3TriesUsd": 4.95
       },
       "cheapestApi": {
-        "verifiedAt": "2026-12-22",
+        "verifiedAt": "2026-12-23",
         "toolSlug": "kie",
         "toolName": "Kie.ai",
         "usdPerSec": 0.072,
@@ -1820,7 +1820,7 @@
       },
       "clipExamples": [
         {
-          "verifiedAt": "2026-12-22",
+          "verifiedAt": "2026-12-23",
           "durationSec": 5,
           "resolution": "720p",
           "singleTryUsd": 0.18,
@@ -1833,7 +1833,7 @@
           "creditsPerTry": null
         },
         {
-          "verifiedAt": "2026-12-22",
+          "verifiedAt": "2026-12-23",
           "durationSec": 10,
           "resolution": "1080p",
           "singleTryUsd": 0.72,
@@ -1846,7 +1846,7 @@
           "creditsPerTry": null
         },
         {
-          "verifiedAt": "2026-12-22",
+          "verifiedAt": "2026-12-23",
           "durationSec": 10,
           "resolution": "1080p-api",
           "singleTryUsd": 0.72,
@@ -2112,7 +2112,7 @@
       },
       "clipExamples": [
         {
-          "verifiedAt": "2026-12-22",
+          "verifiedAt": "2026-12-23",
           "durationSec": 5,
           "resolution": "720p",
           "singleTryUsd": 0.34,
@@ -2234,7 +2234,7 @@
       "cheapestApi": null,
       "clipExamples": [
         {
-          "verifiedAt": "2026-12-20",
+          "verifiedAt": "2026-12-22",
           "durationSec": 5,
           "resolution": "720p",
           "singleTryUsd": 0.4,
@@ -2260,7 +2260,7 @@
       "arbitrageSpreadMultiple": null,
       "cheapestRetail": null,
       "cheapestApi": {
-        "verifiedAt": "2026-12-22",
+        "verifiedAt": "2026-12-23",
         "toolSlug": "pika-api",
         "toolName": "Pika API Club",
         "usdPerSec": 0.06,
@@ -2282,7 +2282,7 @@
           "creditsPerTry": null
         },
         {
-          "verifiedAt": "2026-12-22",
+          "verifiedAt": "2026-12-23",
           "durationSec": 10,
           "resolution": "1080p",
           "singleTryUsd": 0.6,
@@ -2295,7 +2295,7 @@
           "creditsPerTry": null
         },
         {
-          "verifiedAt": "2026-12-22",
+          "verifiedAt": "2026-12-23",
           "durationSec": 10,
           "resolution": "1080p-api",
           "singleTryUsd": 0.6,
@@ -2319,7 +2319,7 @@
       "entryPlan": {
         "name": "Plus",
         "monthlyUsd": 9,
-        "annualMonthlyUsd": 5.3999999999999995,
+        "annualMonthlyUsd": 7.5,
         "monthlyCredits": 900
       },
       "commercialRightsPaid": true,
@@ -2482,7 +2482,7 @@
       "rolloverPolicy": "topup_only",
       "apiAvailable": true,
       "clipExamples1080p": {
-        "verifiedAt": "2026-12-22",
+        "verifiedAt": "2026-12-23",
         "resolutionBasis": "1080p",
         "basisModelSlug": "magi-2",
         "basisTier": "Pay-per-sec API",
@@ -2495,7 +2495,7 @@
         "clip30sUsable3TriesUsd": 9,
         "usable10sClipsPerEntryPlan3Tries": null
       },
-      "verifiedAt": "2026-12-22"
+      "verifiedAt": "2026-12-23"
     },
     {
       "slug": "magnific",
@@ -2575,7 +2575,7 @@
       "rolloverPolicy": "one_month",
       "apiAvailable": true,
       "clipExamples1080p": {
-        "verifiedAt": "2026-12-21",
+        "verifiedAt": "2026-12-23",
         "resolutionBasis": "1080p",
         "basisModelSlug": "kling-3-0",
         "basisTier": "Pay-per-sec API",
@@ -2588,7 +2588,7 @@
         "clip30sUsable3TriesUsd": null,
         "usable10sClipsPerEntryPlan3Tries": null
       },
-      "verifiedAt": "2026-12-21"
+      "verifiedAt": "2026-12-23"
     },
     {
       "slug": "pixverse",
@@ -2606,7 +2606,7 @@
       "rolloverPolicy": "none",
       "apiAvailable": false,
       "clipExamples1080p": {
-        "verifiedAt": "2026-12-20",
+        "verifiedAt": "2026-12-22",
         "resolutionBasis": "1080p",
         "basisModelSlug": "happywan",
         "basisTier": "Premium",
@@ -2619,7 +2619,7 @@
         "clip30sUsable3TriesUsd": 21.6,
         "usable10sClipsPerEntryPlan3Tries": null
       },
-      "verifiedAt": "2026-12-20"
+      "verifiedAt": "2026-12-22"
     },
     {
       "slug": "kling",
@@ -2761,7 +2761,7 @@
       "rolloverPolicy": "payg_wallet",
       "apiAvailable": true,
       "clipExamples1080p": {
-        "verifiedAt": "2026-12-22",
+        "verifiedAt": "2026-12-23",
         "resolutionBasis": "1080p",
         "basisModelSlug": "pika-2-5",
         "basisTier": "Pay-per-sec API",
@@ -2774,7 +2774,7 @@
         "clip30sUsable3TriesUsd": null,
         "usable10sClipsPerEntryPlan3Tries": null
       },
-      "verifiedAt": "2026-12-22"
+      "verifiedAt": "2026-12-23"
     },
     {
       "slug": "invideo",
@@ -3071,7 +3071,7 @@
       "rolloverPolicy": "payg_wallet",
       "apiAvailable": true,
       "clipExamples1080p": {
-        "verifiedAt": "2026-12-22",
+        "verifiedAt": "2026-12-23",
         "resolutionBasis": "1080p",
         "basisModelSlug": "pixverse-v6",
         "basisTier": "Pay-per-sec API",
@@ -3084,7 +3084,7 @@
         "clip30sUsable3TriesUsd": null,
         "usable10sClipsPerEntryPlan3Tries": null
       },
-      "verifiedAt": "2026-12-22"
+      "verifiedAt": "2026-12-23"
     },
     {
       "slug": "openrouter",
@@ -3133,7 +3133,7 @@
       "rolloverPolicy": "payg_wallet",
       "apiAvailable": true,
       "clipExamples1080p": {
-        "verifiedAt": "2026-12-22",
+        "verifiedAt": "2026-12-23",
         "resolutionBasis": "1080p",
         "basisModelSlug": "wan-3-0",
         "basisTier": "Pay-per-sec API",
@@ -3146,7 +3146,7 @@
         "clip30sUsable3TriesUsd": 16.2,
         "usable10sClipsPerEntryPlan3Tries": null
       },
-      "verifiedAt": "2026-12-22"
+      "verifiedAt": "2026-12-23"
     },
     {
       "slug": "fal",
@@ -3164,7 +3164,7 @@
       "rolloverPolicy": "payg_wallet",
       "apiAvailable": true,
       "clipExamples1080p": {
-        "verifiedAt": "2026-12-22",
+        "verifiedAt": "2026-12-23",
         "resolutionBasis": "1080p",
         "basisModelSlug": "pixverse-v6",
         "basisTier": "Pay-per-sec API",
@@ -3177,7 +3177,7 @@
         "clip30sUsable3TriesUsd": null,
         "usable10sClipsPerEntryPlan3Tries": null
       },
-      "verifiedAt": "2026-12-22"
+      "verifiedAt": "2026-12-23"
     },
     {
       "slug": "replicate",
@@ -3195,7 +3195,7 @@
       "rolloverPolicy": "payg_wallet",
       "apiAvailable": true,
       "clipExamples1080p": {
-        "verifiedAt": "2026-12-22",
+        "verifiedAt": "2026-12-23",
         "resolutionBasis": "1080p",
         "basisModelSlug": "gemini-omni-1-2",
         "basisTier": "Pay-per-sec API",
@@ -3208,7 +3208,7 @@
         "clip30sUsable3TriesUsd": null,
         "usable10sClipsPerEntryPlan3Tries": null
       },
-      "verifiedAt": "2026-12-22"
+      "verifiedAt": "2026-12-23"
     },
     {
       "slug": "meta-model-api",
@@ -3394,7 +3394,7 @@
         "clip30sUsable3TriesUsd": null,
         "usable10sClipsPerEntryPlan3Tries": null
       },
-      "verifiedAt": "2026-12-22"
+      "verifiedAt": "2026-12-23"
     },
     {
       "slug": "vidu",
@@ -3567,7 +3567,7 @@
       "rolloverPolicy": "none",
       "apiAvailable": true,
       "clipExamples1080p": {
-        "verifiedAt": "2026-12-22",
+        "verifiedAt": "2026-12-23",
         "resolutionBasis": "1080p",
         "basisModelSlug": "ltx-2-5",
         "basisTier": "Pay-per-sec API",
@@ -3580,7 +3580,7 @@
         "clip30sUsable3TriesUsd": null,
         "usable10sClipsPerEntryPlan3Tries": null
       },
-      "verifiedAt": "2026-12-22"
+      "verifiedAt": "2026-12-23"
     },
     {
       "slug": "dzine",
@@ -3598,7 +3598,7 @@
       "rolloverPolicy": "topup_only",
       "apiAvailable": false,
       "clipExamples1080p": {
-        "verifiedAt": "2026-12-22",
+        "verifiedAt": "2026-12-23",
         "resolutionBasis": "1080p",
         "basisModelSlug": "kling-3-0-omni",
         "basisTier": "Max",
@@ -3611,7 +3611,7 @@
         "clip30sUsable3TriesUsd": null,
         "usable10sClipsPerEntryPlan3Tries": null
       },
-      "verifiedAt": "2026-12-22"
+      "verifiedAt": "2026-12-23"
     },
     {
       "slug": "easemate",
@@ -3629,7 +3629,7 @@
       "rolloverPolicy": "topup_only",
       "apiAvailable": false,
       "clipExamples1080p": {
-        "verifiedAt": "2026-12-22",
+        "verifiedAt": "2026-12-23",
         "resolutionBasis": "1080p",
         "basisModelSlug": "magi-2",
         "basisTier": "Lite",
@@ -3642,7 +3642,7 @@
         "clip30sUsable3TriesUsd": 20.05,
         "usable10sClipsPerEntryPlan3Tries": 1
       },
-      "verifiedAt": "2026-12-22"
+      "verifiedAt": "2026-12-23"
     },
     {
       "slug": "nightcafe",
@@ -3846,7 +3846,7 @@
       "rolloverPolicy": "payg_wallet",
       "apiAvailable": true,
       "clipExamples1080p": {
-        "verifiedAt": "2026-12-22",
+        "verifiedAt": "2026-12-23",
         "resolutionBasis": "1080p",
         "basisModelSlug": "grok-imagine-1-5",
         "basisTier": "Pay-per-sec API",
@@ -3859,7 +3859,7 @@
         "clip30sUsable3TriesUsd": null,
         "usable10sClipsPerEntryPlan3Tries": null
       },
-      "verifiedAt": "2026-12-22"
+      "verifiedAt": "2026-12-23"
     },
     {
       "slug": "byteplus-modelark",
@@ -3877,7 +3877,7 @@
       "rolloverPolicy": "payg_wallet",
       "apiAvailable": true,
       "clipExamples1080p": {
-        "verifiedAt": "2026-12-19",
+        "verifiedAt": "2026-12-22",
         "resolutionBasis": "1080p",
         "basisModelSlug": "seedance-2-6-flash",
         "basisTier": "Pay-per-sec API",
@@ -3890,7 +3890,7 @@
         "clip30sUsable3TriesUsd": 18.37,
         "usable10sClipsPerEntryPlan3Tries": null
       },
-      "verifiedAt": "2026-12-19"
+      "verifiedAt": "2026-12-22"
     },
     {
       "slug": "d-id",
@@ -4187,7 +4187,7 @@
       "rolloverPolicy": "n_a",
       "apiAvailable": true,
       "clipExamples1080p": {
-        "verifiedAt": "2026-12-22",
+        "verifiedAt": "2026-12-23",
         "resolutionBasis": "1080p",
         "basisModelSlug": "gemini-omni-1-2",
         "basisTier": "Pay-per-sec API",
@@ -4200,7 +4200,7 @@
         "clip30sUsable3TriesUsd": null,
         "usable10sClipsPerEntryPlan3Tries": null
       },
-      "verifiedAt": "2026-12-22"
+      "verifiedAt": "2026-12-23"
     },
     {
       "slug": "aimlapi",
@@ -4218,7 +4218,7 @@
       "rolloverPolicy": "payg_wallet",
       "apiAvailable": true,
       "clipExamples1080p": {
-        "verifiedAt": "2026-12-22",
+        "verifiedAt": "2026-12-23",
         "resolutionBasis": "1080p",
         "basisModelSlug": "gemini-omni-1-2",
         "basisTier": "Pay-per-sec API",
@@ -4231,7 +4231,7 @@
         "clip30sUsable3TriesUsd": null,
         "usable10sClipsPerEntryPlan3Tries": null
       },
-      "verifiedAt": "2026-12-22"
+      "verifiedAt": "2026-12-23"
     },
     {
       "slug": "piapi",
@@ -4249,7 +4249,7 @@
       "rolloverPolicy": "topup_only",
       "apiAvailable": true,
       "clipExamples1080p": {
-        "verifiedAt": "2026-12-22",
+        "verifiedAt": "2026-12-23",
         "resolutionBasis": "1080p",
         "basisModelSlug": "minimax-h3",
         "basisTier": "Pay-per-sec API",
@@ -4262,7 +4262,7 @@
         "clip30sUsable3TriesUsd": null,
         "usable10sClipsPerEntryPlan3Tries": null
       },
-      "verifiedAt": "2026-12-22"
+      "verifiedAt": "2026-12-23"
     },
     {
       "slug": "novita-ai",
@@ -4311,7 +4311,7 @@
       "rolloverPolicy": "topup_only",
       "apiAvailable": true,
       "clipExamples1080p": {
-        "verifiedAt": "2026-12-22",
+        "verifiedAt": "2026-12-23",
         "resolutionBasis": "1080p",
         "basisModelSlug": "magi-2",
         "basisTier": "Pay-per-sec API",
@@ -4324,7 +4324,7 @@
         "clip30sUsable3TriesUsd": 7.65,
         "usable10sClipsPerEntryPlan3Tries": null
       },
-      "verifiedAt": "2026-12-22"
+      "verifiedAt": "2026-12-23"
     },
     {
       "slug": "modelslab",
@@ -4373,7 +4373,7 @@
       "rolloverPolicy": "payg_wallet",
       "apiAvailable": true,
       "clipExamples1080p": {
-        "verifiedAt": "2026-12-22",
+        "verifiedAt": "2026-12-23",
         "resolutionBasis": "1080p",
         "basisModelSlug": "magi-2",
         "basisTier": "Pay-per-sec API",
@@ -4386,7 +4386,7 @@
         "clip30sUsable3TriesUsd": 7.2,
         "usable10sClipsPerEntryPlan3Tries": null
       },
-      "verifiedAt": "2026-12-22"
+      "verifiedAt": "2026-12-23"
     },
     {
       "slug": "siliconflow",
@@ -4435,7 +4435,7 @@
       "rolloverPolicy": "payg_wallet",
       "apiAvailable": true,
       "clipExamples1080p": {
-        "verifiedAt": "2026-12-22",
+        "verifiedAt": "2026-12-23",
         "resolutionBasis": "1080p",
         "basisModelSlug": "vidu-q4",
         "basisTier": "Pay-per-sec API",
@@ -4448,7 +4448,7 @@
         "clip30sUsable3TriesUsd": null,
         "usable10sClipsPerEntryPlan3Tries": null
       },
-      "verifiedAt": "2026-12-22"
+      "verifiedAt": "2026-12-23"
     },
     {
       "slug": "302-ai",
@@ -4466,7 +4466,7 @@
       "rolloverPolicy": "payg_wallet",
       "apiAvailable": true,
       "clipExamples1080p": {
-        "verifiedAt": "2026-12-22",
+        "verifiedAt": "2026-12-23",
         "resolutionBasis": "1080p",
         "basisModelSlug": "kling-3-0",
         "basisTier": "Pay-per-sec API",
@@ -4479,7 +4479,7 @@
         "clip30sUsable3TriesUsd": null,
         "usable10sClipsPerEntryPlan3Tries": null
       },
-      "verifiedAt": "2026-12-22"
+      "verifiedAt": "2026-12-23"
     },
     {
       "slug": "evolink",
@@ -4497,7 +4497,7 @@
       "rolloverPolicy": "payg_wallet",
       "apiAvailable": true,
       "clipExamples1080p": {
-        "verifiedAt": "2026-12-22",
+        "verifiedAt": "2026-12-23",
         "resolutionBasis": "1080p",
         "basisModelSlug": "magi-2",
         "basisTier": "Pay-per-sec API",
@@ -4510,7 +4510,7 @@
         "clip30sUsable3TriesUsd": 6.48,
         "usable10sClipsPerEntryPlan3Tries": null
       },
-      "verifiedAt": "2026-12-22"
+      "verifiedAt": "2026-12-23"
     },
     {
       "slug": "together-ai",
@@ -4559,7 +4559,7 @@
       "rolloverPolicy": "payg_wallet",
       "apiAvailable": true,
       "clipExamples1080p": {
-        "verifiedAt": "2026-12-22",
+        "verifiedAt": "2026-12-23",
         "resolutionBasis": "1080p",
         "basisModelSlug": "pixverse-v6",
         "basisTier": "Pay-per-sec API",
@@ -4572,7 +4572,7 @@
         "clip30sUsable3TriesUsd": null,
         "usable10sClipsPerEntryPlan3Tries": null
       },
-      "verifiedAt": "2026-12-22"
+      "verifiedAt": "2026-12-23"
     },
     {
       "slug": "runcomfy",
@@ -4590,7 +4590,7 @@
       "rolloverPolicy": "payg_wallet",
       "apiAvailable": true,
       "clipExamples1080p": {
-        "verifiedAt": "2026-12-22",
+        "verifiedAt": "2026-12-23",
         "resolutionBasis": "1080p",
         "basisModelSlug": "magi-2",
         "basisTier": "Pay-per-sec API",
@@ -4603,7 +4603,7 @@
         "clip30sUsable3TriesUsd": 7.2,
         "usable10sClipsPerEntryPlan3Tries": null
       },
-      "verifiedAt": "2026-12-22"
+      "verifiedAt": "2026-12-23"
     },
     {
       "slug": "runpod",
@@ -4776,7 +4776,7 @@
       "rolloverPolicy": "payg_wallet",
       "apiAvailable": true,
       "clipExamples1080p": {
-        "verifiedAt": "2026-12-22",
+        "verifiedAt": "2026-12-23",
         "resolutionBasis": "1080p",
         "basisModelSlug": "magi-2",
         "basisTier": "Pay-per-sec API",
@@ -4789,7 +4789,7 @@
         "clip30sUsable3TriesUsd": 6.3,
         "usable10sClipsPerEntryPlan3Tries": null
       },
-      "verifiedAt": "2026-12-22"
+      "verifiedAt": "2026-12-23"
     },
     {
       "slug": "apimodels",
@@ -4807,7 +4807,7 @@
       "rolloverPolicy": "payg_wallet",
       "apiAvailable": true,
       "clipExamples1080p": {
-        "verifiedAt": "2026-12-22",
+        "verifiedAt": "2026-12-23",
         "resolutionBasis": "1080p",
         "basisModelSlug": "magi-2",
         "basisTier": "Pay-per-sec API",
@@ -4820,7 +4820,7 @@
         "clip30sUsable3TriesUsd": 9,
         "usable10sClipsPerEntryPlan3Tries": null
       },
-      "verifiedAt": "2026-12-22"
+      "verifiedAt": "2026-12-23"
     },
     {
       "slug": "kaiber",
@@ -5303,7 +5303,7 @@
       "rolloverPolicy": "payg_wallet",
       "apiAvailable": true,
       "clipExamples1080p": {
-        "verifiedAt": "2026-12-21",
+        "verifiedAt": "2026-12-22",
         "resolutionBasis": "1080p",
         "basisModelSlug": "kling-3-0-omni",
         "basisTier": "Pay-per-sec API",
@@ -5316,7 +5316,7 @@
         "clip30sUsable3TriesUsd": null,
         "usable10sClipsPerEntryPlan3Tries": null
       },
-      "verifiedAt": "2026-12-21"
+      "verifiedAt": "2026-12-22"
     },
     {
       "slug": "renderforest",
@@ -5334,7 +5334,7 @@
       "rolloverPolicy": "none",
       "apiAvailable": false,
       "clipExamples1080p": {
-        "verifiedAt": "2026-12-22",
+        "verifiedAt": "2026-12-23",
         "resolutionBasis": "1080p",
         "basisModelSlug": "pixverse-v6",
         "basisTier": "Lite",
@@ -5347,7 +5347,7 @@
         "clip30sUsable3TriesUsd": null,
         "usable10sClipsPerEntryPlan3Tries": 3
       },
-      "verifiedAt": "2026-12-22"
+      "verifiedAt": "2026-12-23"
     },
     {
       "slug": "makeugc",
